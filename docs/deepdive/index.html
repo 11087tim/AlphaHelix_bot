@@ -65,12 +65,12 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-11-30 08:48｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-11-30 20:45｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
-    <summary>📅 2026-11-30（3 題）</summary>
+    <summary>📅 2026-11-30（6 題）</summary>
     <div class="day-body">
       
       <details class="topic">
@@ -256,6 +256,192 @@ Micron日本「客戶僅拿到約一半需求、2027–28年更緊」確有其�
 - <a href="https://finance.biggo.com/news/a2880145-1619-4a4e-9221-f9c6444b265e">Storage Chip Bull-Bear Clash: Morgan Stanley Warns Prices Peak in Q4 - BigGo Finance</a>
 - <a href="https://finance.biggo.com/news/TW_2317.TW_2026-11-12">Hon Hai FY2026 Q3 Earnings Call - BigGo Finance</a>
 - <a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2937db22-a6ef-4a7b-a81e-6291cb076f01">記憶體暴漲撕裂AI伺服器合約，交貨前加價最高45% - MoneyDJ</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>❌ RSA-2048遭前沿AI破解傳聞
+          <span class="takeaway">查證不支持｜截至 11/30，無論文、無因數、無實驗室聲明、無憑證撤換；市場把「理論性密碼分析進展」誤讀成「RSA-2048 已破」</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261130-2004@RSA-2048%E9%81%AD%E5%89%8D%E6%B2%BFAI%E7%A0%B4%E8%A7%A3%E5%82%B3%E8%81%9E">2026-11-30 20:04 觀點彙整</a></p>
+          
+          <h2>深查：RSA-2048遭前沿AI破解傳聞</h2>
+<p><strong>裁定</strong>：【查證不支持】
+截至 11/30，無論文、無因數、無實驗室聲明、無憑證撤換；市場把「理論性密碼分析進展」誤讀成「RSA-2048 已破」。</p>
+<p>補充：唯一可證實的「訊號」是 Scott Aaronson 預告各實驗室將發布一項理論性突破，且他明言對已部署系統無即時危險。Musk 的回文只有一句「聽幾個人說過」，無來源、無實驗室名稱。</p>
+<h3>查證過程與證據</h3>
+<p>溯源鏈：CoinDesk 引 Galaxy Digital 研究主管 Alex Thorn 指傳聞自 11/15 起在社群流傳，內容從「攻破加密貨幣簽章」漂移為「AI 找到高效質因數分解法」；11/29 Musk 回覆 AI 工程師 Franz Bruckhoff 的貼文「I've heard this from a few people」後擴散。各家媒體（hacked.com、yourstory、digitaltoday 等）皆轉述同一則 X 回文，不構成獨立來源。</p>
+<ul>
+<li>【傳聞】11/29 Musk 回文未指名實驗室、未附證據。Anthropic 工程師 Steve Weis 同日轉貼 CIRG 網站，隨後澄清「這是獨立審查小組，不是 Anthropic 的組織，我的貼文不是任何形式的宣告」。Anthropic 官方無任何聲明。</li>
+<li>【事實】11/25、11/27 Aaronson 部落格：「有具體資訊顯示各實驗室即將發布理論密碼分析的重大突破」，但「不會對任何已部署的密碼系統造成即時危險」；其他「若為真會有即時危險」的傳聞他視為未經證實。未指名演算法或實驗室。</li>
+<li>【事實】cirg.org：21 位密碼學家（Boneh、Green、Heninger、Kalai、Peikert、Vaikuntanathan 等）組成的 Cryptography Incident Review Group，首份聲明「forthcoming」，未提及 RSA 或任何演算法。Vaikuntanathan 對 CoinDesk 稱近期社群說法「有些誇大，有些根本錯誤」。</li>
+<li>【事實】公開最大 AI 輔助分解紀錄為 RSA-896（2026/9/19，Weis 原文）：Claude 把 CADO-NFS 移植到 GPU，動用最多 2,048 顆 GPU、約 30 GPU-年。作者原句：「未實質改善 GNFS 演算法執行時間」、「不影響已部署 RSA-2048 金鑰的安全性」。</li>
+<li>【機構估計】postquantum.com 推算 RSA-2048 所需工作量約為 RSA-896 的 350 億倍，依 Weis 速率需約一兆 GPU-年。</li>
+<li>【事實】2026/11/6 Google DeepMind 宣布 AI 代理在 RSA-1024 找到兩個弱點（簽章偽造加速 3.5 倍、批次分解成本降約 30 倍），並明言 2048 位元以上不受影響（僅據轉述，一手為 Pushmeet Kohli 的 X 長文）。</li>
+<li>【事實】IACR ePrint 2026/2131（Heninger 等，9 月）：具簽章預言機時可在近 SNFS 時間偽造 RSA-1024 簽章，推估 RSA 2048~4096 位元在該攻擊模型下比分解估計低 15~30 位元安全性。這是「特定模型下偽造」，非金鑰回復。</li>
+<li>【事實】Anthropic 2026/7/28 報告：Claude Mythos Preview 將 HAWK-256 攻擊成本由 2^64 降至 2^38，HAWK 隔日退出 NIST 徵選；另有 7 輪 AES-128 攻擊。原文：「這兩項結果對今日系統無實務影響，不需更動任何生產軟體」。報告無任何 RSA 結果，但列出數項尚未發布的對稱密碼攻擊。</li>
+<li>【事實】NIST 無任何關於 AI 破解 RSA 的聲明；10/27 發布 IR 8547 定稿，RSA/ECC 2030 後棄用、2035 後禁用（轉述）。</li>
+<li>【事實】憑證撤換：11 月只有 eMudhra 私鑰處理不當撤銷中繼憑證（11/7）與 DigiCert 排程性 G5 根憑證遷移，均與傳聞無關。無任何 CA 緊急撤換 RSA 憑證。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>COIN／CRCL</strong>：比特幣、以太坊簽章用 ECDSA／Schnorr（secp256k1），USDC 亦建於 ECDSA 鏈上，RSA 被破並不直接導致鏈上資產可被偽造。Coinbase 11/28 部落格：「沒有人公開展示過對任何主要區塊鏈簽章方案的實用攻擊」、客戶資產安全。真正曝險在交易所 API、網頁 TLS、HSM 等「鏈外」基礎設施。市場誤讀之處：把「AI 破密碼」等同「幣會被偷」。BTC 11 月弱勢主因是整體流動性（CoinDesk 稱將創 2022/6 以來最差月份），COIN 週五反而收漲 3%，週一 Jefferies 以 Buy、目標價 151 美元啟動覆蓋，股價未反映傳聞。</p>
+<p><strong>MSFT／AMZN／GOOG</strong>：超大規模雲端是全球 PKI 與 TLS 的最大營運者，若 RSA 真的被破，受害者是其整個憑證體系，但同時也是後量子遷移（ML-KEM、ML-DSA、混合 TLS）最大的受益賣方。GOOG 旗下 DeepMind 本身就是 RSA-1024 攻擊的發表者，Google Quantum AI 也持續下修量子破解 RSA-2048 的資源估計，這類「自己打自己」的研究是雲端安全產品的行銷籌碼而非風險。</p>
+<p><strong>反方觀點須並陳</strong>：Weis 原文明言 RSA-1024 「對擁有資料中心級 GPU 艦隊的許多行為者已是脆弱的」；Sectigo 播客認為 RSA-2048 可撐到 2027 但 2028 起「開始發癢」；Marcus Hutchins 提出另一種可能，即金鑰產生軟體瑕疵導致「部分」2048 金鑰可破，這與「演算法被破」是兩回事。Aaronson 明確表示實驗室確實「坐在一顆以上的炸彈上」，故「有重大理論進展將發布」本身可信，只是內容幾乎確定不是 RSA-2048 分解。以 Anthropic 過往軌跡（HAWK 格密碼、AES 縮減輪數）推測，較可能是格密碼或對稱密碼的理論性結果。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>CIRG 首份聲明</strong>（時點未定）：若點名 RSA 或整數分解，裁定升級為【部分證實】；若指向格密碼候選方案，本裁定維持。</li>
+<li><strong>Anthropic／DeepMind／OpenAI 論文發布</strong>：Aaronson 所指的「突破」一旦公開，檢視是否為多項式時間分解、是否附可重現程式碼與 RSA-2048 挑戰數因數（617 位十進位數，任何人可驗證）。</li>
+<li><strong>CA／瀏覽器根憑證計畫</strong>：Mozilla Bugzilla、CA/Browser Forum 若出現 RSA 緊急撤換或縮短效期決議，即為實證訊號。</li>
+<li><strong>NIST PQC 公告</strong>：若提前 2030 棄用時程，表示官方看到更強證據。</li>
+<li><strong>Coinbase 揭露義務</strong>：其承諾「發現可信威脅即揭露」，8-K 或部落格更新是最直接的 COIN／CRCL 訊號。</li>
+<li><strong>RSA-1024 全分解</strong>：若有人公開分解 RSA-1024（Weis 稱資料中心級 GPU 可及），代表舊金鑰實質失守，但仍離 2048 甚遠。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>傳聞主體（Musk 回文）為單一來源，所有媒體報導皆轉述同一則貼文。Andrew Curran 稱 Anthropic 在 MIT 閉門工作坊發表結果，無任何佐證，列為【傳聞】。</li>
+<li>DeepMind RSA-1024 結果僅據 SecurityWeek 等轉述，一手為 X 長文，未取得原文。Coinbase 11/28 部落格原文未直接讀取，依 CoinDesk、Yahoo Finance 轉述。</li>
+<li>financefeeds、cryptobriefing 頁面回傳 403，無法讀取。</li>
+<li>RSA-2048 與 RSA-896 的工作量倍數為單一分析師估計，非正式論文。</li>
+<li>無法取得 11/30 COIN、CRCL 收盤價，盤前資料顯示小幅上漲，無傳聞驅動的異常波動。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://cyberinsider.com/rsa-2048-break-rumors-cryptographers-review-group/">Cryptographers form review group as RSA-2048 break rumors spread</a>
+- <a href="https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption">Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread</a>
+- <a href="https://www.digitaltoday.co.kr/en/view/132587/musk-rsa-2048-decryption-rumor-ai">Musk says he has heard claims that AI lab cracked RSA-2048</a>
+- <a href="https://saweis.net/posts/rsa-896.html">Factoring RSA-896 with Claude（Weis 原文）</a>
+- <a href="https://cirg.org">Cryptography Incident Review Group</a>
+- <a href="https://scottaaronson.blog/">Shtetl-Optimized（Aaronson 部落格）</a>
+- <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses">Discovering cryptographic weaknesses（Anthropic）</a>
+- <a href="https://eprint.iacr.org/2026/2131">Forging 1024-bit RSA signatures in nearly SNFS time（IACR ePrint 2026/2131）</a>
+- <a href="https://postquantum.com/security-pqc/rsa-896-factored-claude-gpus/">RSA-896 factored with Claude and GPUs（postquantum.com）</a>
+- <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-cryptanalysis-assumption-horizon-202610/">CSA Research Note: AI Cryptanalysis and the Cryptographic Assumption Horizon</a>
+- <a href="https://finance.biggo.com/news/844c0a7f-d1e8-43bb-9d54-fd413cb82c7f">Anthropic-Linked Encryption Rumors Rattle Crypto Markets（BigGo）</a>
+- <a href="https://finance.yahoo.com/markets/crypto/articles/coinbase-says-client-assets-safe-102346289.html">Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption</a>
+- <a href="https://securityweek.com/google-deepminds-ai-agents-make-1024-bit-rsa-keys-cheaper-to-attack">Google DeepMind's AI Agents Make 1024-bit RSA Keys Cheaper to Attack（SecurityWeek，僅據搜尋摘錄）</a>
+- <a href="https://www.sectigo.com/root-causes/root-causes-689-rsa-1024-attacks-accelerate-rsa-2048-holds">Root Causes 689: RSA-1024 Attacks Accelerate, RSA-2048 Holds（Sectigo）</a>
+- <a href="https://en.coinotag.com/bitcoin-cirg-rsa-2048-ai-rumor-21-cryptographers">Bitcoin Unmoved as 21 Cryptographers Form CIRG（Coinotag）</a>
+- <a href="https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-gaining-today-93CH-5055322">Why is Coinbase stock gaining today?（Investing.com）</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ SpaceX與Tesla全股票合併
+          <span class="takeaway">部分證實｜談判屬實且有兩家公司 SEC 文件背書，但「接近達成」是 WSJ 單一消息源，「至少 20% 溢價」是市場推估而非交換條件</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261130-2004@SpaceX%E8%88%87Tesla%E5%85%A8%E8%82%A1%E7%A5%A8%E5%90%88%E4%BD%B5">2026-11-30 20:04 觀點彙整</a></p>
+          
+          <h2>深查：SpaceX 與 Tesla 全股票合併</h2>
+<p><strong>裁定</strong>：【部分證實】
+談判屬實且有兩家公司 SEC 文件背書，但「接近達成」是 WSJ 單一消息源，「至少 20% 溢價」是市場推估而非交換條件。</p>
+<p>細節：合併評估、特別委員會、全股票結構，均有官方文件或 Musk 公開發言佐證。但沒有任何公司確認「接近達成」，FT 於 11 月 24 日引述消息人士稱「尚未接近協議」，與 WSJ 說法有落差。20% 溢價出自 WSJ 轉述「投資人與顧問認為需要」，並非委員會談定的條件。</p>
+<h3>查證過程與證據</h3>
+<ul>
+<li>【事實】Musk 於 10 月 20 日 SpaceX 第三季法說會確認雙方已各自成立獨立董事特別委員會，自稱「利益衝突方」不參與談判，並說「假設合併是必然，是言過其實」（NBC、CNBC，2026-10-20/23）。</li>
+<li>【事實】SpaceX 10 月 22 日 10-Q 前瞻性聲明段落直接讀到「the evaluation of a potential combination with Tesla, Inc.」字樣（EDGAR）。多家媒體引述同份文件：任何合併「須經特別委員會、董事會及控股股東進一步核准」，即 Musk 本人握有最終否決權（Decrypt、Barron's 轉載，2026-10-24）。</li>
+<li>【事實】Tesla 第三季 10-Q 載明對 SpaceX 的 28.65 億美元股權投資，IPO 相關出售限制於 2026 年 12 月到期；特別委員會段落未能在截取範圍內直接讀到，僅據轉述。</li>
+<li>【傳聞→多源】三家獨立媒體各自引述消息人士：Bloomberg 11 月 12 日稱最快 12 月宣布、也可能延至 2027 年初，主要障礙是如何切割 Tesla 中國業務；FT 11 月 24 日披露委員會成員（Tesla：Denholm、Wilson-Thompson、Hartung；SpaceX：Botha、Glein）及顧問（Evercore 對 Goldman、Morgan Stanley），但稱協議「尚未接近」；WSJ 11 月 29 日稱年底前或稍後可達成全股票協議，換股比例仍是主要未決事項。</li>
+<li>【傳聞】「約 20% 以上溢價」：WSJ 原文為「投資人與顧問認為需達 20% 以上才能贏得足夠股東票」，以週五收盤價推算約每股 Tesla 換 3.6 股 SpaceX、Tesla 估值約 1.9 兆美元。這是市場推算，非雙方開出的條件。</li>
+<li>【機構估計】RBC、JPMorgan 估溢價 20–35%；CLSA 假設 35%、目標價 520 美元；HSBC 模型 33%（約每股 507 美元）。Gerber Kawasaki、Founder ETFs 則認為股東重疊度高，可能無實質溢價（2026-10-23）。</li>
+<li>【事實】Tesla 12 月 3 日股東會議程無合併表決；Musk 稱 Tesla 方需「全部流通股過半」而非投票數過半通過。</li>
+<li>【事實】11 月 30 日盤前 TSLA 漲約 2%，SPCX 跌約 1%。雙方均未對 WSJ 報導置評。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p>對 SPCX 而言，全股票合併意味 SpaceX 須新發行約等於 Tesla 市值乘以溢價的股數，溢價每高 10 個百分點，現有 SPCX 股東稀釋就多一截，這解釋了週一盤前 SPCX 與 TSLA 反向走勢。受益方是 Tesla 股東（溢價）與 Musk 本人：Barclays 估他在合併後握約 37% 股權、56% 投票權，Electrek 指出變更控制權還會觸發其 2025 年獎酬加速歸屬。受害方是 SPCX 少數股東，以及透過 WARP、UFO、ARKX 等 ETF 間接持有 SPCX 的投資人，他們將被動承受稀釋與治理結構從一股一票轉為超級投票權。</p>
+<p>反方觀點必須並陳：William Blair 認為 Musk 的動機是控制權而非業務綜效，「很難找到非合併不可的實質機會」；HSBC 的 Tyndall 質疑兩家公司客戶完全不同，晶片合作已透過 Terafab 進行，無需合併。監管面有歐盟、中國（Tesla 關鍵市場）與美國國防合約的國安審查，以及德州候任檢察長已承諾嚴查。市場敘事最失真之處，是把分析師的溢價模型當成已談定條件，以及忽略 FT 與 WSJ 對進度的分歧。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>12 月 3 日 Tesla 股東會</strong>：若管理層在問答中談及換股比例或時程，升級為「接近達成」；若重申「已說完該說的」，維持現狀。</li>
+<li><strong>8-K 與合併協議公告</strong>：年底至 2027 年初若出現正式 8-K，裁定升級為【證實】；若 2027 年第一季仍無，WSJ「年底前」時程即被推翻。</li>
+<li><strong>S-4 或委託書</strong>：換股比例與溢價數字只有在此文件才算【事實】，屆時可驗證 20% 是否成立。</li>
+<li><strong>Tesla 持有 SPCX 的 IPO 限售於 2026 年 12 月到期</strong>：若 Tesla 處分持股，暗示合併談判降溫。</li>
+<li><strong>中國業務切割方案</strong>：Bloomberg 指為最大障礙，若出現分拆或合資結構消息，代表障礙已解。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>WSJ 原文付費牆無法讀取，內容據 Investing.com 與 StockAnalysis 轉述；FT 原文同樣僅據 Yahoo 轉述。</li>
+<li>SpaceX 10-Q 中「特別委員會、董事會、控股股東核准」段落僅據多家媒體一致引述，EDGAR 直接讀到的是前瞻性聲明段落。Tesla 10-Q 特別委員會段落未能直接讀到。</li>
+<li>Musk 持有 SpaceX 投票權數字各方分歧，82.3%（招股書）至 85%（媒體估算）；兩公司市值依日期不同在 1.5 至 1.9 兆美元間浮動。</li>
+<li>CLSA 原始報告、Seeking Alpha 反方文章、CNN 報導均無法取得原文。</li>
+<li>雖有 WSJ、Bloomberg、FT 三個獨立消息管道，但消息人士可能重疊，且三者對進度描述不一致。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html">SpaceX and Tesla near all-stock merger deal, WSJ reports（Investing.com 轉載）</a>
+- <a href="https://stockanalysis.com/news/spacex-tesla-merger-close-all-stock-deal/">SpaceX and Tesla near all-stock merger, with Tesla shareholders expected to need premium of about 20%</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm">SpaceX 10-Q 2026 Q3（EDGAR）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm">Tesla 10-Q 2026 Q3（EDGAR）</a>
+- <a href="https://decrypt.co/381753/spacex-filing-elon-musk-final-word-tesla-merger">SpaceX Filing Gives Elon Musk the Final Word on Tesla Merger（Decrypt）</a>
+- <a href="https://finance.yahoo.com/markets/stocks/articles/spacex-filing-gives-elon-musk-193602724.html">SpaceX Filing Gives Elon Musk the Final Word（Barron's 轉載）</a>
+- <a href="https://www.tokenpost.com/news/business/40140">SpaceX Filing Requires Controlling Shareholder Approval（TokenPost）</a>
+- <a href="https://www.nbcnews.com/business/business-news/elon-musk-spacex-tesla-merger-rcna604685">Elon Musk says SpaceX and Tesla have formed special committees（NBC）</a>
+- <a href="https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html">SpaceX-Tesla merger chatter takes center stage（CNBC）</a>
+- <a href="https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/">SpaceX could announce Tesla merger in December: report（Electrek）</a>
+- <a href="https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-directors-hold-talks-111930850.html">SpaceX and Tesla Directors Hold Talks（FT 轉述）</a>
+- <a href="https://www.wealthprofessional.ca/news/industry-news/tesla-holders-may-get-no-premium-to-swap-into-musks-merged-spacex/393848">Tesla holders may get no premium to swap into Musk's merged SpaceX</a>
+- <a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262325847-tesla-shareholder-meeting-preview-spacex-merger-swap-ratio-musk-control-tradingkey">Tesla Shareholder Meeting Preview（TradingKey）</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>❓ 聯發科取消2奈米旗艦SoC
+          <span class="takeaway">證據不足｜「取消」與「否認」其實不完全矛盾：兩邊可能都在說「2027 年有旗艦，但沿用 9600 Pro 的 2 奈米晶粒」，市場把「無全新晶粒」誤讀成「放棄 2 奈米」</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261130-2004@%E8%81%AF%E7%99%BC%E7%A7%91%E5%8F%96%E6%B6%882%E5%A5%88%E7%B1%B3%E6%97%97%E8%89%A6SoC">2026-11-30 20:04 觀點彙整</a></p>
+          
+          <h2>深查：聯發科取消2奈米旗艦SoC（Dimensity 9700）</h2>
+<p><strong>裁定</strong>：【證據不足】
+「取消」與「否認」其實不完全矛盾：兩邊可能都在說「2027 年有旗艦，但沿用 9600 Pro 的 2 奈米晶粒」，市場把「無全新晶粒」誤讀成「放棄 2 奈米」。</p>
+<p>裁定細節：「取消 Dimensity 9700 專案」一說全部出自工商時報 11 月 30 日單篇報導的匿名供應鏈／晶圓代工業者，聯發科未證實；「因 2 奈米設計成本過高」是該報導引述匿名「晶片業者分析」，不是聯發科說法。公司在 11 月 26 日向 DIGITIMES 否認的是「2027 年不推旗艦 SoC」，但沒有否認「沿用晶粒」或「取消 9700 這個代號」。</p>
+<h3>查證過程與證據</h3>
+<ul>
+<li>【傳聞｜2026-11-30】工商時報記者張珈睿報導：供應鏈消息指聯發科「取消明年旗艦手機晶片天璣9700相關專案」；晶圓代工業者透露「明年旗艦產品應已近期完成流片，且將採用同一 SoC Die」；全新旗艦恐等到 2028 年直上台積電 A14。所有來源均匿名，文中無聯發科回應。</li>
+<li>【傳聞｜2026-11-30】同篇引述「晶片業者分析」：2 奈米晶片設計成本約 7 億美元、較 3 奈米高四成。此數字與 IBS 多年前公布的估算（2 奈米約 7.25 億美元、3 奈米約 5.8～5.9 億美元）一致，屬通用業界估計，並非聯發科內部數據，也不是公司給的取消理由。</li>
+<li>【事實｜2026-11-26】DIGITIMES 記者劉憲杰報導：聯發科「鄭重否認」2027 年不推天璣 9700 或只推 9600 加強版，表示「旗艦手機 SoC 新品開發未中斷，2027 年仍會照原定計畫推出」。為記者轉述，非聲明原文；DIGITIMES 英文版付費牆，僅見導言。中國媒體（IT之家、快科技等）11 月 27 日起的報導全部轉引自 DIGITIMES，不是獨立來源。</li>
+<li>【事實｜2026-11-30】聯發科官網新聞室 11 月無任何澄清稿；本次搜尋亦未找到公開資訊觀測站重訊。公司回應僅止於媒體口頭回覆。</li>
+<li>【事實｜2026-09-15】聯發科官方新聞稿：Dimensity 9600 Pro 採「新 2 奈米製程」，首批手機當季上市。工商時報稱迄今僅 vivo X500 Pro／Pro Max、OPPO Find X10 Pro Max 採用，此部分為該報說法。</li>
+<li>【事實｜2026-10-30】Q3 法說逐字稿（投資網站轉錄）：執行長蔡力行稱 2 奈米 9600 Pro 旗艦出貨帶動第三季表現；財務長顧大為稱 2027 年全年營益率「應高於 20%」；AI ASIC 2027 營收目標「約 160 億美元的高端」。全場未提 2027 手機旗艦路線圖，也未提記憶體漲價對手機的衝擊。</li>
+<li>【傳聞｜無日期】英文聚合網站 Scout 聲稱「路透無法獨立證實取消說」且提到「X 上流傳的 2 奈米成本說」，但無作者、無路透連結，引用連結與內容不符。本報告不採信其「路透」宣稱。</li>
+</ul>
+<p>溯源結論：取消說＝單一來源（工商時報匿名業界）；否認說＝單一來源（DIGITIMES 轉述）。N 家媒體轉載不構成交叉驗證。</p>
+<h3>供應鏈與持股意涵</h3>
+<ul>
+<li><strong>2454 聯發科</strong>：最合理的讀法是「2027 年推出以 9600 Pro 晶粒為基礎的改款旗艦，全新晶粒延至 2028 年 A14」。若屬實，研發費用節省、營益率守 20% 以上的指引更易達成，但旗艦話語權對高通（QCOM）可能弱化；反方觀點是旗艦手機僅是手機營收一部分，手機已降至營收 37%（Q3），市場對「旗艦掉隊」的反應相對 ASIC 160 億美元的量體偏小。</li>
+<li><strong>TSM 台積電</strong>：即使沿用晶粒，9600 Pro 本就在 2 奈米投片，台積電 2 奈米訂單不因此減少；真正變數是 2027 年沒有新 2 奈米 tape-out，但 A14 的 2028 年需求補上。對台積電先進製程訂單影響中性。</li>
+<li><strong>市場敘事失真處</strong>：「成本過高所以取消」把業界通用估算嫁接成公司決策理由；同時忽略記憶體漲價（工商時報稱 Q4 記憶體占旗艦 BOM 35%）才是旗艦手機需求疲弱的主因，與 2 奈米設計成本無直接關係。</li>
+</ul>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027 年 1 月底 Q4 法說</strong>：若公司說明 2027 旗艦產品定位（全新晶粒 vs 改款）或 2027 手機研發費用方向，可直接裁定；若管理層被問到仍只重複「如期推出」，維持【證據不足】。</li>
+<li><strong>2027 年第 3～4 季旗艦發表</strong>：若新旗艦 CPU／NPU 架構與 9600 Pro 相同、僅時脈調整，則「沿用晶粒」升級為【證實】；若為全新設計，則工商時報說法被推翻。</li>
+<li><strong>vivo X600 等首發機型規格流出（2027 年中）</strong>：晶片代號與架構可提前驗證。</li>
+<li><strong>台積電 2027 年 2 奈米客戶投片新聞／A14 時程（2026 年 4 月技術論壇後）</strong>：確認聯發科是否出現在 A14 首波名單。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>取消說與否認說各為單一來源，均無具名人士，也無公司書面聲明。</li>
+<li>DIGITIMES 英文全文在付費牆內，僅據中文版一段與英文導言。</li>
+<li>7 億美元設計成本為業界估算，無法證實是聯發科實際數字。</li>
+<li>工商時報稱「聯發科強調明年營益率站穩 2 成以上」可對應 Q3 法說財務長發言，但該報導未將此句呈現為對取消傳聞的回應。</li>
+<li>本報告未採信無來源的「路透查證」聚合內容。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.ctee.com.tw/news/20261130700088-430501">手機迭代掉隊？聯發科天璣9700傳取消 業界曝「集火ASIC」 - 工商時報</a>
+- <a href="https://www.ctee.com.tw/news/20261130700088-439901">聯發科旗艦手機戰線收斂 - 工商時報</a>
+- <a href="https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000776021_7ODLYIER3I39K00SNAHSR">聯發科2027年不出手機旗艦SoC？ 官方闢謠：一定登場 - DIGITIMES</a>
+- <a href="https://www.digitimes.com/news/a20261126PD210/flagship-mediatek-soc-mobile-launch.html">MediaTek confirms 2027 flagship mobile SoC launch, dismisses cancellation rumors - DIGITIMES Asia</a>
+- <a href="https://www.techbang.com/posts/135220-mediatek-refutes-dimensity-rd-suspension-rumors">聯發科火速闢謠：2027年2奈米新晶片照常推出 - T客邦</a>
+- <a href="https://news.17173.com/content/11272026/083128438.shtml">vivo X600又要拿下首发权 联发科辟谣：天玑9700正常迭代 - 17173</a>
+- <a href="https://news.17173.com/content/11302026/113316437.shtml">虽有辟谣然风声不止：传联发科技天玑 9700 芯片将复用 9600 Pro 的 SoC Die - 17173</a>
+- <a href="https://www.mediatek.com/press-room/mediatek-dimensity-9600-pro-sets-new-standard-for-flagship-smartphone-chips">MediaTek Dimensity 9600 Pro Sets New Standard for Flagship Smartphone Chips - MediaTek 官方新聞稿</a>
+- <a href="https://www.mediatek.com/press-room">MediaTek Press Room</a>
+- <a href="https://www.investing.com/news/transcripts/earnings-call-transcript-mediatek-tops-q3-2026-estimates-as-stock-falls-93CH-4989438">Earnings call transcript: MediaTek tops Q3 2026 estimates - Investing.com</a>
+- <a href="https://www.tomshardware.com/news/firm-estimates-a-2nm-chip-now-costs-dollar725-million-to-design">Firm Estimates a 2nm Chip Now Costs $725 Million to Design - Tom's Hardware</a>
+- <a href="https://thedailyscout.com/s/hWCAcpF2RS0">MediaTek cancels Dimensity 9700, shifts to ASICs - Scout 聚合頁（不採信）</a></p>
         </div>
       </details>
       
