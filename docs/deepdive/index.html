@@ -65,11 +65,213 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-11-30 20:45｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-12-01 08:48｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
+    <summary>📅 2026-12-01（3 題）</summary>
+    <div class="day-body">
+      
+      <details class="topic">
+        <summary>⚠️ GPU租金急跌與伺服器庫存
+          <span class="takeaway">部分證實｜「跌30~40%」只是The Information引述的一位匿名高管說法，且限多年期B300類租約；一手成交指數顯示跌勢集中在B300與東南亞對中容量，H100/H200反而上漲</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261201-0802@GPU%E7%A7%9F%E9%87%91%E6%80%A5%E8%B7%8C%E8%88%87%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%BA%AB%E5%AD%98">2026-12-01 08:02 觀點彙整</a></p>
+          
+          <h2>深查：GPU租金急跌與伺服器庫存</h2>
+<p><strong>裁定</strong>：【部分證實】
+「跌30~40%」只是The Information引述的一位匿名高管說法，且限多年期B300類租約；一手成交指數顯示跌勢集中在B300與東南亞對中容量，H100/H200反而上漲。</p>
+<p>細節：兩項宣稱的原始出處都可追到，但「30~40%」是單一來源，「未售整機」實際是對中出租容量的GPU轉售潮與東南亞出貨凍結，並非台灣ODM出現滯銷庫存。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源</strong>：宣稱來自The Information 11/30報導，原文付費牆，僅據Newsquawk與其他轉述。該報導稱一位推論服務商高管表示「部分最先進晶片多年期租金在幾週內跌30~40%」，另有轉述版本寫「跌20%以上」；伺服器賣家提供折價與加快交付；中國客戶取消已預訂的neocloud容量。【傳聞】單一匿名來源，2026-11-30。</p>
+<p><strong>獨立成交資料比對（Ornn交易加權指數，11/29結算）</strong>【事實】：
+- B300：$10.72/GPU-hr，7日 -6.5%、30日 -16.5%。
+- B200：$9.49，7日 +4.5%、30日 -2.9%。
+- H200：$7.15，7日 +23.5%、30日 +30.2%。
+- H100 SXM：$3.20，7日 +10.0%、30日 +5.6%。
+- Silicon Data H100 neocloud指數11/1 $2.93 → 11/30 $3.04。
+- Liquid Compute B300：10月底 $7.72 → 11/24 $7.19，-6.9%（經BigGo轉述）【機構估計】。
+- Flopper.io追蹤38家供應商：11/11~16 有27次定價調整，26次是漲價。【事實】2026-11-23。</p>
+<p>結論：即期/按需市場無任何指數顯示30~40%跌幅；跌勢僅在B300，而且B300高點本就出現在管制令公布前。</p>
+<p><strong>政策與出貨凍結</strong>【事實】：
+- BIS 11/16公布、11/19生效之暫行最終規則「Addressing Remote Access to Advanced Semiconductors」，對馬來西亞、新加坡、泰國、印尼、巴西新增先進晶片許可要求，並管制向中國總部企業遠端供算力的海外資料中心；美商消費者可豁免。
+- FT 11/26報導輝達要求Dell與Supermicro暫停向上述四國出貨AI伺服器，訂單滯留工廠，期限未定（僅據CRN Asia等轉述，未讀到FT原文）。</p>
+<p><strong>「未售整機」的實情</strong>：CNBC 11/25引GPU Mart總裁Duhamel與兩位消息人士：規則公布後市場出現「異常大量」輝達GPU求售，含「數千顆B300」，原本供租給中國客戶的資料中心使用；CNBC未說明是新整機或二手，也未提價格。【事實（現象）／證據不足（規模與價格）】</p>
+<p><strong>需求端反證</strong>【事實】：
+- 輝達Q3 FY27（11/17）營收$115.8B、資料中心$107.6B年增110%，Q4展望$130B±3%，已排除中國資料中心收入。
+- 鴻海11/12法說：Q4與2027年AI機櫃出貨「仍將高雙位數成長」，未提庫存或東南亞風險。
+- 一位輝達員工向The Information稱東南亞佔晶片營收10~15%，近半與中國終端用戶相關（轉述）【傳聞】。</p>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>市場敘事失真處</strong>：把「對中出租容量被迫釋出」解讀為「需求轉弱」。受衝擊的是以中國客戶為主的東南亞neocloud（YTL Power 11/26盤中一度跌13.7%）與其融資方；受益的是能以折價接手B300的美系雲業者。Musk稍早也稱大型訓練區塊租金在漲、小量（&lt;5k GPU）在跌，與指數的分化一致。</p>
+<p><strong>NVDA</strong>：真正風險是東南亞對中部分（粗估佔營收5~7%），而非全球需求；輝達表示指引已納入出口管制評估、未啟動減產（轉述）。若許可申請停滯超過90天窗口，B300轉售潮會壓抑新機訂單。</p>
+<p><strong>2317鴻海</strong>：出貨凍結直接衝擊的是Dell/Supermicro對東南亞的訂單，鴻海主力客戶為美系hyperscaler，法說指引未變；但若東南亞neocloud退單，GB300機櫃排程可能微幅遞延。</p>
+<p><strong>TSM</strong>：短期無影響，CoWoS以hyperscaler與Rubin為主；需觀察B300轉售是否影響Blackwell Ultra末期拉貨。</p>
+<p><strong>反方觀點</strong>：Goldman與IFP認為非中國需求到2027年仍超過供給；JPMorgan引Bloomberg數據稱11月B200均價較10月高10.9%、H100高6.7%（轉述）。CoreWeave 11/24跌11.85%反映的更多是信用與covenant疑慮，而非算力需求。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>每日</strong>：Ornn B300指數若跌破$9（較高點-37%）且B200/H200轉跌，升級為全面降價；若H100/H200續漲，維持「結構性分化」結論。</li>
+<li><strong>2027-02中旬</strong>：BIS 90天申請窗口到期，輝達是否恢復對四國出貨。</li>
+<li><strong>2027-02下旬</strong>：輝達Q4 FY27財報與Dell財報，看東南亞營收與庫存天數。</li>
+<li><strong>2026-12-05前後</strong>：鴻海11月營收，及2027-03法說是否下修AI機櫃成長率。</li>
+<li><strong>TrendForce 2027年Q1 AI伺服器出貨預估</strong>是否從年增28%以上下修。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>30~40%為The Information單一匿名來源，原文付費牆，無法確認樣本與合約條件。</li>
+<li>FT出貨暫停報導僅據轉述。</li>
+<li>Ornn H200頁面自身30日低點數字與表格不一致；Silicon Data頁面FAQ與標題價格矛盾，已採較新的指數值。</li>
+<li>「未售整機」在所有一手來源中都是GPU容量轉售，未找到任何台灣ODM庫存數據。</li>
+<li>Musk說法來自X貼文，SpaceX調價與Anthropic不續租5萬顆H200皆僅據SemiAnalysis客戶報告轉述。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://data.ornn.com/markets">Ornn GPU rental indexes (markets overview)</a>
+- <a href="https://data.ornn.com/markets/h100-sxm">Ornn OCPI-H100</a>
+- <a href="https://data.ornn.com/markets/h200-sxm">Ornn OCPI-H200</a>
+- <a href="https://www.silicondata.com/products/silicon-index/h100">Silicon Data H100 Rental Price Index</a>
+- <a href="https://flopper.io/docs/gpu-rental-prices-nvidia-fallout-so-far">Flopper.io: GPU Rental Prices in the November AI Rout</a>
+- <a href="https://www.newsquawk.com/headlines/some-nvidia-nvda-servers-are-piling-up-and-rental-rates-are-falling-the-information-reports">Newsquawk: Some Nvidia servers are piling up and rental rates are falling, The Information reports</a>
+- <a href="https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html">CNBC 11/25: Nvidia sellers seek new buyers as U.S. curbs China AI chip access</a>
+- <a href="https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html">CNBC 11/26: Nvidia chip buyers told to rule out Chinese renters</a>
+- <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Federal Register: Addressing Remote Access to Advanced Semiconductors</a>
+- <a href="https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology">BIS press release</a>
+- <a href="https://www.crnasia.com/news/2026/components-and-peripherals/nvidia-halts-server-shipments-to-southeast-asia-as-us-tighte">CRN Asia: Nvidia halts server shipments to Southeast Asia (FT轉述)</a>
+- <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027">NVIDIA Q3 FY2027 財報新聞稿</a>
+- <a href="https://money.udn.com/money/story/5612/9874471">經濟日報：鴻海法說會 Q4與明年AI伺服器機櫃持續高雙位數成長</a>
+- <a href="https://finance.biggo.com/news/30998665-bbbf-475b-9a8f-a2b1b09dabdf">BigGo Finance: Nvidia B300 Rental Rates Plunge 7% (Liquid Compute數據)</a>
+- <a href="https://learninvestnote.substack.com/p/gpu">learn.invest Substack: 輝達暫停出貨東南亞、GPU租金開始鬆動</a>
+- <a href="https://huggingnews.com/ai/spacex-average-gpu-rents-rise-as-demand-for-large-training-blocks-offset-ebefd53c">HuggingNews: SpaceX average GPU rents rise (Musk X貼文)</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ Amazon外售Trainium晶片
+          <span class="takeaway">部分證實｜外售意圖與「2027 年底」時程已由 Jassy 在財報會公開確認；但「正在 AWS 外部資料中心測試」僅有 Bloomberg 單一來源，且銷售形式是整機系統而非晶片</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261201-0802@Amazon%E5%A4%96%E5%94%AETrainium%E6%99%B6%E7%89%87">2026-12-01 08:02 觀點彙整</a></p>
+          
+          <h2>深查：Amazon 外售 Trainium 晶片</h2>
+<p><strong>裁定</strong>：【部分證實】
+外售意圖與「2027 年底」時程已由 Jassy 在財報會公開確認；但「正在 AWS 外部資料中心測試」僅有 Bloomberg 單一來源，且銷售形式是整機系統而非晶片。</p>
+<p>補充：宣稱中「評估直接銷售」已過時，Amazon 的立場從 4 月「quite possible」→ 6 月「洽談中」→ 10 月「intend to do so late in 2027」，是明確承諾而非評估。但首批出貨最早 2027 年底，對 2026～2027 上半年的 NVDA/TSM 供應鏈沒有實質影響。</p>
+<h3>查證過程與證據</h3>
+<p>溯源結果：此議題有三層原始出處。(1) Amazon 官方：2026/4/9 股東信、6/18 DeSantis 對 Bloomberg 的說法與 AWS 發言人聲明、10/29 Q3 財報會。(2) Bloomberg 2026/11/29 報導（Matt Day 撰稿，付費牆，僅據 TrendForce、TechSpot 等轉述）。(3) 大量二手媒體（TechTimes、Forbes 專欄、加密媒體等）皆改寫自上述兩者，不構成獨立來源。</p>
+<ul>
+<li>【事實｜2026/10/29】Jassy 於 Q3 財報會開場稿：「customers continue encouraging us to make it available outside of AWS. We intend to do so late in 2027.」回答 Goldman Sachs 提問時補充「we are going to have a very significant business selling chips externally, and we are going to start in late 2027」，並稱晶片供應「Everybody gets an allocation」，內外分配「probably every year」檢討。（Motley Fool 全文逐字稿）</li>
+<li>【事實｜2026/6/18】DeSantis 向 Bloomberg 證實 AWS 正與其他公司洽談將 Trainium 售予其資料中心，未透露對象；AWS 發言人 Doron Aronson 向 TechCrunch 稱洽談處於「early stages」，並重申「歷史上拒絕直接售晶片的請求」。同週 DeSantis 在 VivaTech 稱 Trainium3「largely sold out」（Bloomberg 稿，台北時報轉載）。</li>
+<li>【事實｜2026/4/9】Jassy 股東信：晶片業務年化營收逾 200 億美元；若為獨立公司對外銷售，年化約 500 億美元（假設性數字）；「quite possible we'll sell racks of them to third parties」。形式是整櫃（racks），非散片。</li>
+<li>【事實｜2026/7/31】Amazon 官網：晶片業務年化營收已逾 250 億美元；Uber 試用 Trainium3，Pinterest 為客戶。</li>
+<li>【傳聞｜2026/11/29】Bloomberg 報導：Amazon 工程團隊（Nafea Bshara、Ron Diamant 領軍）在非 AWS 自建的資料中心測試 Trainium，並驗證與第三方網通設備相容性；回聘 Mike Clayville 建立銷售策略；首批產品為整套 Trainium 系統，Graviton 可能跟進；Pinterest、Uber、Nasdaq 為企業客戶；DeSantis 稱取得 TSMC 足夠供應仍是關鍵挑戰，下一代 Trainium 將於「coming months」推出；晶片業務年增超過 100%，推估 2027 年底可達 1,000 億美元。以上全部僅據轉述，Amazon 未公開確認測試一事。</li>
+<li>【機構估計】SemiAnalysis 指 Trainium3 採 TSMC N3P；世芯（Alchip）為設計夥伴、Marvell 亦有合作。TSMC 3 奈米具體配額無公開數據。</li>
+<li>【事實｜截至 2026/12/1】re:Invent 2026（11/30～12/4）進行中，截至查證時尚無 Trainium 外售的正式發布；Garman 主題演講於 12/1 美西時間 8:30 開始，DeSantis 12/2 登場。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>AMZN</strong>：外售是把現有 AWS 內部「虛擬營收」（250 億美元年化）轉為可對外計價的硬體業務，敘事上利於估值重評。但 Jassy 自己承認：同一顆晶片放在 EC2/Bedrock 用五到六年，絕對營收與自由現金流更高。外售本質是在 TSMC 配額受限下的取捨，而非增量。Trainium3「largely sold out」、Anthropic 5GW 與 OpenAI 2GW 承諾已排滿，2027 年底前不存在可外售的餘裕。</p>
+<p><strong>TSM</strong>：中性偏正。Trainium 無論內用或外售都走 3 奈米與 CoWoS，外售不改變 TSMC 總需求，只改變需求歸屬。真正的變數是 Amazon 能否爭到更多 N3 配額，這取決於 2027 年 N3 擴產與 NVDA、AAPL 的競爭，Amazon 目前無法主導。</p>
+<p><strong>NVDA</strong>：市場把「外售 Trainium」解讀為正面對決，有兩處失真。一是時間：2027 年底才首批出貨，NVDA 當時已進入 Rubin 世代。二是形式：Trainium4 已宣布採用 NVLink Fusion，Amazon 定位是「與 NVDA 共存的異質系統」而非替代。Motley Fool 等觀點認為是長期威脅、非近期衝擊；分析普遍指出 Neuron SDK 相較 CUDA 生態仍弱，是外售給非 AWS 客戶的最大障礙。</p>
+<p><strong>AVGO</strong>：若 Amazon 的 ASIC 成為可外售商品，等於多一家與 Broadcom 客製 ASIC 模式競爭的供應商，但 AVGO 的主要客戶（GOOG、META、OpenAI）不太可能改買 Amazon 系統。影響有限，反而凸顯「自研 ASIC 外售」趨勢可能被 Google TPU 外售敘事複製。</p>
+<p><strong>台廠</strong>：整機系統外售意味伺服器 ODM（緯穎、鴻海）訂單形態從 AWS 自用規格轉為可配置商用機櫃，2027 下半年起有潛在增量，現階段僅屬方向性。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2026/12/1～12/4 re:Invent</strong>：若 Garman 或 DeSantis 正式宣布外售產品名稱、合作客戶或 Trainium4 時程，Bloomberg「測試中」宣稱升級為【事實】；若隻字未提，維持【傳聞】。</li>
+<li><strong>2027/2 Q4 財報會</strong>：Jassy 是否重申「late 2027」並揭露外售營收認列方式；若改口延後，裁定下修。</li>
+<li><strong>2027 年 TSMC 法說</strong>：N3 產能擴充進度與 AI 占比，決定 Amazon 可外售的實際量。</li>
+<li><strong>Pinterest、Uber、Nasdaq 任一方公開確認採購 Trainium 系統</strong>：將客戶名單從【傳聞】升級為【事實】。</li>
+<li><strong>Neuron SDK 開源進度與第三方框架支援</strong>：判斷外售給非 AWS 客戶是否有軟體基礎。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>Bloomberg 11/29 原文在付費牆內，無法取得全文；所有「測試」、「Clayville」、「1,000 億美元」細節皆為二手轉述，且全部來自同一篇報導，不構成交叉驗證。</li>
+<li>「Jassy 承認比先前預測晚」在部分媒體（如 TechTimes）被歸於 Trainium，核對逐字稿後確認該句出自 CFO Olsavsky，且談的是 Amazon Leo 衛星，與晶片無關。</li>
+<li>「500 億美元」為股東信中的假設性獨立估值，非營收目標；「1,000 億美元」為 Bloomberg 外推，Amazon 從未表述。</li>
+<li>「fourth pillar」措辭源自 GeekWire 記者對 Bezos 7 月 Fortune 訪談的歸納，非 Bezos 原話。</li>
+<li>TSMC 3 奈米配額、世芯 CoWoS 預訂量等數據僅見於社群貼文或付費專欄（天下雜誌），未納入結論。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/">Amazon (AMZN) Q3 2026 Earnings Call Transcript - The Motley Fool</a>
+- <a href="https://techcrunch.com/2026/06/18/amazon-hopes-to-challenge-nvidia-more-directly-by-selling-its-ai-chips">Amazon hopes to challenge Nvidia more directly by selling its AI chips - TechCrunch, 2026/6/18</a>
+- <a href="https://www.taipeitimes.com/News/biz/archives/2026/06/20/2003859401">Amazon in talks to sell Trainium (Bloomberg via Taipei Times), 2026/6/20</a>
+- <a href="https://techcrunch.com/2026/04/09/amazon-ceo-takes-aim-at-nvidia-intel-starlink-more-in-annual-shareholder-letter/">Amazon CEO takes aim at Nvidia, Intel, Starlink in annual shareholder letter - TechCrunch, 2026/4/9</a>
+- <a href="https://www.aboutamazon.com/news/aws/amazon-ai-chips-business-history">How Amazon became one of the world's top chip companies - About Amazon, 2026/7/31</a>
+- <a href="https://www.trendforce.com/news/2026/11/30/news-amazon-reportedly-pushes-direct-ai-chip-sales-to-rival-nvidia-tsmc-3nm-capacity-could-pose-a-challenge/">Amazon Reportedly Pushes Direct AI Chip Sales; TSMC 3nm Capacity Could Pose a Challenge - TrendForce, 2026/11/30</a>
+- <a href="https://explainx.ai/blog/amazon-trainium-outside-aws-late-2027-jassy-bloomberg-what-is-confirmed-november-2026">Amazon Trainium Outside AWS in Late 2027: What Is Confirmed - explainx.ai</a>
+- <a href="https://gigazine.net/gsc_news/en/20260619-amazon-trainium">Amazon selling Trainium talks - GIGAZINE, 2026/6/19</a>
+- <a href="https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent">AWS Unveils AI Strategy From Chips to Agents at re:Invent 2026 - Seoul Economic Daily, 2026/12/1</a>
+- <a href="https://techcrunch.com/2025/12/02/amazon-releases-an-impressive-new-ai-chip-and-teases-a-nvidia-friendly-roadmap">Amazon releases new AI chip and teases Nvidia-friendly roadmap - TechCrunch, 2025/12/2</a>
+- <a href="https://newsletter.semianalysis.com/p/aws-trainium3-deep-dive-a-potential">AWS Trainium3 Deep Dive - SemiAnalysis</a>
+- <a href="https://www.techspot.com/news/114753-amazon-sell-trainium-ai-chips-directly-customers-starting.html">Amazon will sell its Trainium AI chips directly to customers starting in late 2027 - TechSpot</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ Google代理存取與收費限制
+          <span class="takeaway">部分證實｜核心方向正確，但日期錯一年：強制改用 MCP 自 2027/2/1、收費自 2027/4/1，且 Google 官方稱 99% 以上開發者不受影響</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261201-0802@Google%E4%BB%A3%E7%90%86%E5%AD%98%E5%8F%96%E8%88%87%E6%94%B6%E8%B2%BB%E9%99%90%E5%88%B6">2026-12-01 08:02 觀點彙整</a></p>
+          
+          <h2>深查：Google代理存取與收費限制</h2>
+<p><strong>裁定</strong>：【部分證實】
+核心方向正確，但日期錯一年：強制改用 MCP 自 2027/2/1、收費自 2027/4/1，且 Google 官方稱 99% 以上開發者不受影響。</p>
+<p>宣稱「自 4 月起」若指 2026 年 4 月則不成立；目前（2026/12/1）尚未有任何代理被收費或被強制切換。「大型代理」的門檻官方定義明確：單一 Cloud 專案、單一產品每日超過 5,000 次 MCP 請求才需進入付費的 Scaled 層。</p>
+<h3>查證過程與證據</h3>
+<p>溯源：此宣稱的原始出處是 Google 官方，非媒體臆測。11/24 Workspace Updates 部落格公告 MCP 伺服器與 CLI 正式 GA、分層制度與時程；11/25 Workspace 產品部落格補充六項「代理防護」與 AI Tools Addendum；細節載於開發者文件 tools-safety 與 quota-pricing 頁。The Information 11/28 的「開發者反彈」報導是唯一真正的獨立二手新聞源，其餘媒體（Forbes、Techmeme、DigitalToday、多家部落格）均改寫自上述兩類來源。</p>
+<ul>
+<li>【事實｜2026-11-24】Google 官方：AI 代理「必須透過 Workspace MCP 伺服器或 Workspace CLI 存取 Workspace 資料，而非直接呼叫 REST API」，技術強制執行自 2027/2/1。自該日起，直接呼叫 REST 的代理無論選擇哪個層級，皆鎖定在 Standard 層配額。</li>
+<li>【事實｜2026-11-24】Standard 層免費、無需綁信用卡，GA 的 MCP 伺服器（Gmail、Calendar、Drive、Docs、Sheets、Slides、Chat、Tasks）每日每專案每產品上限 5,000 次請求。Scaled 層計費自 2027/4/1 開始，僅涵蓋 Gmail、Calendar、Drive 三個 MCP 伺服器。</li>
+<li>【事實｜2026-11-24】官方定價頁：Scaled 層依操作複雜度分四桶，每千次請求 Light $0.10、Medium $0.20、Plus $0.25、Premium $0.50（讀取郵件串、下載檔案內容屬 Premium）。關鍵不對稱：REST API 在 Scaled 層有巨額每日免費額度（Gmail Light 桶每日 7,000 萬次），MCP「沒有任何每日免費額度」，自第一次成功請求即計費。量級折扣自每月 2 萬美元起跳。</li>
+<li>【事實｜2026-11-24】AI Tools Addendum（最後修訂 11/24）：任何由 AI 代理驅動的「GWS Access Tool」必須使用 Google MCP（含 CLI），不得偽裝分類規避；衍生資料（如嵌入向量）不得保存超過 30 天；禁止用於模型訓練、微調、蒸餾；斷線後須刪除資料。違反者 Google 可立即切斷存取。</li>
+<li>【事實｜2026-11-24】官方聲明「超過 99% 的活躍開發者」目前落在 Standard 層，不會增加任何費用。此主張與 2026/5/1 首次公布分層制時「少於 1% 需超越標準層」一致，但屬 Google 單方數據，無法外部驗證。</li>
+<li>【傳聞｜2026-11-28】The Information 報導企業客戶與開發者反彈，擔心成本上升、工作流中斷、Google 偏袒自家代理；Compound 共同創辦人 Peter Liu、Polyguard 執行長 Joshua McKenty 被點名引述。Google 發言人回應：自家代理遵守同一規則。此報導為付費牆內容，本報告僅據 DigitalToday、Techmeme 轉述，無法取得原文。</li>
+<li>【機構估計｜2026-11-27】獨立分析師 Martin Alderson 稱此為「首個對代理用途課稅的主要產品」：同一批郵件走 REST 幾乎免費，走 MCP 每千封約 $0.20；每用戶每月 1 萬次請求約折合 $2，對 ChatGPT、Claude 等 $20 月費方案構成毛利壓力。但他同時表示「不確定這行得通」。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>GOOG</strong>：這不是一次性的新營收來源，而是把 Workspace 資料存取權變成「可計量、可治理、可拒絕」的平台閘門。直接財務貢獻極有限（99% 開發者免費、折扣門檻 2 萬美元顯示目標是少數大型代理平台），真正價值在三處：一、外部代理（OpenAI、Anthropic 產品）存取 Gmail/Drive 的邊際成本從零變正，而 Gemini 內建於 Workspace 訂閱內，形成相對價格優勢；二、Addendum 禁止以 Workspace 資料訓練模型，直接封堵競爭對手的資料來源；三、MCP 架構讓 Google 掌握每個代理身分、範圍與審計，是企業銷售的賣點。</p>
+<p><strong>MSFT</strong>：Google 這步實質上是在跟隨 Microsoft 的方向。Microsoft Agent 365 已採「每代理實例授權」模式，Microsoft 365 E7 套餐內含、單獨購買約每用戶每月 $15（二手報導數據），且 Graph MCP 伺服器需 Frontier 預覽資格。兩大辦公套件同步朝「代理存取需付費、需身分」收斂，對第三方代理生態是結構性成本上升，對 MSFT 並非相對劣勢。</p>
+<p><strong>AMZN</strong>：無 Workspace 等同產品，直接影響小。間接而言，若「資料閘門收費」成為慣例，AWS 作為中立基礎設施反而是代理開發者的避風港，但這屬推論。</p>
+<p><strong>市場敘事失真處</strong>：一、把「2027 年 4 月」當成即將發生，實際還有四個月技術強制、五個月才開始計費；二、把它讀成 Workspace 漲價，實際是 Cloud 專案層級的 API 計費，不動每用戶訂閱價；三、低估反方：Alderson 本人指出執行難度（Google 只能靠行為側寫辨識「代理」）、用戶可匯出 CSV 繞道、代理降低轉換成本反而可能加速流失。Google 官方的 99% 數字若屬實，則「平台鎖定」更多是針對 OpenAI、Anthropic 這類少數巨量使用者的定向措施，而非廣泛課稅。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027/2/1 技術強制日</strong>：觀察是否如期執行、有無延後或放寬（如對開源 MCP 伺服器的處理，Google 至今未說明）。延後即代表反彈奏效，削弱「鎖定」論。</li>
+<li><strong>2027/4/1 計費啟動</strong>：Google Cloud 控制台配額儀表板實際出帳情況；Anthropic、OpenAI 是否調整 Gmail/Drive 連接器的用量上限或方案價格，是「代理稅」是否真正轉嫁的最直接訊號。</li>
+<li><strong>Alphabet 2027 Q1/Q2 財報電話會</strong>：管理層是否提及 Workspace API/MCP 營收或代理存取數據。若完全未提，證實財務貢獻可忽略。</li>
+<li><strong>The Information 後續或 FTC/歐盟 DMA 動向</strong>：Google 以守門人身分對競爭對手代理差別定價，是否引發反壟斷關注。出現調查則「平台鎖定」風險升級為監管風險。</li>
+<li><strong>Microsoft 是否跟進</strong>對 Graph 直接呼叫的代理設下類似限期：若跟進，確認產業慣例；若反向開放，Google 的做法將成競爭劣勢。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>所有定價、日期、條款均來自 Google 一手文件，可信度高；但「99% 開發者不受影響」為 Google 單方數據，無獨立驗證。</li>
+<li>「開發者反彈」僅有 The Information 單一獨立來源，且為付費牆內容，本報告依賴韓媒與 Techmeme 轉述。</li>
+<li>Microsoft Agent 365 定價數字來自部落格與 Computerworld 轉述，未查核微軟官方定價頁。</li>
+<li>未找到任何賣方分析師針對此事件的研究報告，「對 GOOG 財務影響極小」屬本報告依官方門檻與折扣結構的推論。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://developers.google.com/workspace/tools-safety?hl=en">Google Workspace standardized model for agent tools and APIs</a>
+- <a href="https://developers.google.com/workspace/guides/quota-pricing">Google Workspace quota pricing (Scaled Tier)</a>
+- <a href="https://workspaceupdates.googleblog.com/2026/11/">Workspace Updates 2026/11: Simplifying agent access while keeping organizations in control</a>
+- <a href="https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace">Built for trust and control: new AI agent protections and developer tools in Google Workspace</a>
+- <a href="https://workspace.google.com/terms/ai-tools/">Google Workspace AI Tools Addendum</a>
+- <a href="https://workspaceupdates.googleblog.com/2026/05/agent-tools-and-security-updates-for-workspace-developers.html">Workspace Updates 2026/05: agent tools and security updates for workspace developers</a>
+- <a href="https://developers.google.com/workspace/guides/configure-mcp-servers?hl=en">Configure the Google Workspace MCP servers</a>
+- <a href="https://www.digitaltoday.co.kr/en/view/132105/google-ai-agents-must-use-mcp-to-access-gmail-drawing-backlash-from-companies-and-developers">DigitalToday: Google says AI agents must use MCP to access Gmail, drawing backlash (轉述 The Information)</a>
+- <a href="https://www.techmeme.com/261128/p9">Techmeme 2026/11/28: Google will require AI agents use MCP servers (The Information)</a>
+- <a href="https://martinalderson.com/posts/the-agent-tax-has-arrived/">Martin Alderson: The agent tax has arrived</a>
+- <a href="https://www.i-scoop.eu/google-workspace-mcp-ai-agents/">i-SCOOP: Google moves AI agents off the Workspace APIs</a>
+- <a href="https://dev.to/shakeelahmed/google-just-put-a-meter-on-your-gmail-agent-workspace-mcp-is-ga-and-the-free-tier-has-a-3faj">DEV Community: Google Just Put a Meter on Your Gmail Agent</a>
+- <a href="https://rencore.com/en/blog/understanding-microsoft-agent-365-pricing">Rencore: Understanding Microsoft Agent 365 pricing</a>
+- <a href="https://learn.microsoft.com/en-us/answers/questions/5842216/requesting-license-details-required-to-explore-htt">Microsoft Q&amp;A: license details for Microsoft Graph MCP server</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </details>
+  
+  <details class="day">
     <summary>📅 2026-11-30（6 題）</summary>
     <div class="day-body">
       
