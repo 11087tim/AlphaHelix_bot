@@ -65,11 +65,206 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-12-05 20:47｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-12-06 08:48｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
+    <summary>📅 2026-12-06（3 題）</summary>
+    <div class="day-body">
+      
+      <details class="topic">
+        <summary>⚠️ AWS Trainium供給限制
+          <span class="takeaway">部分證實｜「Ergo 以 NVIDIA GPU 預訓練」是 Amazon 官方自述；「因 Trainium 供給固定」則是單一媒體解讀，Amazon 從未如此說明</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261206-0802@AWS%20Trainium%E4%BE%9B%E7%B5%A6%E9%99%90%E5%88%B6">2026-12-06 08:02 觀點彙整</a></p>
+          
+          <h2>深查：AWS Trainium供給限制</h2>
+<p><strong>裁定</strong>：【部分證實】
+「Ergo 以 NVIDIA GPU 預訓練」是 Amazon 官方自述；「因 Trainium 供給固定」則是單一媒體解讀，Amazon 從未如此說明。</p>
+<p>宣稱分兩層。硬體事實層有一手來源，動機層只有《The Information》付費文的二手轉述。市場把「GPU 預訓練」讀成「算力自主敘事破功」是過度延伸，AWS 公開路線一直是 Trainium 與 NVIDIA 並行。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源</strong>：原始出處是 Amazon 2026-12-01 於 re:Invent 的 Ergo 發布與同日 X 官方貼文。aboutamazon 頁面可讀部分未含訓練硬體段落（頁面大量為圖片資料），X 貼文無法直接讀取；但 VentureBeat、TechSpot、Interesting Engineering、Motley Fool 均轉引同一段官方文字，措辭一致。</p>
+<ul>
+<li>【事實｜2026-12-01】Amazon 自述：Ergo「在 AWS 的大型 GPU 叢集上預訓練」，後訓練「使用包含 Trainium 的多種加速器」；推論則在 Trainium3 上服務，Bedrock 上 400 tokens/秒，搭配 Trainium3SR 達 2,200 tokens/秒。AWS GPU 叢集為 NVIDIA 架構。</li>
+<li>【事實｜2026-12-01】Amazon 自述基礎設施「11 個月從零建成」、預訓練 goodput 96%、無 loss spike。皆為公司自報，無第三方驗證。</li>
+<li>【傳聞｜2026-12-04/05】「Amazon 把 Trainium 供給優先留給推論，故預訓練改用 NVIDIA GPU」出自《The Information》12 月 4 日文章（標題「Amazon Chases Google's TPU Momentum With a Fast Inference Chip」，付費牆，僅據韓媒 Digital Today 轉述）。Digital Today 文中無具名 Amazon 發言人，僅引一位匿名顧問稱「客戶今年 9 月才能大規模用到這款晶片」。Garman 與 DeSantis 兩場 keynote 逐字稿皆未解釋為何以 GPU 預訓練。</li>
+<li>【事實｜2026-10-29】Jassy 於 Q3 法說：Trainium 將於 2027 年底對外銷售；此前並稱 Trainium2「大致售罄」、2026 與 2027 年產能仍不足。</li>
+<li>【事實｜2026-04-20】Anthropic 公告使用逾 100 萬顆 Trainium2，與 AWS 簽訂最高 5GW、十年逾 1,000 億美元協議，2026 年底前近 1GW 的 Trainium2/3 上線。AWS 另稱 OpenAI 承諾 2GW Trainium，2027 年起算。</li>
+<li>【事實｜2026-12-01】Garman keynote：AWS 已有全球最大 NVIDIA GPU 機隊，未來兩年再部署 200 萬顆；「全世界幾乎每個維度都供給受限」。</li>
+<li>【機構估計｜2025-12-04】SemiAnalysis：Trainium3 採 TSMC N3P，存在漏電與缺陷密度改善偏慢問題，「可能把時程往後推」。</li>
+</ul>
+<p><strong>矛盾點</strong>：Motley Fool 標題稱 Ergo「完全跑在自家晶片上」，與 Amazon 自述的 GPU 預訓練不符，屬誇大；某 keynote 摘錄稱 Ergo「在 Trainium 上訓練並服務」，與官方文字相左，無法確認發言脈絡。</p>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>對 AMZN</strong>：此事不構成敘事反轉。Ergo 的 11 個月建置期回推至 2026 年初，當時 Trainium3 尚未量產、Trainium2 已被 Anthropic 的 Rainier 計畫吃掉大半，用既有 GPU 叢集預訓練是時間點使然，不必然代表 Trainium 不堪訓練用（Anthropic 正以其訓練 Claude）。此為本報告推論，非官方說法。真正訊號是 Trainium 需求確實超過供給，自製晶片營收年化逾 250 億美元（含 Graviton、Nitro）。</p>
+<p><strong>對 NVDA</strong>：短期正面。AWS 明示再買 200 萬顆 GPU，Ergo 預訓練用 GPU 是例證，不是例外。中期風險在推論端：Bedrock 多數流量已在 Trainium 上，Ergo 定價每百萬輸出 token 3 美元，是以自製晶片成本結構打價格戰。</p>
+<p><strong>對 TSM</strong>：兩頭受益。Trainium3 用 N3P 與 CoWoS-R，NVIDIA 同樣仰賴先進封裝；SemiAnalysis 指出的 N3P 良率問題，若屬實會延後 Trainium3 放量，等同延長 NVDA 依賴期。</p>
+<p><strong>反方觀點</strong>：Motley Fool 作者明言「不認為 Ergo 會直接傷害 NVIDIA」，視之為長期象徵；多家評論也認為 Ergo 衝擊的是 Anthropic 的定價權而非 NVDA 出貨。</p>
+<h3>可马證節點</h3>
+<ul>
+<li><strong>2027-02 上旬 AMZN Q4 法說</strong>：Jassy 若給出 Trainium3 部署量或 Anthropic/OpenAI 上線進度，可量化「供給固定」是否屬實。</li>
+<li><strong>2027 年初 Trainium3SR 擴容公告</strong>：DeSantis 承諾新年擴容，若延遲則印證 N3P 良率問題。</li>
+<li><strong>Ergo 技術報告或模型卡</strong>：若 Amazon 公布 GPU 叢集規模與選用理由，動機層可從【傳聞】升級為【事實】。</li>
+<li><strong>Anthropic 下一次算力公告</strong>：若 Trainium3 上線量低於「2026 年底近 1GW」承諾，支持供給受限敘事。</li>
+<li><strong>下一代 Amazon 模型訓練硬體</strong>：若仍用 GPU 預訓練，「時間點使然」的解釋將被推翻。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>動機層宣稱為單一來源：《The Information》付費牆內，僅據 Digital Today 轉述，無法取得原文。</li>
+<li>Amazon 官方訓練硬體敘述來自 X 貼文與 aboutamazon 頁面，兩者皆無法完整讀取，依賴多家媒體一致轉引。</li>
+<li>「Trainium2 售罄」「Trainium3 近乎全數預訂」皆為高層口頭說法經二手轉述，無申報文件。</li>
+<li>The New Stack 稱 Ergo「僅部分」以 Trainium 後訓練，該文無法讀取。</li>
+<li>96% goodput、11 個月等數字全為 Amazon 自報。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo (aboutamazon)</a>
+- <a href="https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat: Amazon debuts open-weights AI model Ergo</a>
+- <a href="https://www.digitaltoday.co.kr/en/view/135405/why-aws-trained-ergo-model-on-nvidia-gpus-instead-of-its-own-ai-chips">Digital Today: Why AWS trained Ergo model on Nvidia GPUs</a>
+- <a href="https://www.theinformation.com/newsletters/ai-agenda/amazon-chases-googles-tpu-momentum-fast-inference-chip">The Information: Amazon Chases Google's TPU Momentum With a Fast Inference Chip</a>
+- <a href="https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/">Motley Fool: Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips</a>
+- <a href="https://hackernoon.com/amazon-ergo-inside-the-11-trillion-parameter-open-model-and-amazons-foundation-model-bet">HackerNoon: Amazon Ergo inside the 1.1T model</a>
+- <a href="https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/">Transcript: AWS re:Invent 2026 CEO Keynote</a>
+- <a href="https://aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">aboutamazon: AWS Trainium3SR</a>
+- <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC: Amazon releases open-weight AI model</a>
+- <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch: Amazon releases its first open-weight model Ergo</a>
+- <a href="https://www.networkworld.com/article/4254485/amazon-starts-testing-trainium-outside-aws-as-it-targets-customer-data-centers-in-2027.html">Network World: Amazon starts testing Trainium outside AWS</a>
+- <a href="https://www.anthropic.com/news/anthropic-amazon-compute">Anthropic: Expanding compute with Amazon</a>
+- <a href="https://newsletter.semianalysis.com/p/aws-trainium3-deep-dive-a-potential">SemiAnalysis: AWS Trainium3 Deep Dive</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>❓ Google鎖定2,000萬顆光學DSP
+          <span class="takeaway">證據不足｜「約2,000萬顆」僅出自一位匿名中國光模組業者口述，無年度、速率、供應商等口徑，無任何第二來源或官方佐證</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261206-0802@Google%E9%8E%96%E5%AE%9A2%2C000%E8%90%AC%E9%A1%86%E5%85%89%E5%AD%B8DSP">2026-12-06 08:02 觀點彙整</a></p>
+          
+          <h2>深查：Google鎖定2,000萬顆光學DSP</h2>
+<p><strong>裁定</strong>：【證據不足】
+「約2,000萬顆」僅出自一位匿名中國光模組業者口述，無年度、速率、供應商等口徑，無任何第二來源或官方佐證。</p>
+<p>查證結果：Google 以客戶身分主導上游 DSP 分配的「結構」有 Marvell 管理層發言間接支持，但「2,000萬顆」這個數字目前只是單一傳聞。市場把它當成已知數據推導「DSP 成瓶頸」，屬敘事超前於證據。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源結果</strong>：所有中文轉述（AIbase、知乎、新浪財經）都回到同一篇《經濟觀察報》記者鄭晨燁的報導（AIbase 轉載日期 2026-12-04）。經觀原文頁面未能取得，知乎轉載回傳 403，只能讀 AIbase 轉載版。N 篇轉載 = 1 個來源。</p>
+<ul>
+<li>【傳聞】2026-12-04：受訪的「華東一家光模組企業市場負責人」稱，Google 鎖定約 2,000 萬顆 DSP，大部分已直接分配給光模組企業，其餘由 Google 協調。文中<strong>未說明</strong>年度、速率（800G 或 1.6T）、DSP 供應商（Marvell 或 Broadcom），也未說明是向晶片商下單還是向台積電鎖晶圓。文中其他受訪者（郭明錤、華南券商分析師）均未提及此數字。</li>
+<li>【機構估計】2026-09-24：野村專家會議紀要（經鉅亨網、StockFeel 轉述，無法取得原始紀要）估 1.6T DSP 2026 年需求逾 2,000 萬顆、出貨 1,600 至 1,700 萬顆；2027 年需求 6,000 至 7,000 萬顆、出貨 4,000 至 5,000 萬顆、缺口逾 2,000 萬顆。注意：這裡的「2,000 萬」是<strong>產業缺口</strong>，與「Google 鎖定 2,000 萬」是不同口徑，台媒與陸媒文章常混用。</li>
+<li>【事實】2026-12-01：Marvell FY27 Q3 電話會，執行長 Matt Murphy 稱產能「still very tight」，1.6T 已進入高量生產；財務長稱 FY27 將支付約 10 億美元產能預付款。Murphy 並稱模組採購來源與數量「最終由（超大規模）客戶決定」，約 85% 至 90% 的模組流向四大美國雲廠。這支持「雲廠主導分配」的結構，但管理層全程未提 Google，也未提任何客戶直接鎖定 DSP 數量。</li>
+<li>【事實】2026-03：Broadcom 公告 3 奈米 1.6T DSP Taurus BCM83640 開始送樣，並預估未來五年 1.6T 與 3.2T 模組出貨逾 1 億顆。未提及任何客戶鎖定量。</li>
+<li>【機構估計】2026-02-10：TrendForce 估 Google 2026 年 TPU 出貨近 400 萬顆，對應 800G 以上光模組需求逾 600 萬支，中際旭創與新易盛合占近八成訂單。</li>
+<li>【查證不支持】網傳「Google 2026 年 1.6T 採購上調至 2,000 萬只」找不到原始研報，與 TrendForce、其他券商估的 Google 單家 300 至 600 萬支量級明顯不合，疑為全產業數字誤植。</li>
+</ul>
+<p><strong>量級檢核</strong>：若 2,000 萬顆全是 1.6T 且屬 2026 年，會超過野村估的全產業 1.6T DSP 年出貨量，不合理。較可能是跨 2026 至 2027 年、含 800G 的累計鎖定量，但這是推論，報導本身沒有說。</p>
+<h3>供應鏈與持股意涵</h3>
+<ul>
+<li><strong>AVGO</strong>：若 Google 確實以客戶身分統籌 DSP 分配，Broadcom 作為 Google TPU 與 DSP 雙重供應商最直接受益，議價能力增強。但 Broadcom 的 DSP 營收占比遠小於客製 ASIC，此事對 AVGO 股價彈性有限。</li>
+<li><strong>GOOG</strong>：敘事上被解讀為「Google 掐住模組廠命脈」。反方觀點：Marvell 管理層明示超大規模客戶本就主導互連設計與採購，這是常態而非 Google 獨有的新動作，不必然代表 Google 取得超額優勢。</li>
+<li><strong>GLW</strong>：若 DSP 真是瓶頸，模組出貨受限會延後對光纖與 FAU 的拉貨節奏；但 Google OCS 架構屬「光進銅退」，長期仍利多 Corning。此處對 GLW 是二階影響。</li>
+<li><strong>VIAV</strong>：模組測試需求跟隨模組出貨量，DSP 短缺會延後而非消滅需求，影響中性。</li>
+<li><strong>市場失真點</strong>：野村的「2027 缺口 2,000 萬顆」與經觀的「Google 鎖 2,000 萬顆」被疊加成「Google 包下整個缺口」的敘事，兩者數字巧合但口徑無關。</li>
+</ul>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2026-12-09 Broadcom FY26 Q4 財報</strong>：若管理層提及光學 DSP 供給緊俏、客戶預付或長約鎖量，可升級為【部分證實】；若只談 ASIC 與交換器，維持現狀。</li>
+<li><strong>2027 年 1 至 2 月 Google（Alphabet）Q4 財報與 10-K</strong>：若揭露供應商採購承諾（purchase commitments）大幅跳升，為間接佐證。</li>
+<li><strong>2027 年 3 至 4 月中際旭創、新易盛年報</strong>：預付款項與長約揭露若提及客戶指定 DSP 來源，可補強。</li>
+<li><strong>《經濟觀察報》原文或後續報導</strong>：若出現第二家模組廠或 DSP 供應商確認數字，升級；若受訪者澄清口徑，可能推翻。</li>
+<li><strong>TrendForce、LightCounting 2027 年 DSP 出貨數據</strong>：若 2027 年 1.6T DSP 出貨確實落在 4,000 至 5,000 萬顆且 Google 模組採購量明顯高於同業，可反推鎖定量的合理性。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>核心宣稱為<strong>單一匿名來源</strong>，且經觀原文無法直接取得，僅讀到 AIbase 轉載版。</li>
+<li>野村專家會議紀要屬付費內容，僅據鉅亨網與 StockFeel 轉述。</li>
+<li>搜尋結果摘要中出現「東山精密預付逾 10 億美元鎖定 2,500 萬顆 DSP」等說法，但實際讀取經觀對應頁面後<strong>找不到該內容</strong>，故未採用。</li>
+<li>Marvell 逐字稿為 Motley Fool 製作，非 SEC 文件，可能有謄寫誤差。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://news.aibase.com/zh/news/1002071896642206646">订单只看到一个月：谷歌TPU的采购方式如何改写国内算力链（AIbase 轉載經濟觀察報）</a>
+- <a href="https://news.cnyes.com/news/id/6614058">3奈米產能不足+FEC算法漏洞！專家：1.6T光模組供應為主要瓶頸（鉅亨網，野村專家會議轉述）</a>
+- <a href="https://www.stockfeel.com.tw/dsp-%E6%95%B8%E4%BD%8D%E8%A8%8A%E8%99%9F%E8%99%95%E7%90%86%E5%99%A8-%E6%A6%82%E5%BF%B5%E8%82%A1/">DSP 晶片缺到漲價！什麼是 DSP？（StockFeel）</a>
+- <a href="https://caifuhao2.eastmoney.com/news/20260927191015679908330">缺口 2000 万！外资预测：DSP 从 5000 万→1.5 亿（東方財富）</a>
+- <a href="https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/">Marvell (MRVL) Q3 2027 Earnings Call Transcript（Motley Fool）</a>
+- <a href="https://www.trendforce.com.tw/presscenter/news/20260210-12918.html">TrendForce：Google高速互連架構帶動，預估2026年800G以上光收發模組占比將破60%</a>
+- <a href="https://www.hpcwire.com/off-the-wire/broadcom-delivers-400g-lane-optical-dsp-for-next-gen-ai-networks/">Broadcom Delivers 400G/Lane Optical DSP for Next-Gen AI Networks（HPCwire）</a>
+- <a href="https://investors.broadcom.com/events/event-details/q4-2026-broadcom-earnings-conference-call">Broadcom Q4 2026 Earnings Conference Call（Broadcom IR）</a>
+- <a href="http://www.eeo.com.cn/2026/0506/865605.shtml">光模块三巨头"甜蜜的烦恼"：瓶颈不在需求端（經濟觀察網）</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ 中國接近H200國產GPU
+          <span class="takeaway">部分證實｜時程與推論端性能有官方及測試依據，但「接近H200」僅限推論場景，訓練算力約為H200一半，HBM自給在2027年只能撐起約兩成國產出貨</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261206-0802@%E4%B8%AD%E5%9C%8B%E6%8E%A5%E8%BF%91H200%E5%9C%8B%E7%94%A2GPU">2026-12-06 08:02 觀點彙整</a></p>
+          
+          <h2>深查：中國接近H200國產GPU</h2>
+<p><strong>裁定</strong>：【部分證實】
+時程與推論端性能有官方及測試依據，但「接近H200」僅限推論場景，訓練算力約為H200一半，HBM自給在2027年只能撐起約兩成國產出貨。</p>
+<p>細節上，宣稱中的「明年」對應華為昇騰960系列（2027年Q1/Q3），此為華為官方確認時程；但華為從未公布該晶片單卡規格，亦未點名與H200對比，市場流傳的「優於H200 SXM」是媒體綜合分析。HBM部分，華為自研HiBL/HiZQ的製造商未公開，長鑫HBM3E良率僅20–30%且尚未確認量產。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源</strong>：宣稱可拆為三條原始出處：(1) 華為全聯接大會2025與2026的官方演講稿；(2) 一份2026年10月的中國移動內部測試文件，經社群帳號流出後被多家媒體轉寫；(3) Reuters與The Information關於長鑫HBM3E的匿名消息。台媒與中媒多數是對這三者的改寫，非獨立來源。</p>
+<ul>
+<li>【事實】華為官方2025年9月路線圖：950PR（2026Q1，HiBL 1.0）、950DT（2026Q4，HiZQ 2.0，144GB、4TB/s，FP8 1 PFLOPS）、960（原定2027Q4，各項規格翻倍）。2026年9月17日官方宣布960DT提前至2027Q1、960PR至2027Q3，但官方頁面無任何單卡規格或NVIDIA對比。</li>
+<li>【機構估計】「960性能優於H200 SXM、低於B300」出自虎嗅2026年9月21日報導，明文註記為「綜合多家行業數據分析」，非華為聲明。</li>
+<li>【傳聞】中國移動950DT測試文件（2026年10月，11月18日流出）：GLM 5.2推論每卡1,951 tokens/s，為H200推估值約86%；但H200基線是vLLM資料推估、非同機實測，且只有單一模型結果。單一來源，無法取得原件。</li>
+<li>【機構估計】依華為公布FP8 1 PFLOPS換算，950系列TPP約8,000（若為稀疏算力則僅4,000），H200約15,832，訓練算力約為H200一半（Voltgrid 2026年11月11日計算）。無任何獨立實驗室對950系列做過基準或拆解。</li>
+<li>【傳聞】950PR實際出貨卡（Atlas 350）規格為112GB、1.4TB/s，低於路線圖的128GB、1.6TB/s（韓國vlsi.kr引述2026年3月華為夥伴大會，單一來源）。</li>
+<li>【事實】沐曦曦雲C600：144GB HBM3e、2026年5月量產、獲「中國芯」技術創新獎（2026年11月2日）。但「全國產供應鏈」未指名代工廠與HBM供應商，「對標H200」僅為記憶體容量與互連頻寬的規格對比，無第三方性能測試。</li>
+<li>【傳聞】長鑫HBM3E良率20–30%（SK hynix約70%），計畫兩個月內限量生產，Reuters 2026年10月28日引匿名消息；長鑫、寒武紀、平頭哥均拒絕證實。Reuters測試稱其性能更接近SK hynix上一代HBM3。</li>
+<li>【機構估計】Morgan Stanley 2026年12月初下修2027年中國國產加速器出貨至464萬顆，理由是國產HBM3E僅能支撐約80萬顆，約半數出貨將改用LPDDR5（僅據轉述，無法取得原報告）。</li>
+<li>【事實】NVIDIA 2026年11月17日財報新聞稿：Q4展望「不假設任何來自中國的資料中心運算營收」。多家媒體轉述臨時執行長Kress在電話會表示不再對中銷售H200。</li>
+<li>【事實】華為自研HBM的製造商：官方與所有可查來源均未揭露。Tom's Hardware稱長鑫對華為送樣的是HBM3，與HiBL/HiZQ是不同產品。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>市場敘事失真處</strong>：第一，把推論吞吐86%放大為「全面接近H200」，忽略訓練算力約半、且華為自己也轉向以4,096卡超節點的系統級策略補單卡差距。第二，把「自研HBM」等同「HBM自給」，實際上製造端未公開，而長鑫HBM3E良率與產能在2027年只能覆蓋約兩成需求。第三，宣稱將「改變NVDA中國長期可得性假設」，但NVIDIA已在官方展望中把中國歸零，中國海關也於2025年12月阻擋H200進口，國產GPU的進展是鞏固既成事實，不是新的轉折。</p>
+<p><strong>NVDA</strong>：近期數字不受影響，因展望已排除中國。長期風險在於中國AI資本支出完全流向華為、寒武紀、沐曦生態，且性價比論述（950DT租金約為H200六成五）會讓中國客戶不再回頭。反方觀點：Counterpoint於2025年12月認為H200因上市時效仍可收回10–25%份額，但此觀點已被雙邊政策推翻。</p>
+<p><strong>TSM</strong>：國產GPU走SMIC製程（傳N+3，TrendForce估良率約20%），沐曦強調不依賴海外先進製程，對台積電先進製程與CoWoS需求無直接衝擊。反而若中國加速器被迫轉用LPDDR5、性能打折，中國AI算力缺口會延長全球對非中供應鏈的依賴。</p>
+<p><strong>記憶體廠（MU）</strong>：長鑫HBM3E若2027年放量，首先衝擊中國市場HBM3級舊世代價格，與HBM4主戰場無關；短期內HBM仍是中國最硬的瓶頸，對MU等業者是有利訊號。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027年Q1，昇騰960DT上市</strong>：華為是否公布單卡FP8/記憶體規格與HBM型號。公布288GB、9.6TB/s且有第三方實測，結論升級為【證實】；若規格再像950PR一樣縮水，則降級。</li>
+<li><strong>2027年上半年，長鑫HBM3E量產公告或寒武紀、平頭哥採用聲明</strong>：良率升至50%以上且有客戶導入，HBM自給論點成立；再度延期則「部分自給」降為【查證不支持】。</li>
+<li><strong>2026年12月至2027年Q1，TechInsights或SemiAnalysis對950系列拆解</strong>：確認製程節點與HBM製造商，是唯一能解開「自研HBM誰做的」的訊號。</li>
+<li><strong>2027年2月下旬NVIDIA Q4 FY27財報</strong>：確認中國營收是否真為零、H200政策是否逆轉。</li>
+<li><strong>Morgan Stanley、TrendForce季度出貨追蹤</strong>：LPDDR5版本占比若真達半數，代表國產GPU「接近H200」只在規格表上成立。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>86%推論性能來自單一流出文件，H200基線為推估，所有轉載媒體皆源於同一社群貼文。</li>
+<li>長鑫良率與量產時程全為匿名消息，公司拒絕評論；Morgan Stanley報告無法取得原文，數字僅據轉述。</li>
+<li>950PR出貨規格縮水為單一韓國來源，未能交叉確認。</li>
+<li>「960優於H200 SXM」各媒體互相改寫，根源是虎嗅的分析而非華為原話。</li>
+<li>Reuters原文、虎嗅之外的多家中媒及Longbridge電話會摘要均遭403或付費牆阻擋，部分內容僅據轉述。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech">Huawei Connect 2025 Xu Keynote</a>
+- <a href="https://www.huawei.com/en/news/2026/9/hc-wang-keynote">Huawei Connect 2026 Wang Keynote</a>
+- <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/huawei-ascend-npu-roadmap-examined-company-targets-4-zettaflops-fp4-performance-by-2028-amid-manufacturing-constraints">Tom's Hardware: Huawei Ascend NPU roadmap examined</a>
+- <a href="https://www.huxiu.com/article/4892902.html">虎嗅：华为瞄准英伟达：昇腾960提前亮相</a>
+- <a href="https://www.chaincatcher.com/en/article/2305844">ChainCatcher: Ascend 950DT inference performance</a>
+- <a href="https://voltgridnews.com/story/huawei-ascend-950-at-about-8-000-tpp-china-s-ai-stack-stalls-at-hbm">Voltgrid News: Huawei Ascend 950 at About 8,000 TPP</a>
+- <a href="https://www.vlsi.kr/en/huawei-ascend-950-deepseek-hbm-en/">vlsi.kr: Ascend 950 In-House HBM</a>
+- <a href="https://www.163.com/dy/article/LAQ97NEC0511CPVM.html">網易：沐曦曦云C600拿下「中国芯」大奖</a>
+- <a href="https://www.trendforce.com/news/2026/10/28/news-cxmt-reportedly-ships-hbm3e-samples-eyes-production-within-2-months-despite-20-30-yields/">TrendForce: CXMT Reportedly Ships HBM3E Samples</a>
+- <a href="https://autonomymag.com/2026/01/21/bonding-session-cxmt-lines-up-domestic-hbm3-while-chinas-stacking-tools-sit-unqualified/">Autonomy Magazine: CXMT Lines Up Domestic HBM3</a>
+- <a href="https://www.chinatalk.media/p/mapping-chinas-hbm-advancement">ChinaTalk: Mapping China's HBM Advances</a>
+- <a href="https://huggingnews.com/ai/morgan-stanley-lowers-2027-2028-china-ai-accelerator-forecasts-on-hbm-su-9fa2f3be">HuggingNews: Morgan Stanley Lowers 2027-2028 China AI Accelerator Forecasts</a>
+- <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027">NVIDIA Q3 FY2027 Financial Results</a>
+- <a href="https://www.bitsminds.com/news/nvidia-q3-fiscal-2027-earnings-kress-china">Bitsminds: Nvidia Earnings, No China in Outlook</a>
+- <a href="https://finance.sina.com.cn/stock/hyyj/2025-12-18/doc-inhcfkvm3155366.shtml">新浪財經：国产GPU迎战英伟达H200</a>
+- <a href="https://counterpointresearch.com/en/insights/NVIDIA-GPUs-Fit-into-China-AI-Chip-Self-sufficiency-Plan">Counterpoint: Can NVIDIA GPUs Fit into China's AI Chip Self-sufficiency Plan</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </details>
+  
+  <details class="day">
     <summary>📅 2026-12-05（6 題）</summary>
     <div class="day-body">
       
