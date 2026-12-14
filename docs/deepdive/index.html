@@ -65,11 +65,213 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-12-13 20:46｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-12-14 08:46｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
+    <summary>📅 2026-12-14（3 題）</summary>
+    <div class="day-body">
+      
+      <details class="topic">
+        <summary>❓ Google TPU v10聯發科後端
+          <span class="takeaway">證據不足｜Google 與聯發科均未定案 v10 分工；「聯發科或博通二選一」的敘事忽略了 Google 自研運算晶粒＋世芯爭取後端的第三種路徑</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261214-0802@Google%20TPU%20v10%E8%81%AF%E7%99%BC%E7%A7%91%E5%BE%8C%E7%AB%AF">2026-12-14 08:02 觀點彙整</a></p>
+          
+          <h2>深查：Google TPU v10 後端分工歸屬（聯發科 vs 博通）</h2>
+<p><strong>裁定</strong>：【證據不足】
+Google 與聯發科均未定案 v10 分工；「聯發科或博通二選一」的敘事忽略了 Google 自研運算晶粒＋世芯爭取後端的第三種路徑。</p>
+<p>補充：可確認的是聯發科官方承認「下下代 ASIC 仍在定義中」；各外資對 v10 歸屬的說法互相矛盾（郭明錤：聯發科獨拿；瑞銀：博通深度參與；大摩：運算晶粒後端由世芯競爭）。「v10t 由聯發科承接」僅見於凱基路徑圖單一來源。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源</strong>：「v10t」這個命名只出現在凱基 11 月雲端 ASIC 路徑圖（經鏈新聞轉述），Google 從未公布 v10 任何資訊。原宣稱並無一手文件支撐，屬分析師路徑圖彙整。</p>
+<ul>
+<li>【事實｜2026-10-30】聯發科 Q3 法說逐字稿：執行長蔡力行回應瑞銀關於「2029 年底放量的第三代 ASIC」提問時說，「我們正與客戶密切合作下一代 ASIC……仍需時間來定義、敲定規格」。全程未提 Google 或 TPU。這是唯一官方訊號，意義是 v10 規格與分工尚未定案。</li>
+<li>【事實｜2026-04-06】博通 8-K 揭露與 Google 簽訂「未來世代客製 TPU」長期開發供應協議及至 2031 年的供應保證協議（僅據路透／Tom's Hardware 等轉述，未讀到 8-K 原文）。博通 6 月財報會也承認 Google「將有多元供應來源」。這表示博通未出局，但也不保證拿到 v10 特定 SKU。</li>
+<li>【機構估計｜2026-11-16】郭明錤：v10 產品線重整為 Quillfish、2029 年量產，聯發科為 v9、v10「獨家」設計服務商；博通轉向非 TPU XPU。</li>
+<li>【機構估計｜2026-10-06】瑞銀供應鏈調查：博通在 v10 轉進 2 奈米、採 3.5D 封裝與 448G SerDes，2028 年底出貨、2029 年成為最大宗。與郭明錤結論直接矛盾。</li>
+<li>【機構估計｜2026-11-22】大摩：v10 運算晶粒「由客戶自行開發」（KGD 模式），聯發科聚焦 D2D、I/O 晶粒與先進封裝；世芯-KY 是運算晶粒後端設計的「強力競爭者」，依其 NRE 認列時程推估該案「可能就是 TPU v10」。</li>
+<li>【機構估計｜2026-11-27】凱基路徑圖：v10t 採台積電 A14、512GB HBM5、EMIB-T，設計夥伴列「Google 與聯發科」，未列博通。單一來源。</li>
+<li>【傳聞｜2026-09-29】法人圈傳 v10 兩款：入門款聯發科／台積電，另一款可能三星 2 奈米、合作對象含博通與 AMD。8 月 DIGITIMES 亦報 AMD 洽談 v10（付費牆，僅見導言）。</li>
+</ul>
+<p><strong>資料衝突警示</strong>：Tom's Hardware（4 月）稱博通做 8t、聯發科做 8i；郭明錤與摩根大通（9 月起）則稱聯發科做 8t（Zebrafish）、博通做 8i。此 SKU 標籤不一致會直接影響任何「v10 延續 v8 分工」的推論。</p>
+<h3>供應鏈與持股意涵</h3>
+<ul>
+<li><strong>2454 聯發科</strong>：短期估值動能來自已確認的第一代專案（Q4 營收 25 億美元、2027 年約 160 億美元）與 2028Q1 量產的第二代，v10 尚未反映在任何官方指引中。若大摩的 KGD 情境成真，聯發科在 v10 的角色是 I/O 與封裝而非運算晶粒，單價與毛利結構會低於市場想像的「整案承接」。</li>
+<li><strong>AVGO 博通</strong>：郭明錤與摩根大通看法偏空（TPU 份額被侵蝕），但瑞銀持反方觀點，且 8-K 長約到 2031 年、Anthropic 3.5GW 容量均走博通。即使失去 v10 設計份額，網通與 Anthropic 供應協議仍是緩衝。</li>
+<li><strong>GOOG</strong>：真正的趨勢是 Google 把運算晶粒設計權收回內部，把後端與 I/O 拆包議價，供應商「誰拿單」次於 Google 的成本下降（摩根大通估模組化方案省 43%，單一來源推估）。</li>
+<li><strong>TSM 台積電</strong>：A14／2 奈米與 CoWoS-L 受惠方向確定，但傳聞中的三星 2 奈米款與 Intel EMIB-T 封裝是分流風險。</li>
+<li><strong>反方觀點</strong>：世芯-KY 若取得運算晶粒後端，市場目前「聯發科 vs 博通」的二元框架失效，世芯反成被低估標的。</li>
+</ul>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027-01 聯發科 Q4 法說</strong>：若管理層首度給出第三代專案時程或「規格已凍結」表述，可升級為【部分證實】；若仍稱「定義中」，維持本裁定。</li>
+<li><strong>2027 年內世芯-KY NRE 認列與法說</strong>：大摩推估 NRE 於 2027 年底前認列；若世芯證實大型北美 CSP 運算晶粒案，等同推翻「聯發科或博通二選一」。</li>
+<li><strong>博通 2027 Q1、Q2 財報會</strong>：陳福陽對「v8i 之後兩個世代」參與的說法是否延續、是否提及 2 奈米 XPU 進度。</li>
+<li><strong>Google 2027 Cloud Next（約 4 月）</strong>：v9 正式發表時是否同步預告 v10，以及 HBM5／A14 規格是否符合凱基路徑圖。</li>
+<li><strong>v9 tape-out（傳 2027-01）</strong>：若延後，v10 時程與分工將全面重排。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>所有 v10 分工資訊皆為外資供應鏈調查，無任何 Google、聯發科、博通官方文件提及 v10 歸屬。</li>
+<li>「v10t 由聯發科承接」為凱基路徑圖單一來源，經鏈新聞轉述，未取得原始報告。</li>
+<li>博通 8-K 原文無法讀取（403），依路透與 Tom's Hardware 轉述。DIGITIMES 兩篇皆為付費牆，僅見導言。郭明錤 X 原文無法讀取（402），依 TechNews、鏈新聞轉述。</li>
+<li>郭明錤、瑞銀、大摩三方對 v10 結論互斥；8t／8i 對應的設計廠商在不同媒體間相反，引用時須注意。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://stockanalysis.com/quote/tpe/2454/transcripts/720948-q3-2026/">聯發科 Q3 2026 法說逐字稿（StockAnalysis）</a>
+- <a href="https://ec.ltn.com.tw/article/breakingnews/5626243">焦點股》聯發科：Google訂單延後？法說會破謠言（自由財經）</a>
+- <a href="https://udn.com/news/story/7240/9546945">博通首度證實掉了Google單 聯發科出頭天（經濟日報）</a>
+- <a href="https://finance.yahoo.com/sectors/technology/articles/broadcom-signs-long-term-deal-223745965.html">Broadcom signs long-term deal to develop Google's custom AI chips（Yahoo/Reuters）</a>
+- <a href="https://www.tomshardware.com/tech-industry/semiconductors/google-splits-its-tpu-into-two-chips-for-the-first-time-with-training-and-inference-variants">Google splits its TPU into two chips（Tom's Hardware）</a>
+- <a href="https://abmedia.io/google-tpu-shipment-visibility-to-2029-mediatek-the-biggest-winner">Google TPU 能見度上看 2029！郭明錤：聯發科獨拿 v9、v10 訂單（鏈新聞）</a>
+- <a href="https://technews.tw/2026/11/23/ming-chi-kuo-google-cuts-millions-broadcom-tpus-mediatek-benefit">郭明錤爆 Google 砍博通百萬顆 TPU（TechNews）</a>
+- <a href="https://abmedia.io/broadcom-google-tpu-mediatek">博通站穩 Google TPU！外資曝 v9、v10 都參與（鏈新聞，瑞銀調查）</a>
+- <a href="https://udn.com/news/story/7252/9895114">大摩：聯發科可望贏得新TPU專案 重申目標價6,188元（經濟日報）</a>
+- <a href="https://www.ctee.com.tw/news/20261012701432-430201">世芯-KY攻勢再起 大摩目標價隱含股價刷新高期待（工商時報）</a>
+- <a href="https://abmedia.io/google-tpu-v10-hbm5-mediatek">Google TPU v10 傳導入 512GB HBM5！聯發科或成潛在合作夥伴（鏈新聞，凱基路徑圖）</a>
+- <a href="https://www.ctee.com.tw/news/20260929700974-430201">《半導體》Google ASIC夢震盪！聯發科重挫近7%（工商時報）</a>
+- <a href="https://apps.digitimes.com/news/a20260819PD202/amd-google-tpu-broadcom-mediatek.html">Google's v10 TPU opens door to AMD without sidelining Broadcom, MediaTek（DIGITIMES，付費牆）</a>
+- <a href="https://cpunews.net/google-tpu-v10%E5%B0%9A%E6%9C%AA%E5%AE%9A%E6%A1%88%EF%BC%8C%E8%81%AF%E7%99%BC%E7%A7%91%E5%9C%A8%E6%96%B0%E4%B8%80%E4%BB%A3%E5%90%88%E4%BD%9C%E7%89%88%E5%9C%96%E4%B8%AD%E7%9A%84%E8%A7%92%E8%89%B2/">Google TPU v10尚未定案，聯發科在新一代合作版圖中的角色受關注（cpunews）</a>
+- <a href="https://abmedia.io/google-tpu-mediatek-broadcom">摩根大通：Google TPU 訂單逐漸集中聯發科（鏈新聞）</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ 百度B300叢集曝光
+          <span class="takeaway">部分證實｜「B30Z」確為 B300 級硬體代號且百度 PaddlePaddle 主倉庫至今仍留有實測紀錄，但「768 節點／6,144 顆」只存在於已刪除貼文的截圖，</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261214-0802@%E7%99%BE%E5%BA%A6B300%E5%8F%A2%E9%9B%86%E6%9B%9D%E5%85%89">2026-12-14 08:02 觀點彙整</a></p>
+          
+          <h2>深查：百度B300叢集曝光</h2>
+<p><strong>裁定</strong>：【部分證實】
+「B30Z」確為 B300 級硬體代號且百度 PaddlePaddle 主倉庫至今仍留有實測紀錄，但「768 節點／6,144 顆」只存在於已刪除貼文的截圖，叢集規模、所有權與所在地皆未獲證實。</p>
+<p>裁定細節：市場敘事把兩件事混為一談。「百度工程師在 B300 級 GPU 上跑過 PaddlePaddle」有可直接核對的一手證據；「百度擁有一座 6,144 顆 B300 的叢集」則是單一截圖加上 768×8 的推算，原始貼文與所屬倉庫現已 404，第三方無法複核。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源鏈</strong>：OpenAI 研究員 Pavan Agrawal 於 2026-12-11 在 X 貼出截圖（另一帳號 @cantworkitout 同日轉述），指 DeepEP 倉庫第 27 號 issue 曾寫「ERNIE-5.5-Omni-Flash 生產訓練於 768 個 B30Z 節點」，數分鐘後被改掉。Wccftech 與 Tom's Hardware 於 12-12 至 12-13 報導，全球數十家媒體（含台媒）皆由此二者改寫，並非獨立來源。X 原貼文因平台限制無法讀取原文。</p>
+<ul>
+<li>【事實｜2026-12-14 查核】NVIDIA 官方 CUDA GPU 清單中，Compute Capability 10.3 僅對應 B300 與 GB300；清單上沒有 B30Z。</li>
+<li>【事實｜2026-12-14 查核】用 GitHub 提交紀錄搜尋 API 直接查 PaddlePaddle 組織，三筆 B30Z 提交仍在主倉庫：ca502c9（12-08，「measured on a B30Z GPU node」）、44d1364（11-12）、785b2a1（10-14），作者 omoYang 與 feixi139。這是本案唯一可公開複核的一手證據。</li>
+<li>【事實｜2026-12-14 查核】全 GitHub 搜尋「B30Z」得 84 筆 issue／PR，散佈於 sglang、FlashInfer、CUTLASS、cuDNN-frontend 等非百度倉庫，多位中文圈開發者寫明「NVIDIA B30Z (SM103)」、「8x NVIDIA B30Z 275GB (B300-class)」、「4x B300 (B30Z)」。B30Z 是生態圈通用的 B300 別名，而非百度專屬代號，其 B300 身分可信度高。</li>
+<li>【事實｜2026-12-14 查核】PFCCLab/DeepEP 與 PaddlePaddle/DeepEP 兩個倉庫經 API 查詢均回 404；在 PaddlePaddle 與 PFCCLab 組織內搜尋「B30Z」issue／PR 為 0 筆，與媒體所述「文字已被清除」一致（不排除索引延遲）。</li>
+<li>【傳聞｜2026-12-11】「768 節點」一語僅見於 Agrawal 截圖，原文已不可得；6,144 是 Wccftech 以每節點 8 卡推算，紀錄中無此數字。Chip Dispatch 與 mlq.ai 皆表示無法在現存倉庫找到該段文字。</li>
+<li>【傳聞】主機名含「tjdm」被解讀為天津機房，Wccftech 自己標為間接證據；「百度文件列 B30Z 為 275GB」出自 Tom's Hardware 單一來源，未指出文件位置。</li>
+<li>【事實｜2026-11-05／11-11】百度公開發布的是 ERNIE 5.5 Flash Base 與 Flash Preview；「ERNIE-5.5-Omni-Flash」此名稱在公開管道查無資料。</li>
+<li>【事實｜2026-04-30】路透報導 NVIDIA 聲明 B300 禁售中國；2026-01 美方僅有條件放行 H200，Blackwell 全系列排除在外。</li>
+<li>【事實｜2026-11-19】BIS 發布暫行最終規則新增 EAR §744.24，中國總部企業遠端租用海外先進算力超過 1,200 萬 TPP 需許可，既有供應商有 90 天緩衝；馬來西亞、新加坡等五國新增許可要求。</li>
+<li>【事實】2026-08-24 基隆地檢署起訴 9 人，涉 130 台 B300 伺服器經日本、香港等地轉運中國；2026-11-27 彭博報導上海機房以 GB300 NVL72 機櫃作貸款擔保。百度案並非孤例。</li>
+</ul>
+<p>百度與 NVIDIA 截至 12-14 均未回應。</p>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>對 NVDA</strong>：若百度確以數千顆 B300 訓練旗艦模型，代表中國一線業者對 Blackwell Ultra 的真實需求遠高於官方帳面（中國營收已近乎歸零），這對長期需求是正面訊號，但渠道是走私或海外租用，NVIDIA 一毛錢「中國營收」也認列不到，且會升高國會對出口管制執法的壓力。黃仁勳本月將赴國會就出口管制作證，本案很可能被引用。對 TSM、MU、2317 等上游，這類灰色需求早已反映在 B300 伺服器中國報價翻倍的現象，不構成新增訂單訊號。</p>
+<p><strong>對台灣供應鏈</strong>：基隆案顯示台灣是轉運節點，Super Micro 與 NVIDIA 台灣員工已被起訴；若美方加強追查，台廠出貨合規成本上升。</p>
+<p><strong>反方觀點</strong>：Chip Dispatch 明確指出「最強的叢集宣稱禁不起檢驗」，現存紀錄只能證明軟體曾在 B300 級硬體上測試。BIS 新規生效前，中國企業租用馬來西亞、新加坡等地的 GB300 算力是合法的（阿里巴巴在柔佛為 Moonshot 提供 GB300 即為先例），因此即使 6,144 顆屬實，也不等於違規。NVIDIA 對走私的一貫立場是「滄海一粟」。市場若把本案讀成「中國需求證據」或「NVDA 利空」都過度延伸，目前它只是一則執法敘事。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>PaddlePaddle 主倉庫 B30Z 提交是否被改寫</strong>：若 ca502c9 等提交的訊息被修改或倉庫被清理，等於百度間接承認敏感性，升級為【部分證實】偏強。</li>
+<li><strong>DeepEP 倉庫是否恢復公開</strong>：若恢復且編輯歷史可見「768 節點」，傳聞升級為事實；若永久消失，維持傳聞。</li>
+<li><strong>BIS 90 天緩衝期屆滿（約 2027-02-17）</strong>：若百度相關海外算力供應商申請許可或被點名，可反推叢集位於海外且屬租用。</li>
+<li><strong>美國國會聽證與 BIS 執法行動</strong>：若 BIS 或司法部點名百度，結論升級；若無後續，市場將快速淡忘。</li>
+<li><strong>百度 2026 Q4 財報與法說（預計 2027-02 下旬）</strong>：資本支出與「算力來源」問答是唯一可能的官方回應窗口。</li>
+<li><strong>ERNIE 5.5 技術報告</strong>：若公開訓練硬體配置，可直接驗證或推翻。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>核心宣稱「768 節點」為單一來源（X 截圖），原文無法取得；所有媒體報導皆源自同一截圖，無獨立交叉。</li>
+<li>Tom's Hardware、Wccftech、Tweaktown、FourWeekMBA 原文因網站封鎖無法讀取全文，僅據轉載與摘錄。</li>
+<li>「275GB」規格宣稱無法溯源到百度文件；但 sglang 開發者獨立寫出「B30Z 275GB」，旁證其為 B300 級。</li>
+<li>PR #79570 中「232,448 位元組 opt-in 共享記憶體」等於 227 KB，Hopper 與 Blackwell 皆為此值，不能單獨用來辨識 B300。</li>
+<li>GitHub 搜尋 API 結果可能有索引延遲，「0 筆」不等於「從未存在」。</li>
+<li>美方規則細節（11-16 或 11-19 發布、評論截止日）在法律事務所摘要間略有出入，以 Federal Register 為準。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://developer.nvidia.com/cuda-gpus">NVIDIA CUDA GPUs – Compute Capability</a>
+- <a href="https://api.github.com/search/commits?q=B30Z+org%3APaddlePaddle&amp;per_page=50">GitHub API：PaddlePaddle 組織內 B30Z 提交搜尋</a>
+- <a href="https://api.github.com/repos/PaddlePaddle/Paddle/commits/ca502c9">GitHub API：PaddlePaddle/Paddle 提交 ca502c9</a>
+- <a href="https://api.github.com/search/issues?q=B30Z&amp;per_page=50">GitHub API：全站 B30Z issue/PR 搜尋</a>
+- <a href="https://api.github.com/search/issues?q=B30Z+org%3APaddlePaddle&amp;per_page=50">GitHub API：PaddlePaddle 組織內 B30Z issue 搜尋（0 筆）</a>
+- <a href="https://github.com/PaddlePaddle/Paddle/pull/79570">GitHub：PaddlePaddle/Paddle PR #79570</a>
+- <a href="https://chipdispatch.com/articles/baidu-s-own-logs-expose-tests-on-nvidia-b30z-an-unlisted-b300-class-gpu">Chip Dispatch：Baidu's own logs expose tests on NVIDIA B30Z</a>
+- <a href="https://chipdispatch.com/articles/6-144-blackwell-ultra-gpus-deleted-bug-report-points-to-baidu-training-on-banned">Chip Dispatch：Baidu reportedly trained AI on 6,144 Nvidia B300 GPUs</a>
+- <a href="https://mlq.ai/news/baidus-paddlepaddle-logs-show-tests-on-unlisted-nvidia-b300-class-b30z/">mlq.ai：Baidu's PaddlePaddle logs show tests on unlisted B30Z</a>
+- <a href="https://urallnews.com/breaking-computing-deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3/">Tom's Hardware 報導轉載（urallnews）</a>
+- <a href="https://docs.nvidia.com/cuda/blackwell-tuning-guide/index.html">NVIDIA Blackwell Tuning Guide</a>
+- <a href="https://finance.yahoo.com/sectors/technology/articles/exclusive-prices-nvidias-b300-server-064521420.html">Reuters via Yahoo：B300 server at $1 million in China</a>
+- <a href="https://www.gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule">Greenberg Traurig：BIS Interim Final Rule on Remote Access</a>
+- <a href="https://www.pbs.org/newshour/economy/taiwan-charges-9-over-illegal-ai-server-exports-to-china-including-nvidia-and-super-micro-staffers">PBS：Taiwan charges 9 over illegal AI server exports</a>
+- <a href="https://news.bgov.com/international-trade/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang">Bloomberg Government：Nvidia Blackwell tech used at China site</a>
+- <a href="https://technode.com/2026/11/12/baidu-opens-api-access-to-ernie-5-5-flash-preview/">TechNode：Baidu opens API access to ERNIE 5.5 Flash Preview</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ 台積成熟製程再漲價
+          <span class="takeaway">部分證實｜「2027 年 1 月起調漲成熟製程」有多個獨立來源支持，但「約 10%」是報導中的上限而非統一數字，且台積電從未正式證實</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261214-0802@%E5%8F%B0%E7%A9%8D%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B%E5%86%8D%E6%BC%B2%E5%83%B9">2026-12-14 08:02 觀點彙整</a></p>
+          
+          <h2>深查：台積成熟製程再漲價</h2>
+<p><strong>裁定</strong>：【部分證實】
+「2027 年 1 月起調漲成熟製程」有多個獨立來源支持，但「約 10%」是報導中的上限而非統一數字，且台積電從未正式證實。</p>
+<p>細節上，各來源對幅度的說法分歧（單位數、3–6%、最高 10%、約一成），而 12 月 14 日的「約一成」仍僅來自匿名供應鏈。更關鍵的是，成熟製程占台積電晶圓營收不到 21%，對獲利預期的影響遠小於「定價權全面擴張」這個敘事。</p>
+<h3>查證過程與證據</h3>
+<p>溯源後，這條消息有四條彼此獨立的線，但沒有任何一手文件：</p>
+<ul>
+<li>【傳聞→多源】2026-07-13／14 經濟日報首報：多家 IC 設計業者收到台積電通知，成熟製程擬漲「單位數百分比」，2027 年 1 月生效，最終定價第四季逐客戶確認。TrendForce 與蕃新聞皆轉述此報導，不算新來源。</li>
+<li>【傳聞→多源】2026-07-21 日經亞洲獨家：先進與成熟製程最高漲 10%，基本漲幅 5–10%，12／16／28 奈米上限 10%，超額 HPC 訂單另加 10–15%；6 月談判、7 月敲定。原文付費牆，我無法取得全文，僅據科技新報、MacRumors 等轉述。</li>
+<li>【事實】同日路透以自身消息來源證實成熟製程（12／16／28 奈米）與先進製程「各最高漲 10%」，是日經之外的獨立佐證。</li>
+<li>【傳聞】2026-09-24 Zero One Research 轉述 DigiTimes：2027 年 1 月起約漲 3–6%，最大漲幅在 2／3 奈米，成熟製程「逐產品談判」。此說法與 10% 上限明顯不同。</li>
+<li>【傳聞】2026-12-14 經濟日報：供應鏈稱台積電「下季成熟製程價格漲幅約一成」，IC 設計將跟進調價。單一匿名來源，無法人或公司具名。</li>
+<li>【事實】台積電官方立場：7 月發言人僅稱「定價是策略性而非機會性」；10 月 15 日第三季法說會上，魏哲家被問及成熟與先進製程漲價是否適用既有合約，未給具體答覆，只說定價「非常策略性」，並因地點、技術而異。</li>
+<li>【事實】2026-10-28 聯電法說會：執行長王石明示 2027 年綜合 ASP 年增約 10%，第一季起轉正，產能利用率逾九成。世界先進先前表示 2027 年漲幅不低於今年；力積電 7 月起邏輯代工已漲 10–15%。</li>
+<li>【事實】台積電 2026 年第三季新聞稿：7 奈米以下占晶圓營收 79%，16／28 奈米及更舊製程合計至多 21%。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>對 TSM 的實際獲利貢獻有限。</strong> 若成熟製程全數漲 10%，影響上限約為晶圓營收的 2%。這是我依 79% 先進製程占比推算，非公司數字。真正的獲利槓桿仍在 2／3 奈米與 CoWoS，第四季毛利率指引 65–67% 已反映 2 奈米爬坡稀釋與海外廠 2% 的稀釋。</p>
+<p><strong>「定價權擴至成熟製程」的敘事有失真。</strong> 聯電、力積電、世界先進 2026 年已多次調漲，台積電是跟隨者而非發動者。這更像整個成熟製程產業的供需循環，而非台積電獨有的議價能力擴張。8 吋供給收斂與 AI 周邊晶片（電源管理、類比、MCU）需求是共同推力。</p>
+<p><strong>受害方是成熟製程客戶，但轉嫁能力不一。</strong> 瑞昱 7 月表示會先吸收部分成本、審慎定價；奕力 11 月法說會則稱與同業幾乎同步把相同漲幅反映給客戶。清單中的聯發科（2454）與鴻海（2317）受影響程度取決於其成熟製程產品占比，目前無公開數字。</p>
+<p><strong>反方觀點。</strong> 魏哲家 7 月公開說不會像記憶體廠那樣大幅漲價，因為客戶「很難生存」；DigiTimes 的 3–6% 版本若為真，成熟製程漲幅可能只有低個位數。法說會上公司也提到消費性與價格敏感市場有挑戰，2027 年需審慎，這與「全面漲一成」的樂觀敘事並不相容。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027-01-15 左右台積電第四季法說會</strong>：若公司在 2027 年全年營收或毛利率指引中提到 ASP 貢獻、或分析師問答中確認成熟製程調價，結論升級為【證實】；若魏哲家再度迴避，維持現狀。</li>
+<li><strong>2027 年 1–2 月 IC 設計業者法說（瑞昱、聯詠、聯發科）</strong>：若明確說明晶圓成本上升幅度並公布轉嫁策略，可確認實際幅度落在 3–6% 還是接近 10%。</li>
+<li><strong>2027-01 聯電第四季法說會</strong>：若聯電重申 2027 年 ASP 年增 10%，顯示整體成熟製程漲價循環成立，但不等於台積電漲幅。</li>
+<li><strong>TrendForce 2027 年第一季晶圓代工報價調查</strong>：若台積電 16／28 奈米報價調整在個位數，則「約一成」被推翻。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>日經亞洲原文無法取得，所有 10% 相關細節皆據轉述。</li>
+<li>12 月 14 日「約一成」為單一匿名供應鏈來源，台積電、瑞昱均拒絕評論。</li>
+<li>四份報導的幅度彼此不一致（單位數、3–6%、最高 10%、約一成），尚無可信來源說明是否為同一輪調價的不同解讀。</li>
+<li>Tom's Hardware 等英文媒體的「最高 25%」是將基本漲幅與 HPC 急單溢價相加的外推，不在原始報導內。</li>
+<li>成熟製程營收占比「至多 21%」為我依官方 79% 推算，台積電未單獨揭露 16／28 奈米比重。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.trendforce.com/news/2026/07/13/news-tsmc-reportedly-notifies-ic-designers-of-mature-node-price-hikes-starting-jan-2027-increase-seen-in-single-digits/">台積電三年來首度調漲成熟製程報價（TrendForce 轉述經濟日報，2026-07-13）</a>
+- <a href="https://n.yam.com/Article/20260714592866">台積電通知客戶：2027 年成熟製程將漲價（蕃新聞，2026-07-14）</a>
+- <a href="https://technews.tw/2026/07/21/tsmc-raise-chipmaking-prices/">傳台積電 2027 年調漲晶圓代工價格，最高漲 10%（科技新報轉述日經，2026-07-21）</a>
+- <a href="https://www.thestar.com.my/tech/tech-news/2026/07/21/tsmc-to-raise-chipmaking-prices-by-up-to-10-in-2027-nikkei-asia-reports">TSMC to raise chipmaking prices by up to 10% in 2027（路透，2026-07-21）</a>
+- <a href="https://signals.tw/articles/tsmc-2027-mature-node-price-hike/">台積電這次漲的是 28 奈米（矽基前沿，2026-07-21）</a>
+- <a href="https://www.ctee.com.tw/news/20260818700071-439901">成熟製程新漲價循環來了（工商時報，2026-08-18）</a>
+- <a href="https://zerooneresearch.substack.com/p/tsmc-to-lift-wafer-prices-up-to-6">TSMC to lift wafer prices up to 6% in January（Zero One Research 轉述 DigiTimes，2026-09-24）</a>
+- <a href="https://pr.tsmc.com/chinese/news/3346">台積公司 2026 年第三季每股盈餘新台幣 29.43 元（台積電新聞稿，2026-10-15）</a>
+- <a href="https://www.investing.com/news/transcripts/earnings-call-transcript-tsmc-beats-q3-2026-estimates-as-stock-slips-93CH-4950695">TSMC Q3 2026 earnings call transcript（Investing.com，2026-10-15）</a>
+- <a href="https://udn.com/news/story/7240/9843361">聯電：成熟製程明年漲 10%（經濟日報，2026-10-29）</a>
+- <a href="https://uanalyze.com.tw/articles/1366059116">奕力-KY 法說：客戶加價爭取產能，成熟製程吃緊延續至 2027 年（優分析，2026-11）</a>
+- <a href="https://udn.com/news/story/7240/9937893">晶圓代工、IC 設計報價明年 Q1 還會漲（經濟日報，2026-12-14）</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </details>
+  
+  <details class="day">
     <summary>📅 2026-12-13（6 題）</summary>
     <div class="day-body">
       
