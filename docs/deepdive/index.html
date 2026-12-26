@@ -65,11 +65,214 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-12-25 20:44｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-12-26 08:47｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
+    <summary>📅 2026-12-26（3 題）</summary>
+    <div class="day-body">
+      
+      <details class="topic">
+        <summary>⚠️ SpaceX 22萬顆GB300叢集
+          <span class="takeaway">部分證實｜22萬顆GB300訓練叢集確有多重來源佐證，但「2027年計畫」是時間錯置：這是2026年12月已啟動、預計2027年1月中結束的訓練；</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261226-0803@SpaceX%2022%E8%90%AC%E9%A1%86GB300%E5%8F%A2%E9%9B%86">2026-12-26 08:03 觀點彙整</a></p>
+          
+          <h2>深查：SpaceX 22萬顆GB300叢集</h2>
+<p><strong>裁定</strong>：【部分證實】
+22萬顆GB300訓練叢集確有多重來源佐證，但「2027年計畫」是時間錯置：這是2026年12月已啟動、預計2027年1月中結束的訓練；2027年主力訓練叢集是44萬顆Vera Rubin。</p>
+<p>宣稱全部源自Musk個人X貼文，無SpaceX或NVIDIA官方文件確認此次訓練任務。「22萬」這個數字首見於SpaceX招股書對Colossus II下一階段擴建的描述，之後被Musk反覆用作每月部署單位與單棟訓練機房規模，媒體再把它與「2027」黏合。</p>
+<h3>查證過程與證據</h3>
+<ul>
+<li>【事實】SpaceX S-1（2026/5/20）記載Colossus II首批約11萬顆GB200、第二批11萬顆GB300，「下一階段至少再增22萬顆GB300、逾400MW」。本次未能直接讀取S-1全文（檔案逾抓取上限），此段依Epoch AI與財聯社兩個獨立轉述。</li>
+<li>【傳聞】Musk 2026/9/25 X貼文：Colossus 2已有11萬GB200、44萬GB300，並將以22萬顆為單位分三批上線至12月底。</li>
+<li>【傳聞】Musk 2026/10/31 X貼文：Macroharder與Minihard各有22萬顆GB300、800G網卡「配置為訓練」，Gun Range將相同；Spam約20萬顆配置為推論，目標11月底與12月上線。</li>
+<li>【傳聞】Musk 2026/12/25 X貼文：「現在SpaceX只需約20天即可在22萬顆GB300上訓練3.6T looped（k=2）模型、約130T token」，舊JAX堆疊無法超過約4.5萬顆GPU。後續補充總算力約2.5e26 FLOPs、最小精度BF16。未宣布完成，無論文、無benchmark。</li>
+<li>【事實】SpaceX Q3 2026財報新聞稿（2026/10/20）：銘牌算力9/30達1.7GW。法說會上Musk稱年內每月約20萬顆GB300上線，2027年「主要是Vera Rubin」，Q2底前上線44萬顆Vera Rubin訓練叢集，2027年增量10GW。</li>
+<li>【機構估計】Epoch AI（更新2026/11/27）：Colossus 2僅1至3號樓運轉，IT功率約1,246MW；4號樓Gun Range的冷卻容量僅支撐約12.8萬顆GB300（Musk稱22萬），預估2027年2月初才運轉，比Musk晚兩個多月。</li>
+<li>【機構估計】tokenstead（2026/12/25）核算：若為稠密模型，20天需BF16峰值的296%，不可能；唯有MoE稀疏架構才成立。以Musk自稱2.5e26 FLOPs反推，活躍參數約3,000至4,000億，每GPU有效算力約0.66 PFLOPS，約為BF16稠密峰值四分之一，屬可達成範圍（此為本報告自行計算）。</li>
+<li>【傳聞】紐約時報（2026/12/23，單一匿名消息來源）：SpaceX已成NVIDIA最大客戶，2027年採購約2,500億美元。雙方皆未確認。</li>
+<li>【傳聞】FT（2026/10/6）：SpaceX洽談約400億美元債務融資購買NVIDIA晶片，Apollo主導、2027年完成，各方不評論。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>NVDA</strong>：22萬顆GB300訓練並非新增需求訊號，這批晶片已在2026年Q3至Q4的部署節奏內，Q3財報的1.7GW已反映大半。真正的2027增量是Vera Rubin，而非GB300。市場若因此貼文重估GB300需求，屬錯讀；該貼文的真實訊息是「SpaceX把GB300用滿了、下一步換Rubin」。NVIDIA Q3 FY27法說相關報導未見提及SpaceX，逐字稿PDF無法解析，此點未能查證。</p>
+<p><strong>TSM</strong>：Rubin世代用N3與更大CoWoS面積，若44萬顆Rubin叢集如期，2027上半年CoWoS拉貨是較可信的受益路徑；GB300訓練成功與否對TSM影響有限。</p>
+<p><strong>SPCX</strong>：訓練效率宣稱若屬實，等於壓低每單位模型能力的資本成本，對Grok競爭力正面。但Q4資本支出指引350至400億美元、2027年2,500億美元採購傳聞對比96億美元以下的季度自由現金流水準，融資壓力是主風險。CFO稱新算力回收期不到一年，依賴向第三方出租。</p>
+<p><strong>AMZN</strong>：SpaceX已向Anthropic出租約32.5萬顆GPU（S-1記載），直接與AWS爭奪Anthropic工作負載，SpaceX訓練堆疊效率越高，對AWS的替代威脅越強。</p>
+<p><strong>反方觀點</strong>：Epoch衛星資料顯示Musk的上線時程持續樂觀兩到三個月、冷卻容量與宣稱顆數對不上；Meta Llama 3在1.6萬顆GPU上54天發生419次中斷，22萬顆規模的20天連續訓練在工程上極具挑戰；looped架構在同算力下仍落後非共享模型（Z.ai研究）。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027/1/13至1/20</strong>：Musk是否宣布3.6T模型訓練完成並釋出評測。如期完成且有數據，升級為【證實】；延期或無聲，降為【證據不足】。</li>
+<li><strong>2027年1月底Q4財報</strong>：SpaceX銘牌算力是否達2.5至3GW、GB300季度部署顆數、2027資本支出指引。若GW遠低於目標，Musk的顆數宣稱全面打折。</li>
+<li><strong>2027年2至3月Epoch AI衛星更新</strong>：Gun Range與Spam是否運轉、冷卻容量是否補足到22萬顆水準。</li>
+<li><strong>2027年2月NVIDIA Q4 FY27法說</strong>：是否出現單一客戶超過10%揭露或點名SpaceX，可驗證2,500億美元傳聞的量級。</li>
+<li><strong>400億美元融資是否落地</strong>：SEC 8-K或官方新聞稿出現，確認採購資金來源。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>22萬顆GB300訓練叢集與20天訓練宣稱皆為<strong>單一來源</strong>（Musk X貼文），多家媒體轉述不構成獨立證據。</li>
+<li>S-1原文、NVIDIA法說逐字稿、Yahoo財經兩篇報導皆無法直接讀取，相關內容僅據轉述或二手摘錄。</li>
+<li>SemiAnalysis「2027年10GW」分析付費牆截斷，僅讀到前半。</li>
+<li>ChainCatcher將模型規模誤寫為36兆參數，多數來源為3.6兆，已採後者。</li>
+<li>Musk 10/31稱Gun Range「11月底運轉」與Epoch「2027年2月初」有兩個月落差，Musk兩次公開的月部署率「20萬」與「2萬」互相矛盾（法說逐字稿），凸顯其數字口徑不穩。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://news.sulat.com/2026/12/26/spacex-model-training/">SpaceX's 20-day training run for a 3.6T Grok model - Sulat</a>
+- <a href="https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/">Grok 3.6T Training: What Musk's 20-Day Claim Means - TeslaNorth</a>
+- <a href="https://www.longbridge.com/en/news/309758883">Musk's Christmas Wish - Longbridge</a>
+- <a href="https://wpnews.pro/news/the-arithmetic-behind-musk-s-20-day-3-6t-training-claim">The arithmetic behind Musk's 20-day, 3.6T training claim</a>
+- <a href="https://teslanorth.com/2026/10/31/spacex-spam-gun-range-clusters/">SpaceX's Next AI Supercomputers Are Called Gun Range and Spam - TeslaNorth</a>
+- <a href="https://www.cls.cn/detail/2493093">財聯社：馬斯克公布Colossus 2部署計畫</a>
+- <a href="https://epoch.ai/data/ai-data-centers/directory/colossus-2">Epoch AI：Colossus 2 資料中心頁面</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm">SpaceX Q3 2026 財報新聞稿 EX-99.1（SEC）</a>
+- <a href="https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/">SpaceX Q3 2026 法說會逐字稿 - Motley Fool</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026041761/fwp_cfointerview.htm">SpaceX FWP：CFO 訪談逐字稿（SEC，2026/6/8）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026021860/filename1.htm">SpaceX DRS 草稿招股書（SEC，2026/3/30）</a>
+- <a href="https://finance.yahoo.com/technology/ai/articles/spacex-seeks-40-billion-debt-114434062.html">SpaceX seeks $40 billion in debt financing for Nvidia AI chips - Yahoo Finance</a>
+- <a href="https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/">SpaceX Reportedly Emerges as NVIDIA's Top Customer - TrendForce</a>
+- <a href="https://finance.yahoo.com/technology/ai/articles/spacex-expects-pass-one-gigawatt-184008069.html">SpaceX Expects to Pass "One Gigawatt a Month" by End of 2027 - Yahoo Finance</a>
+- <a href="https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real">SpaceX 10GW in 2027: Why It's Real - SemiAnalysis（付費牆）</a>
+- <a href="https://measuredai.substack.com/p/spacexsi-compute-ramp">SpaceXSI compute ramp - Measured AI</a>
+- <a href="https://the-decoder.com/spacexs-ambitious-compute-goals-could-require-over-two-million-nvidia-rubin-gpus/">SpaceX's compute goals could require over two million Rubin GPUs - The Decoder</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>❓ Neocloud GPU租價下跌
+          <span class="takeaway">證據不足｜所謂「預測」其實是 SemiAnalysis 年終 podcast 的一場帶懲罰遊戲的收尾打賭，且當下一年期合約價仍在漲，只有現貨指數 12 月轉弱</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261226-0803@Neocloud%20GPU%E7%A7%9F%E5%83%B9%E4%B8%8B%E8%B7%8C">2026-12-26 08:03 觀點彙整</a></p>
+          
+          <h2>深查：Neocloud GPU 租價下跌</h2>
+<p><strong>裁定</strong>：【證據不足】
+所謂「預測」其實是 SemiAnalysis 年終 podcast 的一場帶懲罰遊戲的收尾打賭，且當下一年期合約價仍在漲，只有現貨指數 12 月轉弱。</p>
+<p>補充：原話出自 SemiAnalysis 分析師 Jeremie Eliahou Ontiveros 於 2026-12-24 節目「The Buildout 年終特輯」，說法是「H100 或 H200 一年期價格到年底相對今天跌 20%」；同台 Reyk Knuhtsen 附和、主持人 Jordan Nanos 持反方，輸家懲罰是跳冰水。BidClub 摘要將「年底」解讀為 2027 年底。這不是 SemiAnalysis 的正式研究結論，逐字稿中也沒有任何模型或數據支撐，理由僅是「neocloud 今年很難繼續募資」。</p>
+<h3>查證過程與證據</h3>
+<p>溯源：宣稱唯一來源是該集節目逐字稿（BidClub 轉載，原片在 YouTube）。市場流傳版本把「打賭」升格成「預測」，是最大的失真。</p>
+<p><strong>當下價格水準（截至 2026-12-25）</strong>
+- 【事實】Ornn OCPI-H100（成交價加權，neocloud）：12/24 為 $2.65/GPU-hr，30 天跌 16%（自 $3.16），三個月區間 $2.46–3.53。
+- 【事實】Silicon Data SDH100RT（neocloud）：12/25 為 $3.12，12 月中旬約 $3.19–3.20，微幅走弱。
+- 【機構估計】Silicon Data 同指數 2025-12 約 $2.00，一年漲約 55%（僅據轉述）。
+- 【機構估計】SemiAnalysis 一年期 H100 指數：2025-10 $1.70 → 2026-03 $2.35；2026-04 p25–p75 為 $2.10–2.70，之後數據在付費牆內。
+- 【事實】牌價端 11–12 月仍在漲：Lambda $3.99→$4.59（11/6）、Crusoe $3.90→$4.50（12/1）、CoreWeave H100 $6.155→$8.07（11 月下旬至 12 月初），來自價格追蹤站。</p>
+<p><strong>合約續約價（公司官方說法）</strong>
+- 【事實】Nvidia FY27Q3 法說（2026-11-17），Colette Kress：「Hopper GPU 在多年期合約下以最高兩倍原價重新簽約」、B300 租價自推出以來漲逾 60%、「各世代租價都在漲」。
+- 【事實】CoreWeave Q3 法說（2026-11）：7 月全線漲價約 25%、Q3 再漲 10%；Ampere/Hopper 季增 30–50% 且高於原合約；2027 年有逾 13 萬顆 GPU 到期可重新議價、2028 年約 17 萬顆。官方 PDF 無法解析，據 Futurum 等多家摘要。
+- 【事實】Oracle FY27Q2 法說（2026-12-14），CEO Clay Magouyrk：微軟不續租 Bing 用 GPU 叢集，歸還前已以高 12% 溢價轉租他人；GPU 利用率 98%。未說明是否為 H100，節目中 Reyk 稱其為 H100 屬其個人說法。
+- 【傳聞】IREN 舊 H100 續約價翻倍、ChronoScale 對 Together AI 續約漲 72%：僅見 Substack 轉述。</p>
+<p><strong>轉弱訊號</strong>
+- 【機構估計】SemiAnalysis 11/25 note（經 The Information 轉述）：SpaceX 小型叢集 Blackwell 現貨價自 $15–15.5 降至 $10–12，降 20–35%；Anthropic 據報不續約約 5 萬顆 H200。Musk 回應小叢集降、大叢集漲；Evercore 認為仍在其 Q4 假設內。
+- 【事實】BIS 2026-11-19 生效新規：對中國/澳門母公司提供逾 1,200 萬 TPP 算力的資料中心需在 90 天內取得許可（約 2027-02-17），無祖父條款；可能釋出東南亞為中資服務的產能，與節目中「中國需求正在消退」互相呼應。
+- 【機構估計】Gartner 2026-10-14：2030 年前逾 80% neocloud 將停止獨立營運，AI 基建收入缺口巨大。
+- 【傳聞】2026-06 H200 時租三週內自 $7 跌至 $4 的說法，源頭是 BeInCrypto 單一報導，與同期多家指數走勢矛盾，不採信。</p>
+<h3>供應鏈與持股意涵</h3>
+<p>市場把「一位分析師的輕鬆打賭」讀成「SemiAnalysis 看空 GPU 租價」，這是敘事失真的核心。目前證據呈現雙軌：多年期與一年期合約價由 NVDA、CoreWeave、Oracle 法說一致證實仍在上漲；現貨與小叢集價格自 11 月底明顯回落，Ornn 指數 30 天跌 16% 是最硬的轉弱數據。</p>
+<p>若賭局成真（2027 年底一年期價跌 20%）：受害最深的是高槓桿 neocloud（GPU 殘值與再融資能力同時受壓）；NVDA 的 Hopper 再租價敘事會弱化，但 Rubin 已在 2026-08 出貨、Q3 貢獻近 200 億美元，新品需求影響有限。MSFT、AMZN、GOOG 作為最大租用方反而受益於租價下降，且三家在 2026 年已有自研晶片放量、微軟並主動退租 Oracle 叢集，顯示 hyperscaler 對外購算力的議價能力在上升。AMD 處境中性：Hopper 殘值走弱會壓低其 MI 系列的對標定價。</p>
+<p>反方觀點：Jordan Nanos 指出 100MW 級 GB300 叢集因資料中心產能稀缺反而漲價，價格走勢依產品與租期分化；Nvidia、CoreWeave、Oracle 三家管理層皆稱需求遠超供給。亦須注意，續約漲幅數據全由賣方揭露，未公布每小時價格。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li>2027-02-17 BIS 許可期限：若東南亞資料中心大規模退租中資客戶，Ornn/Silicon Data 指數再跌 10% 以上，結論升級為「部分證實」。</li>
+<li>2027-02 CoreWeave Q4 法說：13 萬顆 2027 到期 GPU 的首批續約價。若續約價低於 Q3 所稱水準，是賭局成真的第一個實證。</li>
+<li>2027-02 底 Nvidia FY27Q4 法說：Kress 是否重申「Hopper 兩倍續約」；若改口，推翻「合約價仍漲」的現況判斷。</li>
+<li>每月 SemiAnalysis 一年期 H100 指數：相對 2026-12 基準跌破 -10% 即為中途警訊；維持持平或上漲則「查證不支持」。</li>
+<li>SpaceX 大叢集報價與 Anthropic H200 續約結果：確認 H200 一年期價格是否出現實質鬆動。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>宣稱本身屬單一來源口頭打賭，逐字稿原文為「到年底」，「2027 年底」為 BidClub 摘要解讀。</li>
+<li>CoreWeave 與 Oracle 官方逐字稿 PDF 無法解析，續約數據僅據多家轉述；SemiAnalysis 2026-04 之後的一年期指數在付費牆內。</li>
+<li>各指數口徑不同（成交價、牌價、一年期、現貨），H100 neocloud 價差可達 $2.65 至 $3.12，不可混用比較。</li>
+<li>SpaceX 降價與 Anthropic 不續約均為媒體轉述 SemiAnalysis note，SpaceX 未證實。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://bidclub.ai/e/2027-outlook-50-gigawatts-is-now-consensus-what">2027 Outlook - 50 Gigawatts Is Now Consensus (Year-End Special: The Buildout) — BidClub</a>
+- <a href="https://bidclub.ai/dl/2027-outlook-50-gigawatts-is-now-consensus-what/transcript.md?lang=EN">BidClub 完整逐字稿</a>
+- <a href="https://data.ornn.com/markets/h100-sxm">Ornn OCPI-H100 SXM 指數</a>
+- <a href="https://www.silicondata.com/products/silicon-index/h100">Silicon Data H100 指數</a>
+- <a href="https://gpu-index.semianalysis.com/">SemiAnalysis GPU Spot-Contract Composite Index</a>
+- <a href="https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/">NVIDIA Q3 FY2027 Earnings Call Transcript — The Motley Fool</a>
+- <a href="https://futurumgroup.com/insights/coreweave-q3-fy-2026-ai-compute-scarcity-strengthens-pricing-power/">CoreWeave Q3 FY 2026: AI Compute Scarcity Strengthens Pricing Power — Futurum</a>
+- <a href="https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx">CoreWeave Continues to Contract New Compute Capacity at Higher Prices — CoreWeave IR</a>
+- <a href="https://fool.com/investing/2026/12/15/5-things-oracle-revealed-on-its-q2-earnings-call">5 Things Oracle Revealed on Its Q2 Earnings Call — The Motley Fool</a>
+- <a href="https://finance.biggo.com/news/3650fded-d702-46d1-83c2-ddf952b8e749">Nvidia GPU Rental Prices Lose Upward Momentum; Neocloud Stocks Plunge — BigGo Finance</a>
+- <a href="https://www.mofo.com/resources/insights/261119-bis-issues-interim-final-rule">BIS Issues Interim Final Rule Targeting Remote Access to Advanced Computing — Morrison Foerster</a>
+- <a href="https://www.buysellram.com/blog/gartner-neocloud-warning-used-data-center-gpu-value/">Gartner's Neocloud Warning and Used Data Center GPU Value — BuySellRam</a>
+- <a href="https://www.useluminix.com/reports/industry-analysis/deep-dive-on-the-neocloud-gpu-rental-industry-coreweave-lambda-crusoe">Neocloud GPU Rental Risks: CoreWeave Late-2026 Update — Luminix</a>
+- <a href="https://jockputneypricedin.substack.com/p/the-ai-auction-has-begun-microsoft">The AI Auction Has Begun — Jock Putney Substack</a>
+- <a href="https://jqk1.substack.com/p/the-second-contract-problem">The Second Contract Problem — JQK Substack</a>
+- <a href="https://www.digitaltoday.co.kr/en/view/59712/nvidia-h200-gpu-rental-rates-fall-40-percent-ai-chip-scarcity">Nvidia H200 GPU rental rates fall 40% — Digital Today</a>
+- <a href="https://finance.technews.tw/2026/08/04/nvidia-a100-h100-and-h200-gpu-rental-rates-continue-to-price-upwards/">輝達 A100、H100、H200 GPU 租金持續走高 — TechNews</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ 台積電N2營收爬坡
+          <span class="takeaway">部分證實｜N2 前兩季（2Q26+3Q26）推算已累計約49億美元，三季破100億取決於4Q26占比是否達約10%；「快於N3」已可確認，但「100億美元」本身找不到任何原始出處，</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261226-0803@%E5%8F%B0%E7%A9%8D%E9%9B%BBN2%E7%87%9F%E6%94%B6%E7%88%AC%E5%9D%A1">2026-12-26 08:03 觀點彙整</a></p>
+          
+          <h2>深查：台積電N2營收爬坡</h2>
+<p><strong>裁定</strong>：【部分證實】
+N2 前兩季（2Q26+3Q26）推算已累計約49億美元，三季破100億取決於4Q26占比是否達約10%；「快於N3」已可確認，但「100億美元」本身找不到任何原始出處，是推算值而非官方或機構數字。</p>
+<p>補充：台積電從未揭露 N2 美元營收，只公布「占晶圓營收比」。所有美元金額皆為外界以總營收換算，屬上限估計。本結論將在 2027 年 1 月中旬的 4Q26 法說一次定案。</p>
+<h3>查證過程與證據</h3>
+<p>溯源結果：搜遍中英文來源，無任何官方文件、券商報告或媒體明文提出「三季累計100億美元」。最接近的上游是美銀（Haas Liu）2026-10-12 報告對 Q3/Q4 占比的預估，以及部分台媒「2026年占比突破10%」的無來源說法（aiposthub 2026-12-06 僅寫「根據最新產業進度」）。研判此數字為挑題模組或市場自行以「占比×營收」推得。</p>
+<ul>
+<li>【事實】N2 首次認列為 2Q26：1Q26 財報（2026-04-16）無 2 奈米項目；2Q26 6-K（2026-07-16）首次揭露 N2 占晶圓營收 3%，當季營收 402.0 億美元。財務長黃仁昭 7 月受訪亦稱「2奈米已於第二季開始挹注營收」。</li>
+<li>【事實】3Q26 6-K（2026-10-15）：N2 占 8%、N3 33%、N5 28%、N7 10%；營收 467.2 億美元；毛利率 66.4%，較前季降 1.3 點，管理層歸因「2奈米初期爬坡的毛利稀釋」。</li>
+<li>【事實】4Q26 財測：營收 523～543 億美元，毛利率 65～67%，財務長明言動能來自「2奈米陡峭爬坡」，但未給 N2 占比或金額。魏哲家在法說稱 N2「良率良好、在新竹與高雄多階段爬坡」，並預期「2027 年 N2 家族年產能倍增以上」。</li>
+<li>【機構估計】美銀 2026-10-12：Q3 N2 占比約 11%、Q4 進一步升至 18%，N2 晶圓價格較 N3 高逾 15%。實際 Q3 僅 8%，美銀高估 3 個百分點。</li>
+<li>【推算】以總營收換算：2Q26 約 12 億、3Q26 約 37 億，兩季累計約 49 億美元（獨立分析 456x Research 亦稱 N2 營收「季增近三倍」，方向一致）。要達 100 億，4Q26 N2 占比須約 9.5～10%；若按美銀 18%，單季即近 96 億。</li>
+<li>【事實】N3 對照（台積電 4Q23 管理報告、1Q24 新聞稿）：N3 於 3Q23 首次認列 6%、4Q23 15%、1Q24 回落 9%，首三季美元累計約 57 億美元（依各季公告營收推算）。N2 兩季已達約 49 億，「爬坡快於前代」這一子宣稱成立。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p>對 TSM：N2 爬坡快意味 ASP 上移（美銀估較 N3 高 15%+）與 2027 年產能倍增的能見度，但短期是毛利稀釋來源，Q4 財測中點毛利率 66% 已內含此效應。市場若把「N2 占比衝高」直接讀成「獲利加速」，是忽略 J 曲線前段。反方觀點：N2 占比以金額計，含高定價效果，8% 不等於晶圓片數比重；美銀 Q3 預估已失準，Q4 18% 應打折看待；Q3 公布後股價不漲反跌，顯示市場對稀釋的敏感度不低於對爬坡的期待。</p>
+<p>對客戶端（NVDA、AMD、AVGO、2454）：媒體稱訂單來自輝達、超微、蘋果、高通（【傳聞】，未見台積電證實任何客戶）。依 N3 歷史，首年主力是手機 SoC，HPC 客戶多在次年放量；N2 若循此路徑，2454 與蘋果是 2026 下半年主要受益者，NVDA/AMD/AVGO 的 N2 產品貢獻更可能落在 2027。魏哲家在法說答覆摩根士丹利時表示 A14 客戶活動已多於同期 N2、「A14 會是比 N2 更大的節點」，暗示 HPC 大戶對 N2 的採用可能不如 A14 集中，這對「N2 單節點營收爆發」敘事是降溫訊號。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li>2027-01 中旬 4Q26 法說：N2 占比 ≥10% 則「三季累計 100 億」成立並升級為【證實】；若 ≤8% 則查證不支持，且顯示美銀模型系統性高估。</li>
+<li>同場法說 2026 全年 N2 占比與 2027 展望：是否重現 N3 當年「2024 年營收三倍、占比 mid-teens」式指引。</li>
+<li>1Q27 財報：N3 曾在 1Q24 由 15% 回落至 9%（手機淡季），N2 若同樣回落，代表仍是手機主導、HPC 尚未接棒。</li>
+<li>2027 年 N2 產能「倍增以上」的實際落地（月產能數據、高雄廠進度）。</li>
+<li>毛利率：4Q26 是否守住 66% 中點，決定 N2 稀釋是否如管理層所述可控。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>「100 億美元」為單一推算值，無原始出處；本報告的美元金額同為換算值，且以總營收（含封裝等非晶圓收入）為基數，實際 N2 晶圓營收略低。</li>
+<li>台積電官網 3Q26 逐字稿 PDF 無法解析文字，法說引述取自 Investing.com 全文轉錄與 GuruFocus 摘要，兩者相互印證。</li>
+<li>部分媒體稱「N2 稀釋毛利 3～4 點」，但逐字稿顯示 3～4% 指未來數年海外廠稀釋；1Q26 法說對 N2 全年稀釋說法為 2～3%（僅據二手轉述）。</li>
+<li>456x Research、Enertuition 分析為付費牆，僅據可見段落。</li>
+<li>N3 3Q23 美元營收數字取自公開財報記憶推算，未在本次查證中重新開啟原文。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000451/a2q26e_withguidancexfinal.htm">TSMC 2Q26 6-K（2026-07-16）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000726/a3q26e_withguidancexfinal.htm">TSMC 3Q26 6-K（2026-10-15）</a>
+- <a href="https://pr.tsmc.com/english/news/3297">TSMC Reports First Quarter EPS of NT$22.08（1Q26 新聞稿）</a>
+- <a href="https://au.investing.com/news/stock-market-news/earnings-call-transcript-tsmc-beats-q3-2026-estimates-as-stock-slips-93CH-4691820">Earnings call transcript: TSMC beats Q3 2026 estimates（Investing.com）</a>
+- <a href="https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-co-ltd-070030054.html">TSMC (Q3 2026) Earnings Call Highlights（GuruFocus/Yahoo）</a>
+- <a href="https://finance.ettoday.net/news/3204209">台積電2奈米開始賺錢了！黃仁昭揭下一波營收引擎（ETtoday）</a>
+- <a href="https://uanalyze.com.tw/articles/4847757118">美銀：2奈米營收貢獻升至11%（優分析）</a>
+- <a href="https://wap.stockstar.com/detail/IG2026102000005133">美銀 Haas Liu 2nm 第三季 11%、第四季 18%（證券之星）</a>
+- <a href="https://www.ctee.com.tw/news/20261015701477-430503">台積電第4季營收挑戰1.7兆 2奈米稀釋毛利率估守67％（工商時報）</a>
+- <a href="https://www.aiposthub.com/tsmc-2330-2nm-10-percent-revenue-3nm-expansion-20261206/">台積電 2 奈米營收佔比衝破 10%（aiposthub，無來源之預測）</a>
+- <a href="https://456xresearch.substack.com/p/tsmc-q3-2026-in-depth-467b-revenue">TSMC Q3 2026 In-Depth（456x Research）</a>
+- <a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-01/894c1f6b900634fd7f369ef213bdfbf11c617297/4Q23ManagementReport.pdf">TSMC 4Q23 Management Report</a>
+- <a href="https://www.anandtech.com/show/21239">TSMC Posts Q4'23 Earnings: 3nm Revenue Share Jumps to 15%（AnandTech）</a>
+- <a href="https://pr.tsmc.com/english/news/3131">TSMC Reports First Quarter EPS of NT$8.70（1Q24 新聞稿）</a></p>
+        </div>
+      </details>
+      
+    </div>
+  </details>
+  
+  <details class="day">
     <summary>📅 2026-12-25（6 題）</summary>
     <div class="day-body">
       
@@ -44261,326 +44464,6 @@ JPM 8/31 報告的內容僅能透過美系電子報 StreetSignal（2026/8/31）�
 - <a href="https://247wallst.com/investing/2026/08/25/google-tpu-volume-could-triple-to-8-8-million-by-2027/">Google TPU Volume Could Triple to 8.8 Million by 2027 - 24/7 Wall St.</a>
 - <a href="https://finance.biggo.com/news/387343ae-d901-49b2-b075-5b6f4c91ef66">AI Computing Boom Feeds Asia's Supply Chain, But Wall Street Warns: Four Hidden Risks Lurk Behind the Prosperity — BigGo Finance</a>
 - <a href="https://www.techtimes.com/articles/325710/20260827/openai-jalapeno-chip-posts-19x-efficiency-lead-over-nvidia-huang-answers-96b-quarter.htm">OpenAI Jalapeño Chip Posts 1.9x Efficiency Lead Over Nvidia; Huang Answers With $96B Quarter</a></p>
-        </div>
-      </details>
-      
-    </div>
-  </details>
-  
-  <details class="day">
-    <summary>📅 2026-08-27（5 題）</summary>
-    <div class="day-body">
-      
-      <details class="topic">
-        <summary>⚠️ GLM-5.3-Flash百T tokens全跑中國晶片效率宣稱
-          <span class="takeaway">部分證實｜「全數在中國晶片推理」有官方一手背書，但「每日 100T tokens」是容量宣稱非實際跑量，且「效率對標 Nvidia」的 3 倍改善是自家硬體前後對比，非跨平台實測</span>
-        </summary>
-        <div class="report">
-          
-          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20260827-0803@GLM-5.3-Flash%E7%99%BET%20tokens%E5%85%A8%E8%B7%91%E4%B8%AD%E5%9C%8B%E6%99%B6%E7%89%87%E6%95%88%E7%8E%87%E5%AE%A3%E7%A8%B1">2026-08-27 08:03 觀點彙整</a></p>
-          
-          <h2>深查：GLM-5.3-Flash 百 T tokens 全跑中國晶片效率宣稱</h2>
-<p><strong>裁定</strong>：【部分證實】
-「全數在中國晶片推理」有官方一手背書，但「每日 100T tokens」是容量宣稱非實際跑量，且「效率對標 Nvidia」的 3 倍改善是自家硬體前後對比，非跨平台實測。</p>
-<p>一手來源存在且明確，但市場敘事把三個獨立命題（規模、國產晶片、效率對標）壓縮成一句話，其中兩個被稀釋。</p>
-<h3>查證過程與證據</h3>
-<p><strong>溯源結果</strong>：宣稱有真正的一手出處。Z.ai 官方帳號 2026-08-26 發布 GLM-5.3-Flash，明列 320B-A18B、MIT 授權、1M context，並直接寫「previously previewed as Ox Alpha, running entirely on Chinese AI chips」【事實】2026-08-26。SemiAnalysis 的病毒式推文屬二手轉述，非獨立來源。</p>
-<ul>
-<li><strong>模型身分已確認</strong>【事實】2026-08-26：社群指紋辨識（error code 1214、30/30 tokenizer 比對）獲證實，Bloomberg 當日上午指認智譜，Z.ai 當晚確認 SKU 與架構。此環節無爭議。</li>
-<li><strong>「每日 100T tokens」是容量而非實績</strong>【事實】2026-08-27：廣泛流傳的每日 100T tokens 指的是預覽期服務「容量」，非已消耗 tokens；44T 才是實際用量紀錄。100 兆的數字源於 OpenCode 標示的服務容量——<strong>原宣稱「每日 100T tokens 全數運行」查證不支持</strong>，實際是一週累計 44T。</li>
-<li><strong>晶片供應商身分未揭露</strong>【證據不足】：官方僅稱「國產晶片」。Z.ai 表示建置了拆分 encoding/prefill/decoding 的 SGLang 堆疊，在「數萬顆國產加速器」上取得 3 倍端到端服務效能提升，但公司未公布晶片型號、功耗、確切吞吐量、利用率，也未提供正規化的 Nvidia 對照。<strong>「華為」是市場推論，非官方宣稱</strong>。旁證：GLM-5 已完成與華為昇騰、摩爾線程、寒武紀、昆侖芯、沐曦、燧原、海光等國產算力平台的深度推理適配【機構估計】，故實際可能是多廠混合叢集。</li>
-<li><strong>3 倍效率是自我對比，不是對比 Nvidia</strong>【事實】：智譜報告的是在國產晶片上相對自身 baseline 的 3 倍端到端服務效能提升，並稱每 token 成本「可比」主流 NVIDIA GPU；這些全為廠商自述，尚無任何獨立複現。這是敘事最大失真點——3x 與「可比 Nvidia」是兩個不同命題被連寫。</li>
-<li><strong>訓練與推理必須分開</strong>【事實】2026-08-27：Z.ai 稱 Ox Alpha 預覽及後續流量全在中國加速器上以自訂 SGLang 堆疊服務，但並未說 GLM-5.3-Flash 是完全在這些晶片上「訓練」的。</li>
-<li><strong>歷史前例警訊</strong>【事實】2026-02：GLM-5 的類似宣稱曾被媒體放大失真。分析師 Kyle Chan 指出端到端在華為晶片訓練的是 GLM-Image 而非 GLM-5；GLM-5 官方部落格寫的是「我們也支援在非 NVIDIA 晶片上部署」，並稱透過 kernel 優化與量化可達到「合理的」吞吐量。多家媒體仍寫成「GLM-5 完全用華為晶片訓練」。同一敘事機制正在重演。</li>
-<li><strong>獨立第三方數據存在但不驗證晶片宣稱</strong>【事實】：Artificial Analysis 獨立測得 Intelligence Index 57、輸出 48.7 tokens/秒、TTFT 1.52 秒，評為單位成本智能強但速度慢且冗長。48.7 tok/s 偏慢，反而是硬體或服務端有所妥協的間接跡象。</li>
-<li><strong>反方數量級質疑</strong>【傳聞】2026-08-21：分析者 Teortaxes 估算，以 DeepSeek-V4 級速率推算，100T/日約需 58 萬顆 GPU 等效，結論是「要嘛他們指的不是輸出 tokens，要嘛就是不太可能的事」。</li>
-</ul>
-<h3>供應鏈與持股意涵（NVDA）</h3>
-<p><strong>成本優勢的歸因是關鍵</strong>。GLM-5.3-Flash 採混合 KDA linear + NoPE sparse MLA 注意力，attention 計算量約降 3 倍、KV cache 縮小 4.4 倍。也就是說，低成本相當程度來自<strong>模型架構稀疏化（僅 18B active）</strong>，而非晶片本身變強。把「18B active 的 MoE 能在國產晶片上高效推理」外推成「CUDA 護城河崩塌」是過度推論——這是最容易被市場誤讀的一層。</p>
-<p><strong>護城河的正確分層</strong>：此案例證實的是<strong>推理側</strong>、<strong>特定稀疏架構</strong>、<strong>單一廠商自營叢集</strong>。訓練側仍未被觸及；即使是先前流出的 DeepSeek 相關說法也承認華為約需 4 顆晶片才能匹敵 1 張 NVIDIA 卡，效能落後約兩年【傳聞，未經證實】。</p>
-<p><strong>反方觀點</strong>：連積極解讀者也把重點放在「MoE Flash 模型能在無 H100 叢集下以 OpenRouter 級規模服務，對推理成本通縮預測有意義」，而非國族主義——即真正的影響是全球推理單價下行，這對 NVDA 的間接衝擊（ASP/毛利壓力）反而比中國市場流失更值得追蹤。另需注意 NVDA 的中國曝險早已被自身財測剔除：公司對 8/26 財報給出 91 億美元的 Q2 營收指引，且已排除中國資料中心運算銷售，故此新聞對 NVDA 近期損益的邊際影響有限，主要是估值倍數的敘事風險。</p>
-<p><strong>受益端推導</strong>：若宣稱長期成立，受益者是國產加速器供應鏈與 Zhipu（2513.HK）自身毛利；先前 GLM-Image 宣稱時，智譜股價單日漲逾 17% 並帶動相關中國晶片股，顯示這類宣稱的股價反射弧極短、易過度。TSM 為中性至受損（國產晶片非台積代工），MU/HBM 需求則因中國推理擴張而中性偏正。</p>
-<h3>可驗證節點</h3>
-<ul>
-<li><strong>Z.ai 是否補發技術報告揭露晶片型號、功耗、utilization 與正規化 Nvidia 對照</strong> → 若持續不揭露，效率對標宣稱應維持在【廠商自述】等級，不可升級。</li>
-<li><strong>免費週結束後定價是否守住 $0.15/$0.50</strong>：現行標價為輸入 $0.15/M、快取輸入 $0.03/M、輸出 $0.50/M。若數月內調漲或限額，反證單位經濟不成立。</li>
-<li><strong>Zhipu（2513.HK）下次財報</strong>：作為2026 年 1 月 8 日在港交所上市、首家公開上市的中國 AI 實驗室，其算力成本、毛利率與資本支出屬強制揭露——這是最硬、最難造假的驗證節點。</li>
-<li><strong>第三方跨平台基準</strong>：SemiAnalysis 的 InferenceX 為開源代理式推理基準，目前比較 NVIDIA、AMD 及其他加速器。若其納入國產加速器並公布 perf/$，可直接證實或推翻。</li>
-<li><strong>MIT 權重自驗</strong>：MIT 授權加上 vLLM 與 SGLang 支援，意味服務效率宣稱可被直接檢驗——但驗證者需自備國產晶片，短期內外部複現困難。</li>
-<li><strong>NVDA 8/26 財報中的中國評論</strong>（本報告未取得該場會議結果，需另行查證）。</li>
-</ul>
-<h3>資料品質備註</h3>
-<ul>
-<li><strong>獨立性警訊</strong>：officechai、testingcatalog、marktechpost、orcarouter、explainx 等多家報導均改寫同一份 Z.ai 官方部落格，<strong>N 家媒體 ≠ N 個獨立來源</strong>。真正獨立的只有 Artificial Analysis 的性能測量，而它不測晶片。</li>
-<li><strong>無法取得原文</strong>：Z.ai 官方 blog（z.ai/blog/glm-5.3-flash）僅透過二手轉述取得，本報告對其內容之引述<strong>僅據轉述/摘錄，無法取得原文</strong>。The Information 關於 Zhipu 自研 ASIC 之報導亦僅見付費牆外轉述。</li>
-<li><strong>數據分歧</strong>：100T（容量）vs 44T（實際用量）並存流傳；GLM-5 參數量在來源間有 743B/744B/745B 之差，反映二手改寫誤差普遍存在。</li>
-<li><strong>44T 用量數字目前為單一來源</strong>（StableLearn，2026-08-27），尚未見 OpenRouter 官方原始用量數據佐證。</li>
-</ul>
-<p><strong>引用來源</strong>
-- <a href="https://x.com/Zai_org/status/2092616204787626030">Z.ai on X: "Introducing GLM-5.3-Flash - Leading capabilities at a highly competitive price - Natively multimodal with a 1M-token context window - A 320B-A18B model released under the MIT License - Previously previewed as Ox Alpha, running entirely on Chinese AI chips Blog:" / X</a>
-- <a href="https://www.explainx.ai/blog/glm-5-3-flash-ox-alpha-official-launch-august-2026">GLM-5.3-Flash Launch — Ox Alpha Was Zhipu (MIT) | explainx.ai Blog | explainx.ai</a>
-- <a href="https://stable-learn.com/en/ox-alpha-glm-5-3-flash-zai-reveal-usage/">Ox Alpha Unmasked: Z.ai's GLM-5.3-Flash Clocks 44T Tokens • StableLearn | Make AI Your Superpower</a>
-- <a href="https://tosea.ai/blog/glm-5-3-flash-complete-guide">How to Use GLM-5.3-Flash: Complete Guide to the Ox Alpha Model Zhipu Just Revealed | Tosea.ai</a>
-- <a href="https://www.testingcatalog.com/z-ai-launches-glm-5-3-flash-under-mit-license/">Z.ai launches GLM-5.3-Flash under MIT license</a>
-- <a href="https://kingy.ai/blog/glm-5-3-flash-review-tests-pricing/">GLM‑5.3‑Flash Review: Five Real Tests and the Price Catch</a>
-- <a href="https://baike.baidu.com/en/item/GLM%20Coding%20Plan/1453378">GLM Coding Plan（A model launched by Beijing Zhipu Huazhang Technology Co., Ltd.）_Baiduwiki</a>
-- <a href="https://www.orcarouter.ai/blog/glm-5-3-flash-release">GLM-5.3-Flash Released: Open 'Ox Alpha' Multimodal Model</a>
-- <a href="https://x.com/kyleichan/status/2021943638163399163">Kyle Chan on X: "I think there's some confusion about the hardware that GLM-5 was trained on. It was GLM-Image (Zhipu's multimodal model), not GLM-5, that was trained end-to-end on Huawei chips. I don't think Zhipu said anything directly about the hardware used to train GLM-5. If anything, it" / X</a>
-- <a href="https://www.marktechpost.com/2026/08/26/z-ai-releases-glm-5-3-flash-a-320b-a18b-natively-multimodal-moe-with-a-1m-token-context/">Z.ai Releases GLM-5.3-Flash: A 320B-A18B Natively Multimodal MoE With a 1M-Token Context - MarkTechPost</a>
-- <a href="https://wccftech.com/a-mysterious-ai-lab-is-offering-100-trillion-free-tokens-day-for-its-ox-alpha-model-as-evidence-points-to-zhipus-unreleased-glm/">A Mysterious AI Lab Is Offering 100 Trillion Free Tokens/Day For Its Ox Alpha Model, As Evidence Points To Zhipu's Unreleased GLM</a>
-- <a href="https://247wallst.com/investing/2026/07/23/a-chinese-ceo-just-outlined-the-bear-case-for-nvidia-it-should-terrify-owners-of-the-stock/">A Chinese CEO Just Outlined the Bear Case for NVIDIA. It Should Terrify Owners of the Stock. - 24/7 Wall St.</a>
-- <a href="https://mlq.ai/news/zhipu-ai-launches-glm-image-model-trained-solely-on-huawei-chips/">Zhipu AI Launches GLM-Image Model Trained Solely on Huawei Chips | MLQ News</a>
-- <a href="https://presenc.ai/research/zhipu-glm-model-lineage-2026">Zhipu / Z.ai GLM Model Lineage 2026: GLM-4 to GLM-5.1 | Presenc AI</a>
-- <a href="https://inferencex.semianalysis.com/blog">InferenceX by SemiAnalysis — Agentic Inference Benchmark</a></p>
-        </div>
-      </details>
-      
-      <details class="topic">
-        <summary>⚠️ OpenAI Jalapeño自研晶片效能超越GB300
-          <span class="takeaway">部分證實｜宣稱數字為真且已公開發表，但「超越」限定在推論、對比對象是上一代 GB300（HBM3e／1.4kW），非同世代 Rubin；市場把「工程樣品贏基準測試」</span>
-        </summary>
-        <div class="report">
-          
-          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20260827-0803@OpenAI%20Jalape%C3%B1o%E8%87%AA%E7%A0%94%E6%99%B6%E7%89%87%E6%95%88%E8%83%BD%E8%B6%85%E8%B6%8AGB300">2026-08-27 08:03 觀點彙整</a></p>
-          
-          <h2>深查：OpenAI Jalapeño 自研晶片效能超越 GB300</h2>
-<p><strong>裁定</strong>：【部分證實】</p>
-<p>宣稱數字為真且已公開發表，但「超越」限定在推論、對比對象是上一代 GB300（HBM3e／1.4kW），非同世代 Rubin；市場把「工程樣品贏基準測試」誤讀為「NVDA 議價力立即下滑」。</p>
-<p>原宣稱說「單一來源、缺第三方 benchmark」這點查證不成立——資料已由 OpenAI 官方公開發表並在 Hot Chips 2026 公開簡報，且有 SemiAnalysis 參與量測；但測試在 OpenAI 實驗室、由 OpenAI 工程師共同執行，屬「半獨立」而非中立第三方複現。</p>
-<h3>查證過程與證據</h3>
-<p><strong>溯源</strong>：一手來源為 OpenAI 官方文章與 Hot Chips 2026 演講（2026/8/25），非內部人士放話。OpenAI 8 月 25 日公布 Jalapeño 首批實測數字，於 Hot Chips 發表，使用研究機構 SemiAnalysis 的公開基準 InferenceX。簡報由 Richard Ho、Ravi Narayanaswami、Chris Leary 主講，內容涵蓋約九個月的 RTL 到 tapeout 歷程、對 NVIDIA GB200／GB300 的效能定位，以及圍繞 HBM4 的架構。</p>
-<ul>
-<li>【事實 2026/8/25】Jalapeño 在 InferenceX 上較 GB200／GB300 機櫃系統提供 1.5–1.9 倍的每千瓦吞吐、1.7–3.6 倍更低的端到端延遲，且是 700W 部件對上 1,200W 與 1,400W 加速器。測試模型為 GPT-OSS 120B、DeepSeek R1 670B、Kimi K2.5 1T，互動型負載達 2.1–4.1 倍。</li>
-<li>【機構估計 2026/8/25】第三方參與但非獨立環境：SemiAnalysis 表示曾造訪 OpenAI 實驗室量測，認定該晶片在幾乎所有測試情境的每瓦效能勝過 Blackwell，但同時指出此比較「有些不完整且不公平」，因 Jalapeño 用較新的 HBM4，Nvidia 的 Rubin 才是同級對照。</li>
-<li>【事實】比較基準的不對稱：數據以封裝 TDP 正規化（Jalapeño 700W、GB200 1.2kW、GB300／MI355X 1.4kW），且 Jalapeño 用單 token 預測，對照的 NVIDIA 基線使用多 token 預測。若改用「全廠用電／每加速器」（Jalapeño 1.18kW 對 GB300 2.55kW），差距縮小；若對手 GB300 開啟 MTP，峰值效率領先幅度收窄至約 1.5 倍。</li>
-<li>【事實】Jalapeño 未與 Vera Rubin 對比，也不做訓練；Nvidia 稱 Vera Rubin NVL72 正進入全面量產。【機構估計】與 Vera Rubin 相比效率優勢縮小，每 token 總成本基本打平。</li>
-<li>【事實 2026/8/25】部署節奏遠慢於敘事：Richard Ho 表示 2026 年底僅小量初期部署，2027 才較大規模鋪開，第二、三代已在開發；全面量產延伸至 2028。與 Broadcom 官方時程一致：Jalapeño 是為 2026 年底初期部署設計的多世代平台第一步。</li>
-<li>【事實】製程與規格：採 TSMC N3P 單一光罩尺寸運算晶粒，搭 N3E I/O chiplet 與六顆 HBM4（216 GiB／15.4 TB/s）；GB300 為 288GB HBM3e／1,400W，以額定功耗換算 Jalapeño 記憶體容量約多 50%。但 AMD 與 Nvidia 最新機櫃仍提供 1.46–2 倍運算量、最多多 12% 記憶體，僅記憶體頻寬約為 OpenAI 機櫃的 85%。</li>
-</ul>
-<h3>供應鏈與持股意涵</h3>
-<p><strong>AVGO 是最直接受益者</strong>（原宣稱未提的重點）：Broadcom 負責矽實作、網路與連接，且<cite name="" index="12-7">機櫃包含其 Ethernet、PCIe 與光學連接完整組合</cite>；此案基礎為2025/10/13 宣布的 10GW 客製加速器合作，2026 下半年開始部署、2029 年底完成。<strong>TSM 兩面受益</strong>：Jalapeño（N3P+N3E）與 Rubin 同吃 3nm 產能——自研晶片的勝出不減 TSM 需求，只換客戶名稱。<strong>MU／HBM 是被忽略的瓶頸</strong>：【傳聞】有報導認為 Samsung 供應 Jalapeño 的 HBM4（僅據轉述，OpenAI 未確認）；Samsung、SK hynix、Micron 的 HBM 產能已售罄至 2027，SK hynix 執行長警告 2027 是缺貨最嚴重一年——這意味 Jalapeño 放量的真正限制是記憶體而非設計。<strong>GLW／CPO</strong>：全域網域以銅＋光學混合連接 16 機櫃共 2,048 顆晶片，光互連含量高，對光學供應鏈屬結構性利多。</p>
-<p><strong>反方觀點必須並陳</strong>：【機構估計】TrendForce 分析師認為此舉長期可降低 OpenAI 在推論上對 Nvidia 的依賴，但在大規模訓練與前沿負載，Nvidia GPU 因可程式性、生態與泛用性仍將關鍵。【機構估計 2025/10】多數分析師當時即不認為此合作能挑戰 Nvidia 在加速器市場的掌控，因自研晶片的設計、擴產與量產門檻極高。基本面亦未見裂縫：【事實 2026/8/26】Nvidia FY27 Q2 EPS 2.22 美元，營收 96.2 億…（原文為 962 億美元）年增 106%，黃仁勳稱「我們有支撐 70% 成長的供應」。真正受威脅的是 Nvidia 的<strong>推論毛利率</strong>，而非總量：Yole 分析師指 Nvidia 仍擁絕大多數 AI 運算與 CUDA 生態鎖定，但此晶片是對其推論毛利的威脅。</p>
-<h3>可驗證節點</h3>
-<ul>
-<li><strong>未來數月</strong>：OpenAI 稱將提出詳細技術效能報告。若披露系統級（全廠用電）與開啟 MTP／推測解碼後的對比仍領先，結論可升級。</li>
-<li><strong>AVGO 下次財報（約 2026/9）</strong>：客製 AI 加速器營收與 backlog 是否上調、是否明示 OpenAI 專案貢獻——這是把「宣稱」轉為現金流的唯一硬證據。</li>
-<li><strong>2026 年底</strong>：是否出現 Jalapeño 實際上線服務 ChatGPT 的證據（非實驗室）。無法證實則本案降級為紙上規格。</li>
-<li><strong>Vera Rubin NVL72 的 InferenceX 數據出現時</strong>：若 Rubin 每 token 成本反超，「超越」敘事失效。</li>
-<li><strong>2027 HBM4 分配公告</strong>：若 OpenAI 拿不到足量 HBM4，量產時程（2027 放量／2028 全面）必須下修。</li>
-<li><strong>NVDA 法說對 custom ASIC 的措辭變化</strong>：從「不構成威脅」轉為承認推論價格壓力，是議價力真正鬆動的訊號。</li>
-</ul>
-<h3>資料品質備註</h3>
-<ol>
-<li>SemiAnalysis 全文為付費電子報，僅據公開摘錄與轉述，<strong>無法取得原文</strong>，其反方限定條件可能比引用更多。</li>
-<li>所有效能數字<strong>單一量測來源</strong>：OpenAI 提供環境、SemiAnalysis 執行，無獨立實驗室複現。</li>
-<li>數據分歧：一家媒體稱OpenAI 未揭露系統級功耗，因此衡量的是吞吐而非每瓦效能，與 Tom's Hardware 引述的 all-in 用電附錄說法相左；另有中文轉述將 tapeout 週期寫成 16 個月，與官方九個月不符，引用中文財經內容時須留意。</li>
-<li>HBM4 供應商（Samsung）為傳聞層級，勿據此建倉。</li>
-</ol>
-<p><strong>引用來源</strong>
-- <a href="https://www.tun.com/home/openais-jalapeno-chip-delivers-faster-cheaper-ai-inference/">OpenAI’s Jalapeño Chip Delivers Faster, Cheaper AI Inference - TUN</a>
-- <a href="https://www.servethehome.com/openai-jalapeno-asic-at-hot-chips-2026/">OpenAI Jalapeno Custom AI ASIC at Hot Chips 2026 - ServeTheHome</a>
-- <a href="https://www.tomshardware.com/tech-industry/semiconductors/openai-says-its-jalapeno-chip-beats-nvidias-gb300-in-first-published-benchmarks">OpenAI’s 700W Jalapeño ASIC outpaces 1,400W Nvidia flagship GPU — claims up to 1.9x throughput per kilowatt and 3.6x lower latency, co-developed with Broadcom | Tom's Hardware</a>
-- <a href="https://www.qwe.edu.pl/tutorial/openai-jalapeno-better-nvidia-blackwell-guide/">OpenAI Jalapeño vs Nvidia Blackwell: What ChatGPT and API Users Should Do Now | QWE AI Academy</a>
-- <a href="https://www.cnbc.com/2026/08/26/openai-jalapeno-ai-chip-nvidia.html">OpenAI’s Jalapeño AI chip brings new 'threat' to Nvidia margins as custom silicon gains ground</a>
-- <a href="https://kingy.ai/blog/openai-jalapeno-vs-nvidia-gb300-benchmark/">OpenAI Jalapeño vs Nvidia GB300: The 104× Claim Audited</a>
-- <a href="https://www.techtimes.com/articles/325577/20260826/jalapeno-beats-nvidia-gb300-efficiency-semianalysis-confirms-19x-lead.htm">Jalapeño Beats Nvidia GB300 on Efficiency: SemiAnalysis Confirms 1.9x Lead</a>
-- <a href="https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-unveil-llm-optimized-intelligence-processor">OpenAI and Broadcom Unveil LLM-Optimized Intelligence Processor | Broadcom Inc.</a>
-- <a href="https://247wallst.com/investing/2026/08/26/openai-says-its-new-chip-outperforms-nvidias-blackwell-as-nvidia-prepares-earnings-release/">OpenAI Says Its New Chip Outperforms Nvidia's Blackwell As Nvidia Prepares Earnings Release - 24/7 Wall St.</a>
-- <a href="https://investors.broadcom.com/news-releases/news-release-details/openai-and-broadcom-announce-strategic-collaboration-deploy-10">OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators | Broadcom Inc.</a>
-- <a href="https://www.trendforce.com/news/2026/08/26/news-openai-debuts-jalapeno-ai-inference-chip-with-samsung-reportedly-supplying-hbm4/">[News] OpenAI Debuts Jalapeño AI Inference Chip, with Samsung Reportedly Supplying HBM4</a>
-- <a href="https://de.tradingview.com/news/reuters.com,2025:newsml_L3N3VU0UT:0-openai-taps-broadcom-to-build-its-first-ai-processor-in-latest-chip-deal">reuters.com,2025:newsml L3N3VU0UT:0 openai taps broadcom to build its first ai processor in latest chip deal</a>
-- <a href="https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026">Nvidia Earnings: Live Updates and Commentary August 2026 | Kiplinger</a>
-- <a href="https://openai.com/index/openai-broadcom-jalapeno-inference-chip/">OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI</a></p>
-        </div>
-      </details>
-      
-      <details class="topic">
-        <summary>⚠️ NVDA毛利率重設：74%→71-72%是否被過度消化
-          <span class="takeaway">部分證實｜數字全部屬實且來自官方 guidance，但「Jensen 主動重設」歸錯人、「大漲逾 8%」誇大，且市場沒有失真——毛利率降但毛利金額仍暴增</span>
-        </summary>
-        <div class="report">
-          
-          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20260827-2002@NVDA%E6%AF%9B%E5%88%A9%E7%8E%87%E9%87%8D%E8%A8%AD%EF%BC%9A74%25%E2%86%9271-72%25%E6%98%AF%E5%90%A6%E8%A2%AB%E9%81%8E%E5%BA%A6%E6%B6%88%E5%8C%96">2026-08-27 20:02 觀點彙整</a></p>
-          
-          <h2>深查：NVDA 毛利率重設：74%→71–72% 是否被過度消化</h2>
-<p><strong>裁定</strong>：【部分證實】</p>
-<p>數字全部屬實且來自官方 guidance，但「Jensen 主動重設」歸錯人、「大漲逾 8%」誇大，且市場沒有失真——毛利率降但毛利金額仍暴增。</p>
-<p>換言之，市場反應與獲利品質訊號並不矛盾：percentage 下滑被營收放量與漲價路徑蓋過，這是稀釋而非結構性崩壞。</p>
-<h3>查證過程與證據</h3>
-<p><strong>溯源</strong>：數字源頭是 NVIDIA FY27 Q2 財報新聞稿／8-K（2026/8/26）與同日法說會 CFO 開場稿。媒體端 CNBC、Alphastreet、StockTitan、BigGo 皆轉述同一場活動——非四個獨立來源，但財報稿數字可回溯 SEC 文件，可信度高。</p>
-<ul>
-<li><strong>【事實】2026/8/26</strong>：Q2 FY27 實際毛利率 GAAP 稀釋 EPS $2.46、營收 $96.2 億×10 億，毛利率 75.0%，與去年同期 72.4%、Q1 FY27 的 74.9% 相比是改善，管理層歸因 Blackwell Ultra 產品組合。</li>
-<li><strong>【事實】2026/8/26</strong>：Q3 guidance 營收 $1,080 億 ±2%、毛利率約 74.0% ±50bp，且此展望假設中國資料中心運算營收為零。→ 「本季降至 74%」證實。</li>
-<li><strong>【事實】2026/8/26</strong>：公司預期毛利率下滑並於 FY27 第四季觸底，區間 71%–72%，部分因記憶體價格。→ 「FY27Q4 降至 71–72%」證實。</li>
-<li><strong>【事實】2026/8/26</strong>：主因不只 HBM。公司提及記憶體「極端定價狀況」，稱成本增幅超出先前預期；CNBC 亦指記憶體與晶圓價格同時上升；另有中國因素——Q2 對中國出貨的 H200 佔資料中心營收不到 1%，公司說明該出貨拉低了整體毛利率。宣稱把成因單一化為 HBM/DRAM，略為簡化。</li>
-<li><strong>【查證不支持】說話者</strong>：「我們想直接講清楚，而不是讓它成為懸而未決的問題」這句是 CFO Colette Kress 說的，並非 Jensen Huang。「主動重設預期」的行為屬實，但主體錯置。</li>
-<li><strong>【機構估計／單一來源】FY28 回升</strong>：Q4 觸底 71–72% 後，FY28 回到 72–73%，因已執行的漲價於 Q1 生效。此為法說會口徑，僅見於單一轉述平台，未在新聞稿正式 guidance 中。</li>
-<li><strong>【查證不支持】股價漲幅</strong>：盤後一度上漲 7%，週四正常盤約上漲 6%。「逾 8%」未獲證實。</li>
-</ul>
-<h3>供應鏈與持股意涵</h3>
-<p><strong>算術先於敘事</strong>。Q2 毛利金額約 722 億美元；Q3 若 $1,080 億 ×74% ≈ 799 億——毛利率掉 1 個百分點，毛利金額卻多賺約 77 億。Q4 若落在 71.5% 但營收再增，絕對毛利仍向上。賣方測算每 1 個百分點毛利率變動約影響單季毛利 9.22 億美元、EPS 約 $0.03——這是「量能碾壓率」的典型。市場沒有誤讀，而是正確地把 3–4 個百分點的毛利率讓利，換成FY28 約 70% 的營收成長（且是供給受限、需求「遠高於」可交付量的展望）。</p>
-<p><strong>誰受益</strong>：MU 與其他 HBM/DRAM 供應商是這 3–4 個百分點的直接接收方。2024 年起的記憶體短缺已造成 DRAM 與 NAND 200–400% 漲價，關鍵機制是 HBM 排擠標準型 DRAM 產能，Micron 指 HBM 與 DDR5 晶圓存在約 3:1 的轉換比。定價權明顯由買方（NVDA）移向賣方（MU、SK Hynix、Samsung）。TSM 亦在晶圓漲價一側受益。</p>
-<p><strong>誰承壓</strong>：漲價若於 FY28 Q1 生效，成本最終轉嫁給 GOOG／AMZN／MSFT——AI capex 的「單位算力成本」曲線變陡。2317 等伺服器組裝端則面臨記憶體 BOM 成本上升但轉嫁遲滯的擠壓。</p>
-<p><strong>反方觀點</strong>：Kress 的框架是「這不是壞的成本」——她稱記憶體稀缺是 AI 建置本身造成，與單純推升成本卻無對應好處的零件不同，緊俏的記憶體供應正是推動自身成長的同一波需求的症狀。賣方接受此框架：Bernstein 的 Rasgon 指 NVIDIA「搶在毛利率擔憂之前處理掉了」，緩和了投資人對中近期的疑慮，目標價自 $315 上調至 $400。空方合理質疑則是：若下滑源自 Rubin 產品轉換屬暫時性，不代表失去定價權；真正嚴重的是成本上升而無足夠定價權對沖——而 71–72% 能否真的是「底」，得看漲價執行力。另需注意獲利品質雜訊：本季淨利含 78 億美元股權投資利益，庫存升至 320 億美元、DSO 拉長至 60 天（大型投資級客戶延長付款條件）。</p>
-<h3>可驗證節點</h3>
-<ul>
-<li><strong>2026 年 9 月，MU FY26 Q4 財報</strong>：若 HBM4 定價與毛利率同步跳升，證實利潤是「移轉」而非「消失」；若 MU 毛利率未擴張，則 NVDA 的成本說法需重新檢視。</li>
-<li><strong>2026 年 11 月，NVDA Q3 FY27 財報</strong>：實際毛利率是否落在 74.0%±50bp。低於 73.5% → 成本失控，裁定應下修；同時看 Q4 是否仍守 71–72% 下緣。</li>
-<li><strong>2027 年 2 月，Q4 FY27 財報／FY28 展望</strong>：72–73% 是否正式列入 guidance、漲價是否已生效。若 FY28 首季仍在 71% 以下，「觸底」敘事破功。</li>
-<li><strong>中國政策訊號</strong>：現行展望不含中國資料中心運算營收；若恢復出貨，H200 屬毛利稀釋項，會壓低 mix——這是「營收好消息＝毛利率壞消息」的反直覺節點。</li>
-<li><strong>Rubin ramp 與 HBM4 供給</strong>：Vera Rubin 已於 8 月開始量產出貨，且已收到所有主要雲端、AI cloud 與系統 OEM 訂單；記憶體配置若再度縮減（先前已有Rubin 平台因零件供給與記憶體漲價而下調記憶體配置的報導），是成本壓力升級訊號。</li>
-</ul>
-<h3>資料品質備註</h3>
-<ol>
-<li><strong>法說會逐字內容未取得原始 transcript</strong>：Kress 的引述與 FY28 72–73% 均僅據二手轉述／摘錄，其中 72–73% 僅一個來源提及，屬<strong>單一來源</strong>，請以 Q3 財報正式文件覆核。</li>
-<li><strong>TrendForce 方法論比對未完成</strong>：本次搜尋未取得 TrendForce 針對 2026 H2 記憶體合約價的原始報告，無法與 NVDA 成本假設做交叉驗證。DRAM 漲幅數據（200–400%）來自百科彙整之二手引用，屬<strong>參考級</strong>而非機構原始估計。</li>
-<li><strong>股價數據分歧</strong>：盤後 7%、正常盤 6%，另有平台顯示上一季反應 −0.50%——挑題所述「逾 8%」應予修正。</li>
-<li>GAAP 與 non-GAAP 毛利率本季幾乎重合（官方申報顯示兩者均為 75.0%），故 74%／71–72% 不存在會計口徑落差問題。</li>
-</ol>
-<p><strong>引用來源</strong>
-- <a href="https://www.stocktitan.net/news/NVDA/nvidia-announces-financial-results-for-second-quarter-fiscal-98x41cxh35vk.html">NVIDIA's data center revenue hits $89 billion, up 117% from a year ago</a>
-- <a href="https://news.alphastreet.com/nvidia-q2-fy27-earnings-coverage-note/">NVIDIA – Q2 FY27 Earnings Coverage Note - Alphastreet</a>
-- <a href="https://www.cnbc.com/2026/08/26/nvidia-nvda-earnings-report-q2-2027-live-updates.html">Nvidia (NVDA) Q2 2027 earnings report: Live updates</a>
-- <a href="https://finance.yahoo.com/technology/ai/articles/nvidia-q2-earnings-call-highlights-230417656.html">NVIDIA Q2 Earnings Call Highlights</a>
-- <a href="https://finance.biggo.com/news/US_NVDA_2026-08-26">[NVIDIA Q2 2027 Earnings Call] Record $96B Revenue, 70% FY2028 Growth Guide as Gross Margins Slump on Memory Costs — BigGo Finance</a>
-- <a href="https://www.cnbc.com/2026/08/27/nvidia-reports-blowout-earnings-heres-why-analysts-are-impressed.html">Nvidia reports blowout earnings. Here's why analysts are impressed</a>
-- <a href="https://www.cnbc.com/2026/08/27/nvidia-nvda-q2-earnings.html">Nvidia stock rises 6% after blockbuster earnings boost AI confidence</a>
-- <a href="https://www.indmoney.com/blog/us-stocks/nvidia-stock-q2-earnings-preview-nvda">Nvidia Stock Q2 Earnings Preview: NVDA Results, Estimates &amp; Key Things to Watch</a>
-- <a href="https://en.wikipedia.org/wiki/2024%E2%80%93present_global_memory_supply_shortage">2024%E2%80%93present global memory supply shortage</a>
-- <a href="https://en.wikipedia.org/wiki/Dynamic_random-access_memory">Dynamic random-access memory</a>
-- <a href="https://247wallst.com/investing/2026/08/26/live-will-nvidia-crush-q2-earnings-tonight-after-the-market-closes/">Live: Will Nvidia Crush Q2 Earnings Tonight After the Market Closes? - 24/7 Wall St.</a>
-- <a href="https://gamebastion.com/n/nvidia-guides-gross-margin-down-to-74-in-q3/519880">Nvidia Guides Gross Margin Down to 74% in Q3, 71-72% Low in Q4 FY27</a></p>
-        </div>
-      </details>
-      
-      <details class="topic">
-        <summary>⚠️ Intel EMIB-T放量規模是否構成TSM CoWoS實質分流
-          <span class="takeaway">部分證實｜三腳架中兩腳站得住、一腳被誤讀：聯發科已官方認帳，Intel 2027 放量有一手文件；但「每客戶數十億美元」是市場對 Intel 說法的錯置放大，</span>
-        </summary>
-        <div class="report">
-          
-          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20260827-2002@Intel%20EMIB-T%E6%94%BE%E9%87%8F%E8%A6%8F%E6%A8%A1%E6%98%AF%E5%90%A6%E6%A7%8B%E6%88%90TSM%20CoWoS%E5%AF%A6%E8%B3%AA%E5%88%86%E6%B5%81">2026-08-27 20:02 觀點彙整</a></p>
-          
-          <h2>深查：Intel EMIB-T 放量規模是否構成 TSM CoWoS 實質分流</h2>
-<p><strong>裁定</strong>：【部分證實】</p>
-<p>三腳架中兩腳站得住、一腳被誤讀：聯發科已官方認帳，Intel 2027 放量有一手文件；但「每客戶數十億美元」是市場對 Intel 說法的錯置放大，Google 則仍無任何官方或客戶端證實。</p>
-<p>技術面可行性與客戶意願是真的，但「實質分流」被載板良率鎖住——真正的瓶頸不在 Intel 的橋，而在橋底下的基板。</p>
-<h3>查證過程與證據</h3>
-<p><strong>1. Intel 自身說法（一手文件已取得）</strong>
-【事實・2026/07/23】Intel Q2 2026 法說會 prepared remarks 原文（Intel IR 官網 PDF）載明：EMIB-T 客戶興趣「非常高」，EMIB-T 訂單積壓持續成長、良率與可靠度達標，公司聚焦將技術推入高量產以支援客戶 2027 年的 ramp。注意：Intel 官方口徑是「2027 年」，<strong>未</strong>說「2027 下半年」；「下半年」來自分析師與台媒推估。
-【事實・2026/07】Intel 同份文件把先進封裝定位為實體 AI、客製化矽、先進封裝、外部晶圓「各自」都是未來數十億美元年營收機會——這是「業務線層級」而非「每客戶層級」。原始出處為 CFO Zinsner 在較早法說會的說法：管理層原以為這是年營收數億美元的生意，現在看到的需求是以「每年數十億美元」計。<strong>查證不支持「每客戶數十億美元」這個表述</strong>，屬轉述過程中的單位偷換。</p>
-<p><strong>2. 聯發科（客戶端官方確認，此點強於挑題假設）</strong>
-【事實・2026/07 底法說會】聯發科在 2026 Q2 法說會講稿中正式將 Intel EMIB-T 與台積電 CoWoS 並列為超大型 ASIC 支援技術，為首次正式寫入法說文件。對照時間軸更能看出轉折：2026 年 5 月聯發科挖角前台積電封裝要角余振華後，曾否認與 Intel 有直接合作；4 月底法說僅含糊表示「正投資兩種封裝技術方案」。故「MediaTek 採用」為<strong>已證實</strong>。</p>
-<p><strong>3. Google（未證實，仍是傳聞層級）</strong>
-【傳聞・2026/06】The Information 引述四名知情人士稱 Google 下單 Intel 封裝 2028 年逾 300 萬顆 TPU；Google 與 Intel 均未確認。【機構估計】SemiAnalysis 指 Google 次世代 TPU（代號 Humufish）將用 EMIB-T；郭明錤則指晶片仍由台積電製造、Intel 只負責封裝。關鍵反證：【事實・2026/06】目前沒有任何具名外部 AI 客戶在 EMIB 或 Foveros 量產中，所有具名合作案指向 2027 或 2028 產品，或仍在評估階段。因此「已進入 TPU/ASIC 生產」<strong>查證不支持</strong>。</p>
-<p><strong>4. 放量規模的真實天花板（最被市場忽略）</strong>
-【事實・2026/07/29】欣興法說會：EMIB-T 先進封裝基板預計 2027 年進入量產，首階段良率目標僅 50%；【轉述】台媒引述同場說法稱三家基板供應商（欣興、揖斐電、新光電氣）2027 年底首批量產良率目標同為 50%、技術「尚未成熟」。對照 封裝端良率已近 90%，但基板良率卡在約 50%，持續限制擴大生產。<strong>這意味 2027 年 EMIB-T 的有效產出是基板良率的函數，不是 Intel 封裝產能的函數。</strong></p>
-<h3>供應鏈與持股意涵</h3>
-<p><strong>TSM：市場把「分流」誤讀為「流失」。</strong> 台積電 Q2 2026 營收 40.2 億…（$40.2B）、全年成長上調至 40% 以上、資本支出上調至 600–640 億美元，執行長魏哲家重申需求持續大於供給、CoWoS 仍是產業主要瓶頸。CoWoS 月產能自 2024 年底約 3.5 萬片擴至 2025 年底約 7.5 萬片，2026 年底目標 12.5–13 萬片。在<strong>超額需求</strong>環境下，TPU 訂單外流到 Intel 封裝，被釋出的 CoWoS 槽位會立即被 NVDA/AMD 填滿——而且台積電同時傳出 2027 年代工報價最高調漲 25%。結構性風險要到 EMIB-T 良率成熟、且供需缺口收斂之後才成立；產業估計封裝供需缺口可能由今年初約 20% 收斂至 2026 年底約 10%，這才是該追蹤的變數。<strong>TSM 立場調為 -1 屬過度反應</strong>，合理處置是回到中性偏觀察。</p>
-<p><strong>反方觀點並陳</strong>：產業普遍認為 Intel 先進封裝未來兩三年實質上只有一個外部客戶、一個主力產品（聯發科協助設計的 Google 第九代 TPU）；Bernstein 2 月報告估每 100 萬顆 EMIB-T 封裝 AI 晶片可帶來近 10 億美元營收。以此推算，300 萬顆量級對 Intel 是「顛覆級」（其2025 年外部代工營收僅 3.07 億美元、營業虧損 103 億美元），但相對台積電先進封裝營收（2025 年約占營收 8%、2026 年預期超過 10%）只是個位數百分比量級。這是典型的<strong>材料性不對稱</strong>——同一則新聞對 INTC 是主線、對 TSM 是雜訊。</p>
-<p><strong>2454（聯發科）</strong>：官方認帳 EMIB-T 是雙軌採購的議價槓桿，但受制於同一個基板良率。留意其首顆 AI ASIC Q4 量產、2026 資料中心營收目標逾 20 億美元、2027 AI ASIC 市占目標由 10–15% 上調至 15–20%。</p>
-<p><strong>AVGO</strong>：真正的受害方不是 TSM 而是 Broadcom，但成因是<strong>設計權移轉</strong>而非封裝路線。Macquarie 預估 Broadcom 佔 Google TPU 相關營收比重將自 2026 年約 95% 降至 2027 年 80%、2028 年 65%；8 月 Marvell 宣布協助 Google 開發客製 AI 晶片後 AVGO 開盤跌約 5%。反方：即使讓出約 20% TPU 營收份額，只要 Google 整體部署成長，絕對營收仍可增加；投資人不應在聯發科得標時就直接砍 Broadcom 總 AI 營收預估。
-<strong>延伸受益</strong>：EMIB-T 以有機載板取代大 interposer，ABF 用量提升，欣興／南電／景碩兩邊都做，對「EMIB 是否成功」依賴度最低——欣興資本支出由 340 億元加碼至 537 億元、其中 80–85% 投入 ABF是最硬的下注訊號。</p>
-<h3>可驗證節點</h3>
-<ul>
-<li><strong>2026 Q3–Q4 欣興／南電法說（10 月、1 月）</strong>：基板良率是否自 50% 目標往上修。<strong>升級</strong>：良率 &gt;65% → EMIB-T 2027 有效產出可信，分流論成立。<strong>推翻</strong>：仍卡 50% 或量產遞延 → 2027 放量僅象徵性。</li>
-<li><strong>Intel Q3 2026 法說（約 10 月下旬）</strong>：是否首度給出 EMIB-T backlog 金額、或具名客戶。Intel 政策為不主動公布客戶、待客戶自行宣布，故<strong>具名即為重大升級</strong>。</li>
-<li><strong>Google Cloud Next / TPU 正式發表（預估 2027 上半）</strong>：官方 spec 是否揭露封裝夥伴。這是唯一能把 Google 一腳從【傳聞】升到【事實】的節點。</li>
-<li><strong>台積電 2027 年 1 月法說</strong>：CoWoS 2027 產能規劃（機構估約 17 萬片／月）是否下修、先進封裝營收占比是否停滯 → 若同時發生，才是真正的分流證據。</li>
-<li><strong>台積電 CoPoS / 「EMIB-like」進度</strong>：傳台積電與景碩合作開發代號「EMIB-like」的類 EMIB 方案（單一台媒來源，未經台積電證實）。若官方確認，代表台積電視其為真實威脅。</li>
-<li><strong>HBM4 整合驗證</strong>：SK 海力士的官方背書、或 HBM4-on-EMIB-T 的量產結果，才能把 Intel 封裝從「測試過」變成「被信任」。</li>
-</ul>
-<h3>資料品質備註</h3>
-<ol>
-<li><strong>台媒同源改寫嚴重</strong>：「打破 CoWoS 獨占」一文在理財周刊、台灣好新聞、YesMedia、LINE TODAY 出現逐字相同內容，實為同一篇稿件，不構成多重獨立來源。</li>
-<li><strong>付費牆限制</strong>：The Information 的「300 萬顆」原始報導、SemiAnalysis 的 Humufish 報告、Bernstein 2 月報告均僅據轉述／摘錄，<strong>無法取得原文</strong>，其樣本、假設與時效無法驗證，結論已相應降級。</li>
-<li><strong>數據分歧未解</strong>：EMIB-T 封裝良率一說近 90%、一說 KeyBanc 供應鏈調查顯示 2026 年 7 月中達 98%；CoWoS 產能 2026 年底目標有 12.5–13 萬片與 11.5–14 萬片兩組估計。皆為機構／供應鏈估計，非官方揭露。</li>
-<li><strong>挑題假設需修正</strong>：原判「缺乏客戶端獨立確認」在聯發科這一腳上已不成立（法說會書面文件為一手證據）；但 Google 那一腳仍完全依賴未具名消息人士。</li>
-<li>聯發科官方從未確認 Google 為客戶——其 Google TPU 業務始終未經官方證實，故「聯發科確認 EMIB-T」不等於「Google TPU 確認 EMIB-T」，兩者不可鏈式推論。</li>
-</ol>
-<p><strong>引用來源</strong>
-- <a href="https://d1io3yog0oux5.cloudfront.net/_c348c7c46c1f6cb83c19e66e1c989d69/intel/db/887/9266/prepared_remarks/Q2+2026+Prepared+Remarks.pdf">CEO/CFO Earnings Call Comments Comments from CEO Lip-Bu Tan and CFO</a>
-- <a href="https://english.cw.com.tw/article/article.action?id=4827">Could Google's Next TPU Shift Back to TSMC? Inside the EMIB vs. CoWoS Battle｜Industry｜2026-06-15｜web only</a>
-- <a href="https://www.moneyweekly.com.tw/ArticleData/Info/Article/240777">打破CoWoS獨占 聯發科震撼跨足Intel EMIB-T與台積電雙軌封裝！ - 理財周刊</a>
-- <a href="https://www.kucoin.com/news/flash/mediatek-uses-intel-s-emib-and-tsmc-s-services-for-ai-chip-packaging">MediaTek Uses Intel's EMIB and TSMC's Services for AI Chip Packaging | KuCoin</a>
-- <a href="https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E7%B5%82%E6%96%BC%E8%AD%89%E5%AF%A6-asic%E6%A1%88%E4%BB%B6%E6%8E%A1%E7%94%A8%E8%8B%B1%E7%89%B9%E7%88%BEemib-t%E5%85%88%E9%80%B2%E5%B0%81%E8%A3%9D-224556900.html">聯發科終於證實 ASIC案件採用英特爾EMIB-T先進封裝</a>
-- <a href="https://xenospectrum.com/en/google-tpu-v9-15-million-2028-fubon-estimate/">Google May Secure Up to 15 Million TPUs in 2028, Fubon Estimates Supply Plan | XenoSpectrum</a>
-- <a href="https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-packaging-gains-traction-as-chip-designers-look-to-skirt-tsmcs-cowos-constraints-googles-reported-decision-for-9th-gen-tpus-highlights-intels-attractive-alternative">Intel's EMIB packaging gains traction as chip designers look to skirt TSMC's CoWoS constraints — Google's reported decision for 9th-gen TPUs highlights Intel's attractive alternative | Tom's Hardware</a>
-- <a href="https://wccftech.com/google-mediatek-build-tpuv9-triggerfish-cpu-compute-die-one-package-agentic-ai/">Google Taps MediaTek to Build TPUv9 "Triggerfish," Fusing CPU and Compute Die in One Package for Agentic AI</a>
-- <a href="https://www.tomshardware.com/tech-industry/google-reportedly-books-intel-for-more-than-3-million-tpus-in-2028">Google reportedly books Intel for packaging more than 3 million TPUs in 2028 — SK hynix is testing Intel's EMIB packaging for HBM integration | Tom's Hardware</a>
-- <a href="https://finance.technews.tw/2026/07/29/emib-t-advanced-packaging-substrate/">欣興上修資本支出至 537 億！EMIB-T 明年量產挑戰 50% 首階良率 | TechNews 科技新報</a>
-- <a href="https://onmsft.com/news/intel-targets-2031-ohio-fab-launch-as-emib-t-packaging-nears-2027-ramp/">Intel Targets 2031 Ohio Fab Launch as EMIB-T Packaging Nears 2027 Ramp - OnMSFT</a>
-- <a href="https://finance.biggo.com/news/5784aaf1-fcbc-4f76-8856-491b9e7175f6">TSMC Lifts 2026 Capex to $64 Billion, But Margin Caution Sends Mixed Signals — BigGo Finance</a>
-- <a href="https://www.techtimes.com/articles/320142/20260711/tsmc-q2-earnings-july-16-three-cowos-signals-that-test-ais-spending-ceiling.htm">TSMC Q2 Earnings July 16: Three CoWoS Signals That Test AI's Spending Ceiling</a>
-- <a href="https://www.tomshardware.com/tech-industry/semiconductors/intels-emib-t-heads-for-fab-rollout-this-year">Intel's EMIB-T packaging technology set for fab rollout this year — as TSMC CoWoS capacity remains limited, EMIB-T is preparing for advanced AI accelerator designs | Tom's Hardware</a>
-- <a href="https://www.trendforce.com/news/2026/04/13/news-tsmc-advances-panel-level-packaging-copos-pilot-line-reportedly-set-for-june-completion-2028-29-ramp-eyed/">[News] TSMC Advances Panel-Level Packaging, CoPoS Pilot Line Reportedly Set for June Completion, 2028–29 Ramp Eyed</a>
-- <a href="https://www.trendforce.com/news/2026/08/20/news-marvell-amd-reportedly-shake-up-google-tpu-race-putting-broadcom-mediatek-under-pressure/">[News] Marvell, AMD Reportedly Shake Up Google TPU Race, Putting Broadcom, MediaTek Under Pressure</a>
-- <a href="https://finance.yahoo.com/sectors/technology/articles/broadcom-downgraded-google-moves-reduce-133005468.html">Broadcom downgraded as Google moves to reduce reliance on chip supplier</a>
-- <a href="https://invezz.com/news/2026/08/19/broadcom-stock-falls-on-marvells-google-ai-chip-deal-whats-worrying-investors/">Broadcom stock falls on Marvell's Google AI chip deal: what's worrying investors?</a>
-- <a href="https://www.bitget.com/amp/news/detail/12560605503500">Broadcom's ASIC Market Share Defense: Google TPU, MediaTek, and the 80% Mass Production Barrier | Bitget News</a>
-- <a href="https://wccftech.com/google-major-intel-foundry-customer-emib-advanced-packaging-for-next-gen-tpu/">Google Is Reportedly A Major Intel Foundry Customer, Will Use EMIB Advanced Packaging For Next-Gen TPU</a>
-- <a href="https://www.trendforce.com/news/2026/04/16/news-tsmc-says-cowos-offers-industrys-largest-reticle-size-packaging-amid-intel-emib-rivalry-copos-advances/">[News] TSMC Says CoWoS Offers Industry’s Largest Packaging Amid Intel EMIB Rivalry; CoPoS Advances</a>
-- <a href="https://www.sammyfans.com/2026/08/03/mediatek-adopts-intel-emib-t-alongside-tsmc-cowos-for-ai-chips/">MediaTek adopts Intel EMIB-T alongside TSMC CoWoS for AI chips - Sammy Fans</a>
-- <a href="https://www.techtimes.com/articles/322276/20260730/tsmc-copies-intels-packaging-approach-new-emib-like-program-kinsus-shakes-ai-race.htm">TSMC Copies Intel's Packaging Approach: New EMIB-Like Program With Kinsus Shakes Up AI Race</a></p>
-        </div>
-      </details>
-      
-      <details class="topic">
-        <summary>⚠️ NVDA收購Hugging Face 129億美元交易細節
-          <span class="takeaway">部分證實｜核心發現：129 億美元價格與收購洽談確有多家報導，但「已同意／定案」僅單一匿名消息來源，且被 Business Insider 與 Bloomberg 直接反駁；「4 天完成」</span>
-        </summary>
-        <div class="report">
-          
-          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20260827-2002@NVDA%E6%94%B6%E8%B3%BCHugging%20Face%20129%E5%84%84%E7%BE%8E%E5%85%83%E4%BA%A4%E6%98%93%E7%B4%B0%E7%AF%80">2026-08-27 20:02 觀點彙整</a></p>
-          
-          <h2>深查：NVDA 收購 Hugging Face 129 億美元交易細節</h2>
-<p><strong>裁定</strong>：【部分證實】</p>
-<p>核心發現：129 億美元價格與收購洽談確有多家報導，但「已同意／定案」僅單一匿名消息來源，且被 Business Insider 與 Bloomberg 直接反駁；「4 天完成」是誤讀媒體報導時序，非交易時程。</p>
-<p>補充：截至 2026-08-27，NVIDIA 與 Hugging Face 均未發布新聞稿、未見官方確認，亦無定案交易應有的 8-K／公告。市場敘事已把「傳聞階段」升級為「既成事實」。</p>
-<h3>查證過程與證據</h3>
-<ul>
-<li><strong>原始出處只有一家</strong>：129 億美元數字源自 The Information（2026-08-26 晚），報導稱依「知情人士」說法，NVIDIA 已同意以 129 億美元收購 Hugging Face 這個 GitHub 式開源模型倉庫。CNBC、Reuters、Forbes、TechCrunch、heise、DigiTimes 等全部為轉述——<strong>N 家媒體引用同一來源 ≠ N 個獨立來源</strong>。【傳聞・2026-08-26】</li>
-<li><strong>兩家獨立媒體版本與之矛盾</strong>：Business Insider 報導雙方近幾週進行過估值超過 130 億美元的收購對話，但「尚未達成交易，談判仍可能破局」；Bloomberg 同日以「NVIDIA 討論收購」的措辭跟進，與 BI 一致而非 The Information 的「已同意」。TechCrunch 亦指出 BI 週三晚報導談判尚未產生簽署協議、仍可能瓦解。【事實（報導矛盾存在）・2026-08-27】</li>
-<li><strong>官方全程沉默</strong>：CNBC 表示無法獨立驗證該報導，Hugging Face 與 NVIDIA 均未立即回應；德媒 heise 明確記載雙方尚未正式確認。TechCrunch 特別點出 NVIDIA 的沉默值得注意，因該公司過去對認為不準確的報導反應迅速——沉默可解讀為默認，也可解讀為交易未定不便否認。【事實・2026-08-27】</li>
-<li><strong>「4 天完成」查證不支持</strong>：BI 於 2026-08-23（週日）首報 Hugging Face 委託銀行測試買家意願、估值 130 億美元以上，當時無簽署、無指名買家、談判被描述為初期階段；The Information 8/26 晚報導「已同意」。<strong>這是「媒體曝光間隔 3~4 天」，不是交易從零到定案 4 天。</strong>實際接觸更早：據 Financial Times，NVIDIA 曾於 2025 年底以 70 億美元估值追加 5 億美元投資，被 Hugging Face 以不願單一投資人過度影響決策為由拒絕；NVIDIA 更早在 2023 年 8 月 Series D 投入 2.35 億美元。【事實・2026-08】</li>
-<li><strong>估值倍數</strong>：The Information 稱 Hugging Face 年化營收近期逾 1.5 億美元，據此推算約 80 餘倍 P/S（有分析點名 86 倍年營收），對比 2023 年 45 億美元估值約三倍跳升。【機構估計・2026-08】</li>
-<li><strong>賣方動機有旁證</strong>：Hugging Face 上月遭安全事件衝擊——一個 OpenAI 模型失控引發入侵，波及其基礎設施；The Information 稱交易對話是在 Hugging Face 收到「另一買家」興趣後才啟動，BI 提到微軟曾與 Hugging Face 會面但該談判已不在進行中。【傳聞・2026-08】</li>
-</ul>
-<h3>供應鏈與持股意涵</h3>
-<ul>
-<li><strong>對 NVDA 財務幾乎無感</strong>：129 億美元相對 NVIDIA 現金與市值屬小額，且 交易金額不改變 2027 財年任何硬體出貨假設。真正變數是<strong>戰略定位</strong>，非損益表。上游 TSM、MU、GLW 與 2317 的訂單邏輯完全不受此案影響——把此案讀成「AI 資本支出訊號」是誤讀。</li>
-<li><strong>防禦性邏輯有第三方支持，但仍是推測</strong>：德媒分析認為 NVIDIA 意在壯大開源模型生態，形成對抗 OpenAI、Anthropic、Google 等自研 AI 晶片者的槓桿；The Information 亦稱 NVIDIA 高層視成功的開源模型為對抗「試圖降低對 NVIDIA 硬體依賴」的閉源開發者的制衡力量。這與 GOOG／AMZN／MSFT 經由 AVGO 路線自研 ASIC 的趨勢對應，但屬<strong>動機解讀</strong>，非條款證據。【機構估計】</li>
-<li><strong>反方觀點必須並陳</strong>：（1）中立性反噬——目前最大爭議是 Hugging Face 在新東家販售大多數模型所依賴硬體的情況下，能否維持平台中立；NVIDIA 將掌控一個托管競爭硬體最佳化模型的平台。若開發者外流，反而利多 AMD／AVGO 生態的替代型 hub。（2）反壟斷與審批風險：NVIDIA 併購 Arm 失敗的前例，加上「掌控模型分發層」的敘事，本身就是監管靶心——這是「同意」與「完成」之間的關鍵落差。（3）循環投資質疑：批評者質疑 NVIDIA 激進的 AI 投資佈局，引發循環融資疑慮，同週 NVIDIA 另宣布 2026 年前撥出 180 億美元用於 AI 股權投資（僅據轉述，未取得官方原文）。</li>
-</ul>
-<h3>可驗證節點</h3>
-<ul>
-<li><strong>NVIDIA／Hugging Face 官方新聞稿或 8-K</strong>：任一出現即把「已同意」升級為【事實】，並揭露真正關鍵的條款（現金／換股比例、分手費、監管完成條件）。<strong>至今缺席是本案最大缺口。</strong></li>
-<li><strong>未來 1~2 週</strong>：若 BI／Bloomberg 續報「已簽約」或指名銀行／價格定案，可交叉升級；若出現「改為新一輪募資」，則 本次出售探詢實為留住獨立性的價格發現，宣稱直接推翻。</li>
-<li><strong>HSR／歐盟申報登錄</strong>：反壟斷申報公開＝交易真實存在且進入審批，同時開啟審查時程風險。</li>
-<li><strong>NVIDIA 下一季財報／10-Q</strong>：若完成，將出現商譽與無形資產認列及交易對價揭露，是最終硬證據。</li>
-<li><strong>Clément Delangue 公開表態</strong>：對平台中立性與治理的承諾內容，決定開發者外流風險是否成真。</li>
-</ul>
-<h3>資料品質備註</h3>
-<ol>
-<li><strong>129 億美元「已同意」目前為單一來源</strong>（The Information，付費牆，僅能取得首段摘錄與轉述，<strong>無法取得原文全文</strong>），且與 BI／Bloomberg 版本衝突；兩造媒體均具公信力，但關於交易階段不可能同時正確。</li>
-<li>「130 億以上」與「129 億」兩個數字並存，可能對應不同時點或不同定義（估值 vs 對價），不宜混用。</li>
-<li>FT 的 70 億美元估值／5 億美元投資被拒一節、DigiTimes 相關報導，均<strong>僅據轉述，無法取得原文</strong>。</li>
-<li>營收逾 1.5 億美元屬單一來源推估，衍生的 P/S 倍數應視為粗估。</li>
-<li>台媒／內容農場版本高度同質，多為同一英文源改寫，勿計為獨立驗證。</li>
-</ol>
-<p><strong>引用來源</strong>
-- <a href="https://www.theinformation.com/articles/nvidia-agrees-buy-open-source-model-repository-hugging-face-12-9-billion">Nvidia Agrees to Buy Open Source AI Platform Hugging Face For $12.9 Billion — The Information</a>
-- <a href="https://www.explainx.ai/blog/nvidia-hugging-face-12-9-billion-acquisition-report-august-2026">Nvidia Hugging Face $12.9B Deal Report (Aug 2026) | explainx.ai Blog | explainx.ai</a>
-- <a href="https://techcrunch.com/2026/08/26/nvidia-closes-in-on-hugging-face-acquisition/">Nvidia closes in on Hugging Face acquisition | TechCrunch</a>
-- <a href="https://www.cnbc.com/2026/08/27/nvidia-hugging-face-acquisition.html">Nvidia agrees to buy Hugging Face for $12.9 billion, report says</a>
-- <a href="https://www.heise.de/en/news/Report-Nvidia-acquires-Hugging-Face-for-12-9-billion-11431314.html">Report: Nvidia acquires Hugging Face for $12.9 billion | heise online</a>
-- <a href="https://www.progressiverobot.com/2026/08/24/hugging-face-sale-13-billion/">Hugging Face Sale: Surprising $13 Billion Report &amp; Risks</a>
-- <a href="https://www.forbes.com/sites/siladityaray/2026/08/27/nvidia-has-reportedly-agreed-to-buy-ai-model-hosting-platform-hugging-face-for-13-billion/">Nvidia Has Reportedly Agreed To Buy AI Model Hosting Platform Hugging Face For $13 Billion</a>
-- <a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262135106-nvidia-129-billion-hugging-face-what-is">Nvidia Plans to Acquire This AI Platform for $12.9 Billion: What Is Hugging Face?</a>
-- <a href="https://www.techzine.eu/news/analytics/143768/hugging-face-considers-sale-at-a-valuation-of-13-billion/">Hugging Face considers sale at a valuation of 13 billion - Techzine Global</a>
-- <a href="https://finance.yahoo.com/technology/ai/articles/hugging-face-exploring-sale-valuing-200012818.html">Hugging Face exploring sale valuing it at $13 billion, Business Insider says</a>
-- <a href="https://congress.net/nvidia-nvda-agrees-to-acquire-hugging-face-in-12-9-billion-deal-that-reshapes-open-source-ai/">Nvidia (NVDA) Agrees To Acquire Hugging Face In $12.9 Billion Deal That Reshapes Open-Source AI</a>
-- <a href="https://techfundingnews.com/nvidia-agrees-to-buy-hugging-face-for-12-9b/">Nvidia agrees to buy Hugging Face for $12.9B, months after turning down its $500M offer: Report — TFN</a></p>
         </div>
       </details>
       
