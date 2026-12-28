@@ -65,12 +65,12 @@
 </head>
 <body>
   <h1>🔬 深查報告</h1>
-  <p class="meta">最後更新：2026-12-28 08:43｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
+  <p class="meta">最後更新：2026-12-28 20:48｜對每日重要議題的溯源查證：裁定（✅ 證實／⚠️ 部分證實／❌ 查證不支持／❓ 證據不足）＋全文</p>
   <p class="navlinks"><a href="../index.html">← 回每日彙整</a></p>
 
   
   <details class="day" open>
-    <summary>📅 2026-12-28（2 題）</summary>
+    <summary>📅 2026-12-28（5 題）</summary>
     <div class="day-body">
       
       <details class="topic">
@@ -203,6 +203,224 @@
 - <a href="https://www.cnbc.com/2026/10/20/spacex-spcx-earnings-live-updates-q3-2026html.html">SpaceX (SPCX) Q3 2026 earnings live updates（CNBC）</a>
 - <a href="https://www.digitimes.com/news/a20260720VL220/spacex-elon-musk-foxconn-nvidia-ai-server-2026.html">Musk brands US$52 billion SpaceX-Foxconn Nvidia server order 'fake news'（Digitimes）</a>
 - <a href="https://newsletter.semianalysis.com/p/spacex-10gw-in-2027-why-its-real">SpaceX 10GW in 2027: Why It's Real（SemiAnalysis，付費牆）</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>❌ NVIDIA Rubin系統測試瓶頸
+          <span class="takeaway">查證不支持｜公開資料中找不到「156萬次查詢」或「無一首Token在1秒內」的任何測試紀錄；唯一可查的首Token數據是 MLPerf 基準在 1,024 併發下的 4.67 秒，</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261228-2005@NVIDIA%20Rubin%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E7%93%B6%E9%A0%B8">2026-12-28 20:05 觀點彙整</a></p>
+          
+          <h2>深查：NVIDIA Rubin 系統測試瓶頸</h2>
+<p><strong>裁定</strong>：【查證不支持】
+公開資料中找不到「156萬次查詢」或「無一首Token在1秒內」的任何測試紀錄；唯一可查的首Token數據是 MLPerf 基準在 1,024 併發下的 4.67 秒，屬刻意拉高吞吐的操作點，而非故障。</p>
+<p>本宣稱最可能是把兩則獨立消息拼接而成：一是 11 月 MLPerf Endpoints 公布的 Rubin 首Token延遲（TTFT）數字，二是 12 月 28 日 Business Insider 報導 NVIDIA 重組系統級測試部門。兩者原文皆未提及「156萬」、「高負載測試失敗」或「1秒門檻」。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源結果</strong>：以中英文、繁簡體多組關鍵字搜尋，均無任何一手文件、分析師報告或媒體提到此測試。以下為實際查到的相關事實：</p>
+<ul>
+<li>【事實｜2026-11-16】NVIDIA 官方部落格公布 MLPerf Endpoints v1.0 Kimi K3 結果：Vera Rubin NVL72 用 32 顆加速器、併發 1,024 筆查詢，TTFT P90 為 4,673.9 ms，系統吞吐 41,414 tokens/s；對照組 GB300 用 48 顆、併發僅 48 筆，TTFT P90 為 2,305.1 ms。Rubin 該點標示「provisional，待 MLCommons 驗證」。</li>
+<li>【事實｜2026-11-18】第三方 AGI Tracker 拆解 MLCommons 原始資料：另有一筆已驗證的 Rubin 結果（48 顆、併發 256、11,259 tokens/s），未揭露 TTFT。同一 Rubin 點在 MLCommons 有兩個每用戶速度欄位（50.4 與 40.4 tokens/s），NVIDIA 取較高者宣傳。</li>
+<li>【事實】MLCommons Endpoints 方法論：TTFT 以 P90 回報，每個測試點至少跑 600 秒並做併發掃描，<strong>沒有任何「1 秒內」的合格門檻</strong>。TTFT 隨併發數上升是基準設計的正常現象，不是缺陷。</li>
+<li>【事實｜2026-12-28】Business Insider 報導（經 IT之家、Benzinga、FourWeekMBA 轉述）：NVIDIA 本月重組系統級測試（SLT）部門，Liang Xue 升任總監並擴大職責，原因為晶片設計複雜度提升與年度產品節奏。報導未提及 Rubin、未提及任何測試失敗數據，NVIDIA 拒絕評論。</li>
+<li>【事實｜2026 年 7 月季度 10-Q】NVIDIA 揭露 Vera Rubin 已於 2027 財年第三季開始量產出貨，並稱「目前面臨若干供應限制」。（僅據搜尋摘錄引文，未讀全文）</li>
+<li>【機構估計｜2026-11 月底】野村據報將 2026 年 Rubin/Rubin Ultra 供給預估下修 19%，歸因 HBM4 良率、CoWoS 封裝產能與散熱，部分機櫃可能延至 2027 年初。ToAlpha 10 月報告亦稱 VR200 量產落後 1 至 2 季。</li>
+<li>【傳聞｜2026-07】SemiAnalysis 稱 Rubin Ultra 的 Kyber NVL144 機櫃因 78 層 PCB 中板問題延至 2028 年；NVIDIA 回應「路線圖完好」，未正面否認日期。</li>
+<li>【機構估計｜模擬】vLLM 部落格（經轉述）稱搭配 Dynamo 路由器後 Rubin 的 P90 TTFT 從 0.98 秒降至 0.38 秒，但屬 12 實例模擬，非實機量測。</li>
+</ul>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>對 NVDA</strong>：真正可量化的風險是供給端（HBM4 良率、CoWoS 產能、散熱件），而非效能端。把 MLPerf 的高併發操作點解讀為「交付效能疑慮」是敘事失真。測試部門重組在年度產品節奏下屬合理動作，且 GB200 在 2024 年底也經歷過熱傳聞與約三個月延後，最終 2025 年第一季末出貨，分析師事後認為問題被誇大。</p>
+<p><strong>對 AMD、AVGO</strong>：若 Rubin 延遲表現真有結構性問題，低延遲推論場景會利於客製 ASIC（AVGO、TPU）與 AMD MI 系列；但現有證據不支持。AMD 的 ROCm 團隊正以 MLPerf Endpoints 方法跑 Kimi K3，未來才有同一尺度的對照。</p>
+<p><strong>對 TSM、MU、2317</strong>：供給瓶頸若屬實，HBM4（MU）與 CoWoS（TSM）是限制因子也是受益者；伺服器組裝端廣達曾表示量產無異常。</p>
+<p><strong>反方觀點</strong>：NVIDIA 選擇 1,024 併發的高吞吐點來做「每瓦 10 倍」宣傳，確實犧牲了 TTFT，且對照組併發僅 48，並非同條件比較。嚴格以 MLCommons「每用戶 tokens/s」欄位計算，領先倍數從 11.1 倍降為 8.9 倍。這是宣傳口徑問題，不是測試失敗問題。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>MLCommons 下一輪 Endpoints 公布</strong>：Rubin provisional 點若轉為 Official 且數字不變，可排除「測試造假或撤回」疑慮；若被撤下或大幅修正，宣稱部分升級。</li>
+<li><strong>2027 年 2 月下旬 NVDA 第四季財報</strong>：Rubin 營收數字與「供應限制」措辭是否延續；若出現「客戶驗收延後」字眼才算實質證據。</li>
+<li><strong>2027 年 3 月 GTC</strong>：Rubin Ultra 與 Kyber 時程是否調整，可驗證 SemiAnalysis 延期報導。</li>
+<li><strong>Business Insider 後續報導</strong>：若揭露 SLT 重組與特定產品測試失敗有關，本結論需重審。</li>
+<li><strong>SK Hynix、Micron 2027 年初 HBM4 出貨數據</strong>：驗證野村下修的供給假設。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>「156萬次查詢、無一 1 秒內」在公開網路完全無來源，疑為內部文件、社群貼文或轉述時的數字訛誤，應視為<strong>單一來源且無法溯源</strong>。</li>
+<li>Business Insider 原文被阻擋無法讀取，所有內容僅據 IT之家、Benzinga 等二手轉述；多家媒體引用同一來源，不構成獨立證實。</li>
+<li>MLCommons 結果頁為動態介面，Kimi K3 完整 pareto 曲線無法直接讀取，故「Rubin 是否有任一點 TTFT 低於 1 秒」無法確認，但基準本身無此門檻。</li>
+<li>10-Q 內容為搜尋引文，未讀取全文。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/">NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance</a>
+- <a href="https://agitracker.io/blog/mlperf-endpoints-v1-training-v6-1/">MLPerf Endpoints v1.0 and Training v6.1: what the first agentic-inference results measure — AGI Tracker</a>
+- <a href="https://mlcommons.org/benchmarks/endpoints/">MLPerf Endpoints 方法論 — MLCommons</a>
+- <a href="https://results.mlcommons.org/endpoints">MLPerf Endpoints 結果頁 — MLCommons</a>
+- <a href="https://groundtruth.day/news/rubin-mlperf-training-and-provisional-serving-results.html">NVIDIA's Rubin posts MLPerf training gains while serving result awaits review — Ground Truth</a>
+- <a href="https://tech.ifeng.com/c/8zEDqjl8h5P">消息稱英偉達重組 AI 晶片測試部門 — 鳳凰網轉載 IT之家</a>
+- <a href="https://www.benzinga.com/markets/equities/26/12/64445628/nvidia-is-reshuffling-its-ai-chip-testing-team-and-expanding-liang-xues-role-as-gpu-designs-grow-more-complex-business-insider-reports">Nvidia Is Reshuffling Its AI Chip Testing Team: Report — Benzinga</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm">NVIDIA Form 10-Q（2026 年 7 月季度）— SEC</a>
+- <a href="https://wearethefrontier.org/world/2026/11/29/nvidia-rubin-supply-cut-ai-data-centers">Rubin Chip Delays Push AI Capacity Into 2027</a>
+- <a href="https://toalpha.tw/reports/toalpha-nvidia-rubin-delay-20261015-en.pdf">ToAlpha Industry Research: NVIDIA Rubin Delay</a>
+- <a href="https://particle.news/story/nvidia-and-semianalysis-clash-over-reported-kyber-rack-delay">Particle: Nvidia and SemiAnalysis Clash Over Reported Kyber Rack Delay</a>
+- <a href="https://fourweekmba.com/ai-nvidia-rubin-runs-deepseek-at-58x-gb300-but-2-7x-at-peak/">Nvidia Rubin Runs DeepSeek at 58x GB300, but 2.7x at Peak — FourWeekMBA</a>
+- <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-gb200-production-ramps-up-after-suppliers-tackle-ai-server-overheating-and-liquid-cooling-leaks">Nvidia GB200 production ramps up after suppliers tackle overheating — Tom's Hardware</a>
+- <a href="https://www.tomshardware.com/pc-components/gpus/nvidias-blackwell-ai-gpu-overheating-issues-are-seemingly-overhyped-semiconductor-analysts-reveal-cooling-issues-have-been-mostly-addressed">Blackwell overheating issues seemingly overhyped — Tom's Hardware</a>
+- <a href="https://github.com/ROCm/ATOM/pull/4028">Kimi-K3 benchmark on MLPerf Endpoints v1.0 method — ROCm/ATOM PR #4028</a>
+- <a href="https://wccftech.com/nvidia-rubin-ai-servers-to-ship-to-customers-by-august-this-year/">Rubin AI Servers to Ship by August, Quanta Confirms No Complications — Wccftech</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ xAI超大規模GB300訓練
+          <span class="takeaway">部分證實｜市場把「約20天」的預估誤讀成「已完成」；訓練12/24才開始，且3.6T為looped稀疏模型，算力需求遠低於同參數稠密模型</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261228-2005@xAI%E8%B6%85%E5%A4%A7%E8%A6%8F%E6%A8%A1GB300%E8%A8%93%E7%B7%B4">2026-12-28 20:05 觀點彙整</a></p>
+          
+          <h2>深查：xAI超大規模GB300訓練</h2>
+<p><strong>裁定</strong>：【部分證實】
+市場把「約20天」的預估誤讀成「已完成」；訓練12/24才開始，且3.6T為looped稀疏模型，算力需求遠低於同參數稠密模型。</p>
+<p>裁定細節：GB300叢集規模有SEC文件與衛星追蹤旁證，屬可信；但「20天訓完」目前只是Musk單方預估，預計2027/1/13前後才知結果，且沒有任何訓練日誌、模型卡或第三方基準佐證。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源</strong>：所有數字源頭都是Musk本人12/24–12/25的X貼文（原始貼文 x.com/elonmusk/status/2136508265571721228，需登入無法直接讀取，依Tesla North與Digg嵌入貼文轉錄）。數十家媒體（含KuCoin、Longbridge、Futu等台港財經站）皆為同一來源改寫，不構成獨立交叉。</p>
+<ul>
+<li>【傳聞｜2026-12-24】Musk原文：「The 3.6T looped model has started training… About 20 days to completion.」12/25補充：「it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s.」關鍵字是「has started」與「to completion」，是進行式，非完成式。</li>
+<li>【傳聞｜2026-12-25】Musk稱舊JAX堆疊「無法擴展超過約45k GPU」、同任務「要花6個月以上」；新C/C++堆疊搭配Starlink網路軟體；本次以BF16為最小單位、尚未用NVFP4。皆無數據佐證。另稱該模型「太大無法有效推論，將作為教師模型」。</li>
+<li>【事實｜2026-06-12】SpaceX Form 424B4公開說明書（經Datacenter Fact Check與Epoch AI轉述，原文超過10MB無法全文讀取）：Colossus 2已上線約11萬顆GB200（約210MW，91天建成）與11萬顆GB300（220MW，64天建成），下一階段「至少再增22萬顆GB300、逾400MW」。這是「220k GB300」數字唯一的官方文件源頭，但文件寫的是「規劃」。</li>
+<li>【機構估計｜2026-11-27更新】Epoch AI衛星追蹤：Colossus 2三棟建築運作中，估計IT功率1,246MW、約147.5萬H100等效算力；第四、五棟預計2027年2–3月上線。</li>
+<li>【事實｜2026-07-16】SpaceXSI官方Grok 4.5公告：僅稱「在數萬顆GB300上訓練」，官方從未揭露任何單次訓練用到22萬顆的紀錄。</li>
+<li>【傳聞｜2026-11-29】Musk稱Colossus 2以500kV併入TVA電網、新增「近1GW」；TVA僅在X上發文歡迎，未證實功率數字。</li>
+</ul>
+<p><strong>算力交叉驗算</strong>（依NVIDIA官方規格：GB300 BF16稠密約2.5 PFLOPS/GPU）：</p>
+<table>
+<thead>
+<tr>
+<th>情境</th>
+<th>所需FLOPs</th>
+<th>22萬顆×20天可供給</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.6T稠密、k=2、130T tokens</td>
+<td>約5.6e27</td>
+<td>峰值9.5e26，40% MFU僅3.8e26</td>
+</tr>
+<tr>
+<td>反推可行的每token活躍參數</td>
+<td>約2,400–3,200億（含loop）</td>
+<td>須為MoE稀疏架構</td>
+</tr>
+</tbody>
+</table>
+<p>結論：若3.6T為稠密模型，即使100% MFU也要約3–6倍時間，20天不可能。只有在MoE稀疏設計下才成立，Musk至今未揭露活躍參數數，Tesla North轉錄他回覆的總算力「~2.5e26」若屬實，對應約3,200億活躍參數、MFU約26%，屬合理範圍。電力面：22萬顆GB300約需440MW IT負載，SEC文件與Epoch估計皆可容納。</p>
+<h3>供應鏈與持股意涵</h3>
+<ul>
+<li><strong>NVDA</strong>：22萬顆GB300專供單一訓練任務若屬實，是迄今最大單一Blackwell Ultra訓練叢集，對NVDA是正面需求訊號；但SEC文件顯示這是2026上半年已下單的既有擴建，不是新增量。Musk強調自研C/C++堆疊取代JAX，對CUDA生態沒有替代威脅，反而鎖定NVIDIA硬體。</li>
+<li><strong>TSM</strong>：GB300用台積電4N製程與CoWoS-L封裝，22萬顆對應的晶圓與封裝產能早已反映在2026年出貨，本消息不改變TSM短期數字。</li>
+<li><strong>MU</strong>：GB300每顆配288GB HBM3E，22萬顆約需6,300萬GB HBM；Micron是GB300 HBM3E供應商之一，但份額未公開，屬既有需求確認而非新增。</li>
+<li><strong>市場解讀失真處</strong>：（1）「20天」被當成實績，實為預估；（2）「3.6T」被拿來與稠密模型比較，實為looped稀疏模型，單次訓練成本（Sulat以租賃價估約3.7–4.4億美元）遠低於外界想像的「兆參數稠密」；（3）「9倍加速」中約5倍來自GPU數量從4.5萬增至22萬，軟體貢獻最多約2倍。</li>
+<li><strong>反方觀點</strong>：若主張成立，意味訓練效率提升會壓低單位算力需求，對GPU長期需求不一定是利多；但目前業界主流仍是算力越多越好，Musk本人也同時宣稱12月前Colossus 2要達120萬顆Blackwell。</li>
+</ul>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027/1/13前後</strong>：Musk是否宣布3.6T預訓練完成。若延至2月，20天敘事即破功；若準時，仍需看是否公布活躍參數與基準。</li>
+<li><strong>Grok 4.8（1.8T looped）beta發布與基準成績</strong>：聖誕節後承諾上線，是looped架構是否真有效的第一個可觀察證據。</li>
+<li><strong>Epoch AI衛星更新與TVA/MLGW電力數據</strong>：第四、五棟上線與併網功率可驗證硬體規模是否足以支撐22萬顆專用訓練。</li>
+<li><strong>NVIDIA 2027年2月財報</strong>：xAI/SpaceX採購是否在客戶集中度揭露中浮現。</li>
+<li><strong>SpaceX後續SEC文件</strong>：是否更新「22萬顆GB300上線」為既成事實。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>核心數字為<strong>單一來源</strong>（Musk X貼文），無任何獨立證實；原始貼文無法直接讀取，依兩家網站嵌入轉錄。</li>
+<li>SEC 424B4原文超過工具可讀上限，數字依Datacenter Fact Check與Epoch AI兩個獨立轉述，兩者一致。</li>
+<li>「~2.5e26」總算力僅見於Tesla North一處轉錄，且脈絡不完整，列為傳聞。</li>
+<li>媒體間存在實體名稱分歧：部分稱xAI，Musk原文稱SpaceX（xAI於2026年2月併入SpaceX，品牌現為SpaceXSI）。</li>
+<li>FourWeekMBA與CryptoBriefing頁面無法存取，未採用。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://x.com/elonmusk/status/2136508265571721228">Elon Musk on X（原始貼文，未能直接讀取）</a>
+- <a href="https://digg.com/tech/wizmcuwo">Musk says SpaceX's 3.6T looped model needs about 20 days · Digg</a>
+- <a href="https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/">Musk: SpaceX Grok 3.6T training 20 days · Tesla North</a>
+- <a href="https://news.sulat.com/2026/12/26/spacex-model-training/">SpaceX's 20-day training run for a 3.6T Grok model · Sulat</a>
+- <a href="https://datacenterfactcheck.org/articles/ai-training-colossus">SpaceX's SEC filing counts 220,000 processors at xAI Colossus 2 · Datacenter Fact Check</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm">SpaceX Form 424B4（SEC EDGAR，原文過大未能全文讀取）</a>
+- <a href="https://epoch.ai/data/ai-data-centers/directory/colossus-2">Colossus 2 · Epoch AI Data Centers Directory</a>
+- <a href="https://spacexsi.com/news/grok-4-5">Grok 4.5 · SpaceXSI 官方公告</a>
+- <a href="https://longbridge.com/en/news/309758883">Musk's Christmas Wish: 'Outstanding Training for Grok' · Longbridge</a>
+- <a href="https://www.kucoin.com/news/flash/musk-reveals-3-6t-parameter-model-training-using-220-000-gpus-cut-training-time-to-20-days">Musk Reveals 3.6T Parameter Model Training · KuCoin News</a>
+- <a href="https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/">Elon Musk's mega data center connects to TVA power grid · WSMV</a>
+- <a href="https://www.nextbigfuture.com/2026/05/elon-and-spacex-have-made-ai-training-10-times-faster.html">Elon and SpaceX have made AI training 10 times faster · NextBigFuture（2026-05）</a>
+- <a href="https://www.explainx.ai/blog/spacex-colossus-2-1-2-million-blackwell-gpus-gun-range-spam-claimed-vs-verified-2026">Colossus 2: 1.2M Blackwell GPUs by Dec — Claimed vs Verified · explainx</a>
+- <a href="https://www.nvidia.com/en-us/data-center/gb300-nvl72/">NVIDIA GB300 NVL72 規格頁</a>
+- <a href="https://www.nvidia.com/en-us/data-center/dgx-b300">NVIDIA DGX B300 規格頁</a></p>
+        </div>
+      </details>
+      
+      <details class="topic">
+        <summary>⚠️ SpaceX對外出租AI算力
+          <span class="takeaway">部分證實｜出租算力給Anthropic與Google有SEC文件背書，屬事實；但「最大營收來源」在Q3僅以「SI分部」整體成立，純出租收入尚未單獨揭露，且合約90天可解約</span>
+        </summary>
+        <div class="report">
+          
+          <p class="srclink">📄 挑題來源：<a href="../index.html#d-20261228-2005@SpaceX%E5%B0%8D%E5%A4%96%E5%87%BA%E7%A7%9FAI%E7%AE%97%E5%8A%9B">2026-12-28 20:05 觀點彙整</a></p>
+          
+          <h2>深查：SpaceX對外出租AI算力</h2>
+<p><strong>裁定</strong>：【部分證實】
+出租算力給Anthropic與Google有SEC文件背書，屬事實；但「最大營收來源」在Q3僅以「SI分部」整體成立，純出租收入尚未單獨揭露，且合約90天可解約。</p>
+<p>細節：宣稱中「Grok出租算力」的主體有誤，出租方是SpaceX子公司SpaceX.AI LLC（對外品牌SpaceXSI），Grok只是該分部內的模型產品。市場流傳的「Anthropic月付31億美元」是2026年12月滿載後的合約費率，不是Q3已實現收入。</p>
+<h3>查證過程與證據</h3>
+<p><strong>溯源結果</strong>：原始出處有四層，可信度遞減：(1) SpaceX向SEC提交的S-1/424B4與回覆信、Q2及Q3 10-Q；(2) Anthropic 2026-10-26 S-1；(3) SpaceXSI官方公告、Google發言人聲明；(4) NYT（2026-11-23）、Bloomberg（2026-10-29）匿名消息來源報導，再被TechRadar、Tikr、Yahoo等大量改寫。台美媒體轉述多數源自第(4)層。</p>
+<ul>
+<li>【事實】2026-05-06 SpaceXSI官方公告：與Anthropic簽約提供Colossus I（逾22萬顆NVIDIA GPU，含H100/H200/GB200），未揭露金額與期限。</li>
+<li>【事實】SpaceX 2026-06-01致SEC回覆信明載：Anthropic「每月支付12.5億美元取得Colossus與Colossus II算力」，任一方可提前90天通知終止；SpaceX主張若終止「算力與營收機會可輕易轉給其他客戶」。</li>
+<li>【事實】2026-06-05 SpaceX以SEC文件揭露Google雲端服務協議：約11萬顆NVIDIA GPU，每月9.2億美元，2026年10月至2029年6月，2026-12-31後任一方可90天通知終止；若SpaceX在2026-09-30前未交足GPU，Google可減量減費。Google發言人稱這是「短期過渡性容量」，用於Gemini Enterprise需求。</li>
+<li>【事實】SpaceX Q3 2026 10-Q：總營收145.75億美元，其中SI分部75.60億（51.9%）、Connectivity（Starlink）52.48億（36.0%）、Space 17.67億（12.1%）。SI分部內「SI Solutions &amp; Infrastructure」70.22億、廣告5.38億，<strong>未單獨揭露算力出租金額</strong>。客戶B佔合併營收34.5%（約50.3億美元）且全部來自SI分部；Q2時客戶B僅19.5%。</li>
+<li>【傳聞→機構級】Bloomberg 2026-10-29引述一位知情人士指客戶B即Anthropic，Anthropic拒評、SpaceX未回應。10-Q本身未點名。</li>
+<li>【事實】Anthropic S-1（2026-10-26）：與SpaceX.AI LLC於5至10月「簽訂並修訂多項協議」，承諾支出「合計最高1,205億美元，期限延至2029年」；滿載後約每月31億美元，預計2026年12月交付完成；不可解約期分別至2027年1月與3月，之後90天通知可解約。（原文過大無法抓取，據兩個獨立二手來源引述的相同段落。）</li>
+<li>【事實】SpaceX CFO 2026-09-10於Goldman會議稱又簽下一筆每月11.1億美元託管合約，12月1日起算，客戶未揭露。</li>
+<li>【傳聞】NYT報導Musk 8月將內部群組改名「賣算力，因為我們競爭不過」、Anthropic月付31億、Google月付8億。無法取得NYT原文，僅據TechRadar/Yahoo轉述。Musk在X回應「NYT把顯而易見的事當新聞」，未否認數字。</li>
+</ul>
+<p><strong>數字對帳</strong>：Q3客戶B約50億美元，折合每月約16.8億，高於6月揭露的12.5億，與Anthropic S-1所述「修訂多項協議、逐步爬坡」一致。NYT的31億為12月起費率，若直接套在Q3會超過整個SI分部營收，顯然不是已實現數。Google從8億對比文件9.2億的落差未獲解釋，可能與GPU交付不足的減費條款有關，此為本報告推論。</p>
+<h3>供應鏈與持股意涵</h3>
+<p><strong>受益方</strong>：SPCX短期最大受益，Q3 SI分部已從年初的虧損資產變為營收主力；前九個月PP&amp;E採購480.7億美元，Musk稱另籌400億美元債務購買2027上半年到貨GPU，對NVDA是確定的增量訂單，並連帶利多TSM（CoWoS）、MU（HBM）與2317（伺服器組裝）。但須注意：Colossus 1的GPU早已購入，出租只是把閒置資產變現，對GPU總需求是「轉移」多於「新增」；真正增量來自Colossus 2擴建與新債購買。</p>
+<p><strong>反方觀點</strong>：(1) Google明言是「過渡性」容量，Alphabet Q3法說亦稱第三方算力在Q4上線將壓縮Cloud毛利，2026資本支出指引維持1,950至2,050億，意即Google自建一旦跟上便可能退租。(2) Anthropic已與Google/Broadcom簽下約3.5GW TPU，2027年起上線，替代來源明確；Wccftech引述Anthropic對分析師表示合約不會延續至2027年Q2之後（單一來源，無法取得原文）。(3) Musk自己在5月稱這只是「180天租約」，與S-1「至2029年5月」矛盾；11月又稱Anthropic「極可能」續租並想再要10GW，均是Musk單方說法。(4) Mirae Asset報告指Colossus 1混合架構不適合訓練、利用率僅11%，NYT稱去年xAI用不到一半容量，顯示出租是「賣不掉的庫存」而非主動的雲端戰略。(5) Fortune引述CMU學者：90天條款讓SpaceX可收回算力，也讓客戶在更便宜容量出現時立即走人，營收可能是暫時的。</p>
+<p><strong>市場解讀失真處</strong>：把「分部過半」等同「出租過半」，把12月費率當成已實現，以及把Grok當成出租主體。SPCX估值若建立在1,205億美元「上限」上，實際是一系列可90天終止的短約。</p>
+<h3>可驗證節點</h3>
+<ul>
+<li><strong>2027年1至2月 SpaceX Q4 2026財報</strong>：SI分部若反映Google 9.2億×3、Anthropic爬坡至31億、新合約12月起算，季營收應明顯跳升；觀察是否出現第二個逾10%客戶（Google）及客戶B佔比。若SI營收未達預期，代表交付或減費條款啟動。</li>
+<li><strong>2027年1月與3月</strong>：Anthropic不可解約期到期。任何90天終止通知對SpaceX屬重大事件，應見8-K；無公告即隱含續約。</li>
+<li><strong>2027年1月底 Alphabet Q4法說</strong>：Google自2026-12-31起可解約，法說是否重提「過渡性」或改口長期合作。</li>
+<li><strong>2027年3月 SpaceX 10-K與Anthropic首份10-Q</strong>：10-K材料合約章節可能首次點名客戶；Anthropic承諾表可對帳實際支付額。</li>
+<li><strong>2027年 Google/Broadcom TPU上線進度</strong>：Anthropic自有替代算力到位速度，決定SpaceX合約續約機率。</li>
+</ul>
+<h3>資料品質備註</h3>
+<ul>
+<li>SpaceX S-1/A、424B4與Anthropic S-1檔案過大無法完整抓取，合約原文依賴SEC回覆信（一手）與兩家獨立二手來源引述；Q3 10-Q已直接讀取附註，MD&amp;A段落未能取得。</li>
+<li>NYT與Reuters原文均無法存取，相關數字僅據轉述。</li>
+<li>「客戶B＝Anthropic」僅Bloomberg單一匿名來源；「不會延續至2027 Q2後」僅Wccftech單一來源且無法讀取原文。</li>
+<li>Google 8億對9.2億、Anthropic 12.5億對16.8億對31億的分歧，反映合約在5至10月間多次修訂，各家媒體引用不同時點數字，彼此並非矛盾但極易被誤讀。</li>
+</ul>
+<p><strong>引用來源</strong>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026039278/filename1.htm">SpaceX致SEC回覆信（2026-06-01）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm">SpaceX Form 10-Q，2026年第三季</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/0001181412/000162828026052535/spcx-20260630.htm">SpaceX Form 10-Q，2026年第二季</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026041761/fwp_cfointerview.htm">SpaceX FWP CFO訪談（2026-06-09）</a>
+- <a href="https://spacexsi.com/news/anthropic-compute-partnership">SpaceXSI官方公告：Anthropic算力合作</a>
+- <a href="https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/">TechCrunch：Google將每月付SpaceX 9.2億美元</a>
+- <a href="https://techcrunch.com/2026/05/28/how-long-is-anthropics-lease-with-spacex-opinions-vary/">TechCrunch：Anthropic租約期限眾說紛紜</a>
+- <a href="https://capefearadvisors.substack.com/p/anthropic-and-spacex-one-relationship">Cape Fear Advisors：Anthropic與SpaceX兩份文件的差異</a>
+- <a href="https://teslanorth.com/2026/10/26/anthropic-s1-spacex-120b-compute/">TeslaNorth：Anthropic S-1揭露最高1,205億美元</a>
+- <a href="https://news.bloomberglaw.com/ip-law/spacexs-largest-3-billion-a-month-customer-b-is-anthropic">Bloomberg Law：SpaceX最大客戶B是Anthropic</a>
+- <a href="https://finance.yahoo.com/technology/ai/articles/spacex-earns-billions-renting-ai-002000292.html">Yahoo/TechRadar：SpaceX出租算力獲利數十億（轉述NYT）</a>
+- <a href="https://finance.yahoo.com/markets/stocks/articles/musk-says-nyt-posting-obvious-210705619.html">Yahoo/Tikr：Musk回應NYT報導</a>
+- <a href="https://fortune.com/2026/07/19/spacex-ai-compute-renting-business-google-anthropic-pentagon-deals-revenue-valuation-elon-musk-colossus-data-centers/">Fortune：SpaceX悄悄建立AI算力事業</a>
+- <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/musks-colossus-1-ai-supercomputers-inefficient-mixed-architecture-design-couldnt-be-used-to-train-grok-so-anthropics-using-it-for-inference-instead-musk-readies-unified-blackwell-only-colossus-2-for-frontier-training-and-potential-ipo">Tom's Hardware：Colossus 1混合架構與Anthropic推論用途</a>
+- <a href="https://www.stocktitan.net/articles/how-does-spacex-make-money">StockTitan：SpaceX Q3 10-Q分部摘要</a>
+- <a href="https://www.anthropic.com/news/google-broadcom-partnership-compute">Anthropic：與Google、Broadcom擴大TPU算力</a>
+- <a href="https://statementdog.com/analysis/GOOGL/earnings_calls/320684">財報狗：Alphabet 2026 Q3法說會摘要</a>
+- <a href="https://wccftech.com/anthropic-believes-its-partnership-with-spacex-wont-last-beyond-q2-2027-and-elon-musk-now-says-well-be-happy-to-take-the-compute-back/">Wccftech：Anthropic認為合作不會延續至2027 Q2後（無法取得原文）</a></p>
         </div>
       </details>
       
